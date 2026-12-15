@@ -79,7 +79,7 @@ jobs:
           PY
 
       - name: Add missing symbols
-        run: python add_mathematical_sans_symbols.py
+               run: python sources/add_mathematical_sans_symbols.py
 
       - name: Install Fontspector
         uses: fonttools/setup-fontspector@main
