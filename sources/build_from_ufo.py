@@ -30,7 +30,7 @@ def main():
         source = args.sources_dir / (stem+".ufoz")
         out = args.output_dir / (stem+".ttf")
         ref = args.reference_dir / (stem+".ttf")
-        subprocess.run([fontmake, "-u",str(source),"-o","ttf","--no-production-names","--output-path",str(out)],check=True)
+        subprocess.run([fontmake, "-u",str(source),"-o","ttf","--keep-overlaps","--keep-direction","--no-production-names","--output-path",str(out)],check=True)
         with TTFont(ref) as a, TTFont(out) as b:
             ac, bc = a.getBestCmap(), b.getBestCmap()
             if set(ac) != set(bc):
