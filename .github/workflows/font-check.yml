@@ -45,7 +45,7 @@ jobs:
               f['hhea'].lineGap = 0
               f['head'].fontRevision = 1.0
 
-                           names = {
+              names = {
                   0: Path('OFL.txt').read_text(encoding='utf-8').splitlines()[0],
                   13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org',
                   14: 'https://openfontlicense.org',
@@ -77,8 +77,10 @@ jobs:
               f.save(path)
               print('Fixed:', path)
           PY
+
       - name: Add missing symbols
         run: python add_mathematical_sans_symbols.py
+
       - name: Install Fontspector
         uses: fonttools/setup-fontspector@main
         env:
