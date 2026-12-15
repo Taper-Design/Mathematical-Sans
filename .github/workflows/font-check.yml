@@ -39,7 +39,7 @@ jobs:
               o = f['OS/2']
 
               o.version = max(4, o.version)
-              o.fsSelection |= 128
+              o.fsSelection |= 384
               o.fsType = 0
               o.sTypoLineGap = 0
               f['hhea'].lineGap = 0
@@ -68,7 +68,7 @@ jobs:
 
               gasp = newTable('gasp')
               gasp.version = 1
-              gasp.gaspRange = {65535: 10}
+              gasp.gaspRange = {65535: 15}
               f['gasp'] = gasp
 
               f.save(path)
