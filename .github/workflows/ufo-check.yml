@@ -21,7 +21,7 @@ jobs:
         run: pip install fontmake
 
       - name: Build from UFO
-        run: python sources/build_from_ufo.py
+        run: python sources/build_from_ufo.py --output-dir mathematicalsans
 
       - name: Install Fontspector
         uses: fonttools/setup-fontspector@main
@@ -29,4 +29,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Check fonts
-        run: fontspector --profile googlefonts ufo-build/*.ttf
+        run: fontspector --profile googlefonts mathematicalsans/*.ttf
