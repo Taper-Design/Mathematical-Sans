@@ -74,7 +74,8 @@ jobs:
               f.save(path)
               print('Fixed:', path)
           PY
-
+      - name: Add missing symbols
+        run: python add_mathematical_sans_symbols.py
       - name: Install Fontspector
         uses: fonttools/setup-fontspector@main
         env:
