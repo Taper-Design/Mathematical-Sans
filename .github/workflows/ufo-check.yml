@@ -1,0 +1,32 @@
+name: Mathematical Sans UFO QA
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ufo-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install Fontmake
+        run: pip install fontmake
+
+      - name: Build from UFO
+        run: python sources/build_from_ufo.py
+
+      - name: Install Fontspector
+        uses: fonttools/setup-fontspector@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check fonts
+        run: fontspector --profile googlefonts ufo-build/*.ttf
