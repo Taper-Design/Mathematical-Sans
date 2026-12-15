@@ -9,10 +9,20 @@ permissions:
 jobs:
   font-check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
 
     steps:
       - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: Install dependencies
+        run: pip install fonttools==4.63.0 numpy==2.3.5 shapely==2.1.2 pillow==12.3.0
+
+      - name: Build fonts
+        run: python build_mathematical_sans.py Mathematical-Sans-Prototype05.html --output fonts
 
       - name: Install Fontspector
         uses: fonttools/setup-fontspector@main
