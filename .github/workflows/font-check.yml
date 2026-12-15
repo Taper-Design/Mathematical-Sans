@@ -88,3 +88,10 @@ jobs:
 
       - name: Check fonts
         run: fontspector --profile googlefonts mathematicalsans/*.ttf
+
+      - name: Upload fonts
+        uses: actions/upload-artifact@v7
+        with:
+          name: Mathematical-Sans
+          path: mathematicalsans/*.ttf
+          if-no-files-found: error
