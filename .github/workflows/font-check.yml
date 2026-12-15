@@ -22,7 +22,7 @@ jobs:
         run: pip install fonttools==4.63.0 numpy==2.3.5 shapely==2.1.2 pillow==12.3.0
 
       - name: Build fonts
-                run: python sources/build_mathematical_sans.py sources/Mathematical-Sans-Prototype05.html --output mathematicalsans
+        run: python sources/build_mathematical_sans.py sources/Mathematical-Sans-Prototype05.html --output mathematicalsans
 
       - name: Fix font metadata
         run: |
@@ -79,7 +79,7 @@ jobs:
           PY
 
       - name: Add missing symbols
-               run: python sources/add_mathematical_sans_symbols.py
+        run: python sources/add_mathematical_sans_symbols.py
 
       - name: Install Fontspector
         uses: fonttools/setup-fontspector@main
