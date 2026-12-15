@@ -22,7 +22,58 @@ jobs:
         run: pip install fonttools==4.63.0 numpy==2.3.5 shapely==2.1.2 pillow==12.3.0
 
       - name: Build fonts
-        run: python build_mathematical_sans.py Mathematical-Sans-Prototype05.html --output fonts
+        run: python build_mathematical_sans.py Mathematical-Sans-Prototype05.html --output mathematicalsans
+
+      - name: Fix font metadata
+        run: |
+          python <<'PY'
+          from pathlib import Path
+          from fontTools.ttLib import TTFont, newTable
+
+          family = 'Mathematical Sans'
+
+          for path in Path('mathematicalsans').glob('*.ttf'):
+              f = TTFont(path)
+              style = path.stem.split('-')[-1]
+              nm = f['name']
+              o = f['OS/2']
+
+              o.version = max(4, o.version)
+              o.fsSelection |= 128
+              o.fsType = 0
+              o.sTypoLineGap = 0
+              f['hhea'].lineGap = 0
+              f['head'].fontRevision = 1.0
+
+              names = {
+                  3: f'TAPER.DESIGN:MathematicalSans-{style}:1.000',
+                  5: 'Version 1.000'
+              }
+
+              if style == 'ExtraLight':
+                  names.update({
+                      1: family + ' ExtraLight',
+                      4: family + ' ExtraLight',
+                      17: 'ExtraLight'
+                  })
+
+              if style in ('Regular', 'Bold'):
+                  for nid in (16, 17):
+                      nm.removeNames(nameID=nid)
+
+              for nid, value in names.items():
+                  nm.removeNames(nameID=nid)
+                  nm.setName(value, nid, 3, 1, 0x409)
+                  nm.setName(value, nid, 1, 0, 0)
+
+              gasp = newTable('gasp')
+              gasp.version = 1
+              gasp.gaspRange = {65535: 10}
+              f['gasp'] = gasp
+
+              f.save(path)
+              print('Fixed:', path)
+          PY
 
       - name: Install Fontspector
         uses: fonttools/setup-fontspector@main
@@ -30,4 +81,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Check fonts
-        run: fontspector --profile googlefonts fonts/*.ttf
+        run: fontspector --profile googlefonts mathematicalsans/*.ttf
