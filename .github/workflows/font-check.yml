@@ -45,7 +45,10 @@ jobs:
               f['hhea'].lineGap = 0
               f['head'].fontRevision = 1.0
 
-              names = {
+                           names = {
+                  0: Path('OFL.txt').read_text(encoding='utf-8').splitlines()[0],
+                  13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org',
+                  14: 'https://openfontlicense.org',
                   3: f'TAPER.DESIGN:MathematicalSans-{style}:1.000',
                   5: 'Version 1.000'
               }
