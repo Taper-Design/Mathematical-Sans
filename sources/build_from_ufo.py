@@ -12,7 +12,7 @@ from pathlib import Path
 
 from fontTools.ttLib import TTFont
 
-STYLES = ("ExtraLight","Light","Regular","Bold")
+STYLES = ("ExtraLight", "Light", "Regular", "Medium", "Bold")
 
 
 def main():
