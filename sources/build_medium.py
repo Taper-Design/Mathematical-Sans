@@ -5,7 +5,7 @@ from fontTools.ttLib import TTFont
 from fontTools.ttLib.tables._g_l_y_f import GlyphCoordinates
 from fontTools.misc.fixedTools import floatToFixedToFloat
 import argparse
-parser=argparse.ArgumentParser(description="Build the experimental Medium face from the released Regular and Bold masters. Requires fontTools and FreeType 2 (Linux).")
+parser=argparse.ArgumentParser(description="Build the Medium face from the released Regular and Bold masters. Requires fontTools and FreeType 2 (Linux).")
 parser.add_argument('--fonts-dir',type=Path,default=Path('fonts'))
 parser.add_argument('--output',type=Path,default=Path('fonts/MathematicalSans-Medium.ttf'))
 args=parser.parse_args()
@@ -78,7 +78,7 @@ for n,v in zip(m.BaseCoverage.glyphs,m.BaseArray.BaseRecord):
 f['OS/2'].usWeightClass=500; f['OS/2'].fsSelection=(f['OS/2'].fsSelection&~32)|64; f['head'].macStyle=0
 f['OS/2'].yStrikeoutSize=155;f['OS/2'].recalcAvgCharWidth(f)
 f['head'].fontRevision=1.001
-nm=f['name']; names={1:'Mathematical Sans Medium',2:'Regular',3:'TAPER.DESIGN:MathematicalSans-Medium:1.001-preview',4:'Mathematical Sans Medium',5:'Version 1.001; Preview',6:'MathematicalSans-Medium',16:'Mathematical Sans',17:'Medium'}
+nm=f['name']; names={1:'Mathematical Sans Medium',2:'Regular',3:'TAPER.DESIGN:MathematicalSans-Medium:1.001',4:'Mathematical Sans Medium',5:'Version 1.001',6:'MathematicalSans-Medium',16:'Mathematical Sans',17:'Medium'}
 for i,v in names.items():
  nm.removeNames(nameID=i);nm.setName(v,i,3,1,0x409);nm.setName(v,i,1,0,0)
 out=args.output;out.parent.mkdir(parents=True,exist_ok=True);f.save(out)

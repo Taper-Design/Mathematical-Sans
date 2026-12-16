@@ -18,7 +18,7 @@ from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from fontTools.pens.recordingPen import RecordingPointPen
 from fontTools.ufoLib import UFOReader
 
-STYLES = {200: "ExtraLight", 300: "Light", 400: "Regular", 700: "Bold"}
+STYLES = {200: "ExtraLight", 300: "Light", 400: "Regular", 500: "Medium", 700: "Bold"}
 
 
 def layout(font):
@@ -87,12 +87,13 @@ def layout(font):
 def font_info(f):
     o, h, p, name = f["OS/2"], f["hhea"], f["post"], f["name"].getDebugName
     style = STYLES[o.usWeightClass]
+    version_major, version_minor = divmod(round(f["head"].fontRevision * 1000), 1000)
     # Basic RIBBI names are separate from the typographic family/subfamily.
     return SimpleNamespace(
         familyName="Mathematical Sans", styleName=style,
         styleMapFamilyName="Mathematical Sans" if style in ("Regular", "Bold") else "Mathematical Sans "+style,
         styleMapStyleName="bold" if style == "Bold" else "regular",
-        versionMajor=1, versionMinor=0, unitsPerEm=f["head"].unitsPerEm,
+        versionMajor=version_major, versionMinor=version_minor, unitsPerEm=f["head"].unitsPerEm,
         ascender=o.sTypoAscender, descender=o.sTypoDescender, xHeight=o.sxHeight,
         capHeight=o.sCapHeight, italicAngle=p.italicAngle,
         copyright=name(0), openTypeNameManufacturer=name(8), openTypeNameDesigner=name(9),
