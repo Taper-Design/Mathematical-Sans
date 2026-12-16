@@ -17,12 +17,57 @@ STAGE08 = 'exec(STAGE07.split("styles=[\'ExtraLight\'")[0])\nimport re,copy\nfro
 STAGE09 = 'import numpy as np, math, unicodedata as ud, re, json\nfrom fontTools.ttLib import TTFont\nfrom fontTools.pens.ttGlyphPen import TTGlyphPen\nfrom fontTools.pens.recordingPen import DecomposingRecordingPen\nfrom fontTools.pens.reverseContourPen import ReverseContourPen\nfrom fontTools.feaLib.builder import addOpenTypeFeaturesFromString\nfrom shapely.geometry import LinearRing, Polygon\nfrom pathlib import Path\nfrom PIL import Image,ImageFont,ImageDraw\nstyles=[\'ExtraLight\',\'Light\',\'Regular\',\'Bold\']; stats=[]\ndef fit(P, tol=.65):\n a,b=P[0],P[-1]; ds=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]; t=ds/ds[-1] if ds[-1] else np.linspace(0,1,len(P)); u=2*t*(1-t); target=P-(1-t[:,None])**2*a-t[:,None]**2*b\n if len(P)<=2 or (u@u)<1e-12:return [(None,b)]\n c=(u@target)/(u@u); pred=(1-t[:,None])**2*a+u[:,None]*c+t[:,None]**2*b; err=np.linalg.norm(pred-P,axis=1); k=int(np.argmax(err));\n if err[k]<=tol: return [(c,b)]\n if k==0 or k==len(P)-1:k=len(P)//2\n return fit(P[:k+1],tol)+fit(P[k:],tol)\ndef optimize8(g):\n co=list(g.coordinates); prev=0; pen=TTGlyphPen(None); errors=[]; orig_rings=[]; new_rings=[]\n for end in g.endPtsOfContours:\n  P=np.array(co[prev:end+1],float);prev=end+1; k=int(np.argmax(P[:,1]));P=np.concatenate([P[k:],P[:k],P[k:k+1]]); orig_rings.append(LinearRing(P)); pen.moveTo(tuple(map(int,P[0]))); sampled=[P[0]]; a=P[0];\n  cuts=np.linspace(0,len(P)-1,9,dtype=int)\n  for i,j in zip(cuts[:-1],cuts[1:]):\n   for c,b in fit(P[i:j+1]):\n    b=np.rint(b); bp=tuple(map(int,b))\n    if c is None:pen.lineTo(bp);sampled.append(b)\n    else:\n     c=np.rint(c);pen.qCurveTo(tuple(map(int,c)),bp);t=np.linspace(0,1,21)[1:,None];sampled.extend((1-t)**2*a+2*t*(1-t)*c+t*t*b)\n    a=b\n  pen.closePath(); nr=LinearRing(sampled);new_rings.append(nr);errors.append(orig_rings[-1].hausdorff_distance(nr))\n ng=pen.glyph(); assert len(new_rings)==3 and Polygon(new_rings[0],new_rings[1:]).is_valid and max(errors)<2.5,errors\n return ng,max(errors)\nfor style in styles:\n f=TTFont(\'/tmp/ms08-\'+style+\'.ttf\'); old=TTFont(\'/tmp/ms08-\'+style+\'.ttf\');g=f[\'glyf\'];cm=f.getBestCmap();nm=f[\'name\'];o=f[\'OS/2\'];h=f[\'head\']; metrics=f[\'hmtx\'].metrics\n # Preserve all visible shapes except numeral eight\'s subpixel curve approximation.\n n=cm[56]; oldpoints=len(g[n].coordinates); ng,err=optimize8(g[n]);g[n]=ng; ng.recalcBounds(g);metrics[n]=(1200,ng.xMin)\n # Mirror component had reversed winding. Decompose and reverse to correct, preserving geometry.\n nbrace=cm[125];gs=f.getGlyphSet(); rec=DecomposingRecordingPen(gs);gs[nbrace].draw(rec);p=TTGlyphPen(None);rec.replay(ReverseContourPen(p));g[nbrace]=p.glyph();g[nbrace].recalcBounds(g);metrics[nbrace]=(metrics[nbrace][0],g[nbrace].xMin)\n # .notdef rectangular frame, 2 contours (clockwise outer, counterclockwise inner).\n p=TTGlyphPen(None);w={\'ExtraLight\':45,\'Light\':70,\'Regular\':115,\'Bold\':235}[style];x0,y0,x1,y1=100,0,1000,1480\n for pts in [[(x0,y0),(x0,y1),(x1,y1),(x1,y0)],[(x0+w,y0+w),(x1-w,y0+w),(x1-w,y1-w),(x0+w,y1-w)]]:\n  p.moveTo(pts[0]);[p.lineTo(t) for t in pts[1:]];p.closePath()\n g[\'.notdef\']=p.glyph();g[\'.notdef\'].recalcBounds(g);metrics[\'.notdef\']=(1100,x0)\n # Explicit Latin script support for existing lookups; copy default script record.\n import copy\n from fontTools.ttLib.tables import otTables\n sl=f[\'GPOS\'].table.ScriptList\n if not any(r.ScriptTag==\'latn\' for r in sl.ScriptRecord):\n  r=copy.deepcopy(sl.ScriptRecord[0]);r.ScriptTag=\'latn\';sl.ScriptRecord.append(r);sl.ScriptRecord.sort(key=lambda r:r.ScriptTag);sl.ScriptCount=len(sl.ScriptRecord)\n # dotless i/j when followed by above marks; compile GSUB in separate font and copy only GSUB.\n top=[n for cp,n in cm.items() if 0x300<=cp<=0x315];tmp=copy.deepcopy(f);fea=\'languagesystem DFLT dflt; languagesystem latn dflt; @above = [\'+\' \'.join(top)+\']; feature ccmp { sub \'+cm[105]+"\' @above by "+cm[0x131]+ \'; sub \'+cm[106]+"\' @above by "+cm[0x237]+\'; } ccmp;\'\n addOpenTypeFeaturesFromString(tmp,fea);f[\'GSUB\']=tmp[\'GSUB\']\n # Existing mark anchors need dotless helpers as well: previous mark coverage includes Unicode dotless i/j.\n # Consistent identity, provisional design credit (not legal copyright or licensing declaration).\n family=\'Mathematical Sans\';label={\'ExtraLight\':\'Extra Light\',\'Light\':\'Light\',\'Regular\':\'Regular\',\'Bold\':\'Bold\'}[style]; legacy=family if style in [\'Regular\',\'Bold\'] else family+\' \'+label;sub=\'Bold\' if style==\'Bold\' else \'Regular\';full=family+\' \'+label\n names={1:legacy,2:sub,3:\'TAPER.DESIGN:MathematicalSans-\'+style+\':0.090\',4:full,5:\'Version 0.090\',6:\'MathematicalSans-\'+style,8:\'TAPER.DESIGN\',9:\'Takashi Nagai\',11:\'https://taper.design/\',12:\'https://taper.design/\',16:family,17:label}\n for nid,v in names.items():\n  nm.removeNames(nameID=nid);nm.setName(v,nid,3,1,0x409);nm.setName(v,nid,1,0,0)\n h.fontRevision=.09; o.fsSelection=(o.fsSelection & ~(32|64))|(32 if style==\'Bold\' else 64);h.macStyle=1 if style==\'Bold\' else 0\n # Keep fsType until the user makes licensing decision. No license or copyright inserted.\n o.recalcUnicodeRanges(f);o.recalcCodePageRanges(f);o.recalcAvgCharWidth(f);o.yStrikeoutSize=max(1,w);o.yStrikeoutPosition=525\n # Round-trip integrity and compare geometry for every existing codepoint other than 8/brace.\n path=\'/tmp/ms09-\'+style+\'.ttf\';f.save(path);v=TTFont(path);vg=v[\'glyf\'];og=old[\'glyf\'];assert v.getBestCmap()==old.getBestCmap();assert v[\'head\'].unitsPerEm==2048\n for cp,gn in cm.items():\n  if cp in (56,125):continue\n  a,b,c=vg[gn].getCoordinates(vg);aa,bb,cc=og[gn].getCoordinates(og);assert a==aa and b==bb and c==cc,(style,cp)\n assert all(v[\'hmtx\'][cm[ord(c)]][0]==1200 for c in \'0123456789\'); assert all(v[\'hmtx\'][cm[cp]][0]==0 for cp in cm if ud.category(chr(cp)).startswith(\'M\'))\n assert v[\'head\'].yMax<=v[\'hhea\'].ascent and v[\'head\'].yMin>=v[\'hhea\'].descent\n stats.append(dict(style=label,characters=len(cm),oldpoints=oldpoints,newpoints=len(vg[cm[56]].coordinates),max_deviation=round(err,3),size_before=Path(\'/tmp/ms08-\'+style+\'.ttf\').stat().st_size,size_after=Path(path).stat().st_size));print(stats[-1],flush=True)\nPath(\'/tmp/ms09-stats.json\').write_text(json.dumps(stats,indent=2))\n'
 
 
+def balance_extralight_e(font):
+    """Align the ExtraLight e's ring and crossbar to the 45-unit stroke of o."""
+    from math import asin, cos, sin, pi, ceil
+    from fontTools.pens.ttGlyphPen import TTGlyphPen
+
+    gly = font["glyf"]
+    cx, cy = 585, 525
+    R, r = 500, 455
+    bottom, top = 503, 548
+
+    def arc(rad, a, b):
+        count = ceil(abs(b - a) / (pi / 90))
+        return [(round(cx + rad * cos(a + (b-a)*i/count)),
+                 round(cy + rad * sin(a + (b-a)*i/count)))
+                for i in range(count+1)]
+
+    a = asin((cy-bottom)/r)
+    b = asin((cy-bottom)/R)
+    t = asin((top-cy)/r)
+    outer = arc(r, pi+a, 7*pi/4) + arc(R, -pi/4, -2*pi-b)
+    inner = arc(r, t, pi-t)
+    pen = TTGlyphPen(None)
+    for contour in (outer, inner):
+        pts = []
+        for q in contour:
+            if not pts or q != pts[-1]:
+                pts.append(q)
+        pen.moveTo(pts[0])
+        for p in pts[1:]:
+            pen.lineTo(p)
+        pen.closePath()
+    gly["e"] = pen.glyph()
+    gly["e"].recalcBounds(gly)
+    font["hmtx"]["e"] = (font["hmtx"]["e"][0], gly["e"].xMin)
+
+    # Accented e components retain their positions and advances.
+    changed = {"e"}
+    for name in font.getGlyphOrder():
+        g = gly[name]
+        if g.isComposite() and any(c.glyphName in changed for c in g.components):
+            g.recalcBounds(gly)
+            font["hmtx"][name] = (font["hmtx"][name][0], g.xMin)
+            changed.add(name)
+
+
 def refine_e(source, destination):
     """Apply the approved e terminal refinement to one generated static face.
 
     The coordinates are the tested 2048-UPM design points, not a replacement
-    glyph or an approximation of a different font. The inner contour, glyph
-    advance, anchors, and all other glyph definitions stay unchanged.
+    glyph or an approximation of a different font. The ExtraLight ring and crossbar are also balanced to match its o.
+    Glyph advances, anchors, and unrelated glyph definitions stay unchanged.
     """
     from array import array
     from fontTools.ttLib import TTFont
@@ -63,6 +108,8 @@ def refine_e(source, destination):
                             + list(glyph.flags[j+3:]))
         glyph.endPtsOfContours = [end + delta for end in glyph.endPtsOfContours]
         glyph.recalcBounds(font["glyf"])
+        if weight == 200:
+            balance_extralight_e(font)
         font.save(destination)
         print(f"Refined e terminal: {weight}", flush=True)
 
@@ -82,7 +129,7 @@ def main():
             exec(compile(stage.replace('/tmp/', tmp + '/'), 'prototype-' + name, 'exec'), {'INPUT': input_path, 'STAGE07': stage07})
         for weight in ['ExtraLight', 'Light', 'Regular', 'Bold']:
             refine_e(Path(tmp)/('ms09-'+weight+'.ttf'), args.output/('MathematicalSans-'+weight+'.ttf'))
-    print('Build complete: four Prototype 09 faces with refined e.')
+    print('Build complete: four Prototype 09 faces with refined e and balanced ExtraLight.')
 
 if __name__ == '__main__':
     main()
