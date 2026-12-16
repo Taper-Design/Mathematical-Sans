@@ -80,8 +80,10 @@ jobs:
 
       - name: Add missing symbols
         run: python sources/add_mathematical_sans_symbols.py
-      - name: Include Medium
-        run: cp fonts/MathematicalSans-Medium.ttf mathematicalsans/
+      - name: Include Medium and normalize release version
+        run: |
+          cp fonts/MathematicalSans-Medium.ttf mathematicalsans/
+          python sources/release_metadata.py --fonts-dir mathematicalsans
       - name: Install Fontspector
         uses: fonttools/setup-fontspector@main
         env:
