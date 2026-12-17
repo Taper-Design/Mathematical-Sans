@@ -78,8 +78,8 @@ for n,v in zip(m.BaseCoverage.glyphs,m.BaseArray.BaseRecord):
   for a,p in zip(v.BaseAnchor,z.BaseAnchor):blendanchor(a,p)
 f['OS/2'].usWeightClass=500; f['OS/2'].fsSelection=(f['OS/2'].fsSelection&~32)|64; f['head'].macStyle=0
 f['OS/2'].yStrikeoutSize=155;f['OS/2'].recalcAvgCharWidth(f)
-f['head'].fontRevision=1.003
-nm=f['name']; names={1:'Mathematical Sans Medium',2:'Regular',3:'TAPER.DESIGN:MathematicalSans-Medium:1.003',4:'Mathematical Sans Medium',5:'Version 1.003',6:'MathematicalSans-Medium',16:'Mathematical Sans',17:'Medium'}
+f['head'].fontRevision=1.004
+nm=f['name']; names={1:'Mathematical Sans Medium',2:'Regular',3:'TAPER.DESIGN:MathematicalSans-Medium:1.004',4:'Mathematical Sans Medium',5:'Version 1.004',6:'MathematicalSans-Medium',16:'Mathematical Sans',17:'Medium'}
 for i,v in names.items():
  nm.removeNames(nameID=i);nm.setName(v,i,3,1,0x409);nm.setName(v,i,1,0,0)
 apply_outline_corrections(f, "Medium")
