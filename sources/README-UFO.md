@@ -1,8 +1,8 @@
 # Mathematical Sans — editable UFO sources
 
-Version 1.004: five UFO 3 archives (ExtraLight 200, Light 300, Regular 400, Medium 500, Bold 700).
+Version 1.008: five UFO 3 archives (ExtraLight 200, Light 300, Regular 400, Medium 500, Bold 700).
 
-The release_metadata.py script also reapplies the approved e, B, comma and semicolon outline corrections in all five weights when building from the original HTML/Python source.
+The release_metadata.py script also reapplies the approved e, B, comma, semicolon, G-junction, J curve, K junction, Medium 8 and Medium outline cleanup corrections in all five weights when building from the original HTML/Python source.
 
 These are editable interchange exports from the generated TTFs. The original HTML and Python design/build sources remain part of the project. Preserve them.
 
@@ -24,7 +24,7 @@ python -m pip install fontmake
 python sources/build_from_ufo.py
 ```
 
-The candidate TTFs are written to ufo-build/, not the reference fonts/ folder. The script checks coverage, widths, weight class and the presence of layout features. Version 1.004 smooths comma and semicolon outlines in all five weights, with curly quotation marks inheriting the same comma component. All other glyphs, character coverage and advances are unchanged from 1.003. Rerun both QA workflows before release. Inspect the candidate fonts and Fontspector results before replacing reference binaries.
+The candidate TTFs are written to ufo-build/, not the reference fonts/ folder. The script checks coverage, widths, weight class and the presence of layout features. Version 1.008 removes tiny self-intersecting loops in 19 additional Medium glyph outlines; the earlier ExtraLight K, Medium 8, capital J and G corrections are retained. Accented composites inherit the corrected base glyphs. All other glyph records, character coverage and advances are unchanged from 1.004. Previous e, B, comma and semicolon corrections are retained. Rerun both QA workflows before release. Inspect the candidate fonts and Fontspector results before replacing reference binaries.
 
 The Medium face can be regenerated from Regular and Bold using build_medium.py (Linux with FreeType 2 and FontTools).
 
