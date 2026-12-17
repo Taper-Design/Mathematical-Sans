@@ -1,6 +1,8 @@
 # Mathematical Sans — editable UFO sources
 
-Version 1.001: five UFO 3 archives (ExtraLight 200, Light 300, Regular 400, Medium 500, Bold 700).
+Version 1.002: five UFO 3 archives (ExtraLight 200, Light 300, Regular 400, Medium 500, Bold 700).
+
+The release_metadata.py script also reapplies the approved e and ExtraLight B outline corrections when building from the original HTML/Python source.
 
 These are editable interchange exports from the generated TTFs. The original HTML and Python design/build sources remain part of the project. Preserve them.
 
@@ -22,7 +24,7 @@ python -m pip install fontmake
 python sources/build_from_ufo.py
 ```
 
-The candidate TTFs are written to ufo-build/, not the reference fonts/ folder. The script checks coverage, widths, weight class and the presence of layout features. The earlier five-weight build passed UFO QA #10; rerun both QA workflows for version 1.001 before release. Inspect the candidate fonts and Fontspector results before replacing reference binaries.
+The candidate TTFs are written to ufo-build/, not the reference fonts/ folder. The script checks coverage, widths, weight class and the presence of layout features. Version 1.002 corrects only the ExtraLight B outline; other outlines and all advances are unchanged from 1.001. Rerun both QA workflows before release. Inspect the candidate fonts and Fontspector results before replacing reference binaries.
 
 The Medium face can be regenerated from Regular and Bold using build_medium.py (Linux with FreeType 2 and FontTools).
 
