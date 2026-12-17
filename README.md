@@ -7,7 +7,7 @@ Mathematical Sans is an original geometric typeface developed by Takashi Nagai (
 
 Its design explores mathematical proportions, symmetry, and geometric continuity.
 
-## Typeface — Version 1.001
+## Typeface — Version 1.002
 
 - ExtraLight (200)
 - Light (300)
