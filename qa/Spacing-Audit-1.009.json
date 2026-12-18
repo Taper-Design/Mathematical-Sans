@@ -1,0 +1,32 @@
+{
+  "MathematicalSans-Bold": {
+    "glyphs": 488,
+    "pairs": 238144,
+    "pairs_tested": 76168,
+    "overlaps": []
+  },
+  "MathematicalSans-ExtraLight": {
+    "glyphs": 488,
+    "pairs": 238144,
+    "pairs_tested": 31868,
+    "overlaps": []
+  },
+  "MathematicalSans-Light": {
+    "glyphs": 488,
+    "pairs": 238144,
+    "pairs_tested": 36719,
+    "overlaps": []
+  },
+  "MathematicalSans-Medium": {
+    "glyphs": 488,
+    "pairs": 238144,
+    "pairs_tested": 29968,
+    "overlaps": []
+  },
+  "MathematicalSans-Regular": {
+    "glyphs": 488,
+    "pairs": 238144,
+    "pairs_tested": 32868,
+    "overlaps": []
+  }
+}
