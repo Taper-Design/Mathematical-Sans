@@ -19,82 +19,54 @@ jobs:
           python-version: '3.13'
 
       - name: Install dependencies
-        run: pip install fonttools==4.63.0 numpy==2.3.5 shapely==2.1.2 pillow==12.3.0
+        run: pip install fonttools==4.63.0
 
-      - name: Build fonts
-        run: python sources/build_mathematical_sans.py sources/Mathematical-Sans-Prototype05.html --output mathematicalsans
+      - name: Verify release checksums
+        run: sha256sum -c qa/SHA256SUMS.txt
 
-      - name: Fix font metadata
+      - name: Verify release fonts
         run: |
           python <<'PY'
           from pathlib import Path
-          from fontTools.ttLib import TTFont, newTable
+          from zipfile import ZipFile
+          from fontTools.ttLib import TTFont
 
-          family = 'Mathematical Sans'
+          weights = {
+              'ExtraLight': 200,
+              'Light': 300,
+              'Regular': 400,
+              'Medium': 500,
+              'Bold': 700
+          }
 
-          for path in Path('mathematicalsans').glob('*.ttf'):
-              f = TTFont(path)
-              style = path.stem.split('-')[-1]
-              nm = f['name']
-              o = f['OS/2']
+          with ZipFile('Mathematical-Sans.zip') as z:
+              for style, weight in weights.items():
+                  p = Path('fonts') / f'MathematicalSans-{style}.ttf'
+                  assert z.read(p.name) == p.read_bytes()
 
-              o.version = max(4, o.version)
-              o.fsSelection |= 384
-              o.fsType = 0
-              o.sTypoLineGap = 0
-              f['hhea'].lineGap = 0
-              f['head'].fontRevision = 1.0
+                  with TTFont(p) as f:
+                      assert round(f['head'].fontRevision, 3) == 1.009
+                      assert f['head'].unitsPerEm == 2048
+                      assert f['OS/2'].usWeightClass == weight
+                      assert len(f.getBestCmap()) == 506
+                      assert len(f.getGlyphOrder()) == 619
 
-              names = {
-                  0: Path('OFL.txt').read_text(encoding='utf-8').splitlines()[0],
-                  13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org',
-                  14: 'https://openfontlicense.org',
-                  3: f'TAPER.DESIGN:MathematicalSans-{style}:1.000',
-                  5: 'Version 1.000'
-              }
-
-              if style == 'ExtraLight':
-                  names.update({
-                      1: family + ' ExtraLight',
-                      4: family + ' ExtraLight',
-                      17: 'ExtraLight'
-                  })
-
-              if style in ('Regular', 'Bold'):
-                  for nid in (16, 17):
-                      nm.removeNames(nameID=nid)
-
-              for nid, value in names.items():
-                  nm.removeNames(nameID=nid)
-                  nm.setName(value, nid, 3, 1, 0x409)
-                  nm.setName(value, nid, 1, 0, 0)
-
-              gasp = newTable('gasp')
-              gasp.version = 1
-              gasp.gaspRange = {65535: 15}
-              f['gasp'] = gasp
-
-              f.save(path)
-              print('Fixed:', path)
+                  print(p.name, 'OK')
           PY
 
-      - name: Add missing symbols
-        run: python sources/add_mathematical_sans_symbols.py
-      - name: Include Medium and normalize release version
-        run: |
-          cp fonts/MathematicalSans-Medium.ttf mathematicalsans/
-          python sources/release_metadata.py --fonts-dir mathematicalsans
       - name: Install Fontspector
         uses: fonttools/setup-fontspector@main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          version: '1.6.0'
 
       - name: Check fonts
-        run: fontspector --profile googlefonts mathematicalsans/*.ttf
+        run: fontspector --profile googlefonts fonts/*.ttf
 
       - name: Upload fonts
         uses: actions/upload-artifact@v7
         with:
           name: Mathematical-Sans
-          path: mathematicalsans/*.ttf
+          path: fonts/*.ttf
           if-no-files-found: error
