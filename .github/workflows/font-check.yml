@@ -61,8 +61,10 @@ jobs:
         with:
           version: 'latest'
       - name: Check fonts
-        run: fontspector --profile googlefonts fonts/*.ttf
-
+        run: |
+          mkdir -p mathematicalsans
+          cp fonts/*.ttf mathematicalsans/
+          fontspector --profile googlefonts mathematicalsans/*.ttf
       - name: Upload fonts
         uses: actions/upload-artifact@v7
         with:
