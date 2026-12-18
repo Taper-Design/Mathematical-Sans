@@ -11,6 +11,7 @@ import subprocess
 from pathlib import Path
 
 from fontTools.ttLib import TTFont
+from fontTools.ttLib.tables._g_l_y_f import OVERLAP_COMPOUND, flagOverlapSimple
 
 STYLES = ("ExtraLight","Light","Regular","Medium","Bold")
 
@@ -32,6 +33,23 @@ def main():
         ref = args.reference_dir / (stem+".ttf")
         subprocess.run([fontmake, "-u",str(source),"-o","ttf","--keep-overlaps","--keep-direction","--no-production-names","--output-path",str(out)],check=True)
         with TTFont(ref) as a, TTFont(out) as b:
+            if "prep" in a:
+                assert "prep" in b and a["prep"].program.getBytecode() == b["prep"].program.getBytecode(), (stem, "prep")
+                assert b["maxp"].maxStackElements >= a["maxp"].maxStackElements
+            if "meta" in a:
+                assert "meta" in b and b["meta"].data == a["meta"].data, (stem, "meta")
+            if "STAT" in a:
+                assert "STAT" in b, (stem, "STAT missing")
+                def axes(f):
+                    t=f["STAT"].table
+                    return ([(x.AxisTag,x.AxisOrdering) for x in t.DesignAxisRecord.Axis],
+                            [(v.Format,v.AxisIndex,v.Flags,v.Value,getattr(v,"LinkedValue",None))
+                             for v in t.AxisValueArray.AxisValue])
+                assert axes(a)==axes(b), (stem,"STAT values")
+            def overlap(g):
+                return (bool(g.components[0].flags & OVERLAP_COMPOUND) if g.isComposite()
+                        else bool(g.flags[0] & flagOverlapSimple) if g.numberOfContours > 0 else False)
+            assert all(overlap(a["glyf"][g])==overlap(b["glyf"][g]) for g in a.getGlyphOrder()), (stem,"overlap flags")
             ac, bc = a.getBestCmap(), b.getBestCmap()
             if set(ac) != set(bc):
                 raise ValueError(f"{stem}: Unicode coverage changed")

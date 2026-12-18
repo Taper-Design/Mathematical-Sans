@@ -13,6 +13,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from fontTools.ttLib import TTFont
+from fontTools.ttLib.tables._g_l_y_f import OVERLAP_COMPOUND, flagOverlapSimple
 from fontTools.ufoLib import UFOWriter, UFOFileStructure
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from fontTools.pens.recordingPen import RecordingPointPen
@@ -24,7 +25,10 @@ STYLES = {200: "ExtraLight", 300: "Light", 400: "Regular", 500: "Medium", 700: "
 def layout(font):
     """Reconstruct the existing simple kern, mark and ccmp features."""
     anchors, kern = defaultdict(list), {}
-    lines = ["languagesystem DFLT dflt;", "languagesystem latn dflt;", ""]
+    lines = ["languagesystem DFLT dflt;", "languagesystem latn dflt;"]
+    if 0x0391 in font.getBestCmap():
+        lines.append("languagesystem grek dflt;")
+    lines.append("")
     gpos = font["GPOS"].table
     for rec in gpos.FeatureList.FeatureRecord:
         for index in rec.Feature.LookupListIndex:
@@ -130,6 +134,18 @@ def export_one(path, dest):
         for cp, glyph in f.getBestCmap().items():
             cmap[glyph].append(cp)
         anchors, kern, fea = layout(f)
+        if "STAT" in f:
+            w = f["OS/2"].usWeightClass
+            flag = "flag ElidableAxisValueName;" if w == 400 else ""
+            fea += f'''
+table STAT {{
+  ElidedFallbackName {{ name "Regular"; }};
+  DesignAxis wght 0 {{ name "Weight"; }};
+  DesignAxis ital 1 {{ name "Italic"; }};
+  AxisValue {{ location wght {w}; name "{STYLES[w]}"; {flag} }};
+  AxisValue {{ location ital 0 1; name "Roman"; flag ElidableAxisValueName; }};
+}} STAT;
+''' 
         # Validate the feature syntax and references using the OpenType feature compiler.
         check = TTFont()
         check.setGlyphOrder(glyph_order)
@@ -143,19 +159,36 @@ def export_one(path, dest):
             writer.writeKerning(kern)
             writer.writeFeatures(fea)
             categories = {1:"base",2:"ligature",3:"mark",4:"component"}
-            writer.writeLib({
+            lib = {
                 "public.glyphOrder": glyph_order,
                 "public.openTypeCategories": {g:categories[c] for g,c in f["GDEF"].table.GlyphClassDef.classDefs.items()},
-            })
+            }
+            if "prep" in f:
+                lib["public.truetype.instructions"] = {
+                    "formatVersion": "1",
+                    "controlValueProgram": "\n".join(f["prep"].program.getAssembly()),
+                    "maxStackElements": f["maxp"].maxStackElements,
+                    "maxZones": f["maxp"].maxZones,
+                }
+            if "meta" in f:
+                lib["public.openTypeMeta"] = {k:v.split(",") for k,v in f["meta"].data.items()}
+            writer.writeLib(lib)
             gs = writer.getGlyphSet()
+            for stale in set(gs.keys()) - set(glyph_order):
+                gs.deleteGlyph(stale)
             for g in glyph_order:
-                obj = SimpleNamespace(width=f["hmtx"].metrics[g][0], unicodes=sorted(cmap[g]), anchors=anchors.get(g, []))
+                ttg = f["glyf"][g]
+                flag = (bool(ttg.components[0].flags & OVERLAP_COMPOUND) if ttg.isComposite()
+                        else bool(ttg.flags[0] & flagOverlapSimple) if ttg.numberOfContours > 0 else False)
+                obj = SimpleNamespace(width=f["hmtx"].metrics[g][0], unicodes=sorted(cmap[g]), anchors=anchors.get(g, []),
+                                      lib={"public.truetype.overlap": True} if flag else {})
                 gs.writeGlyph(g, obj, glyphset[g].drawPoints)
             gs.writeContents()
             writer.writeLayerContents()
         with UFOReader(dest, validate=True) as reader:
             gs = reader.getGlyphSet()
             assert set(gs.keys()) == set(glyph_order)
+            assert reader.readLib() == lib
             assert reader.readKerning() == kern
             assert reader.readFeatures() == fea
             actual_cmap = {}
