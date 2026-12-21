@@ -1,0 +1,33 @@
+{
+  "checks": [
+    "Only features.fea changed within each of the five UFOZ files.",
+    "The five updated UFOZ masters were compiled with Fontmake 3.12.2, FontTools 4.61.1, and ufo2ft 3.11.0.",
+    "Using GSUB generated from those five updated sources, the UFOZ-built baseline matched the archived baseline byte-for-byte.",
+    "The final downstream build using the matching baseline and the updated UFOZ-generated masters matched the verified RC 2 TTF byte-for-byte."
+  ],
+  "ufoz_sha256": {
+    "MathematicalSans-Bold.ufoz": "783ae8f8a91f32f9d214ef3e3e6c09f6cdd3ee0edbf84f89fff929cd89a1a872",
+    "MathematicalSans-ExtraLight.ufoz": "c3b5e8323bd307ec723a7a05effffbb96a67ad19f27aa955baadc00eb824b7f0",
+    "MathematicalSans-Light.ufoz": "73eed73a9d5bee673aba376c63b001e3902e0f14fb60eb7f966f6b1aedc0ee41",
+    "MathematicalSans-Medium.ufoz": "bad37b76c42d3d99e1ffcf00e304c47cfd11e3ca3a22c05bbdb4970c6b42f65d",
+    "MathematicalSans-Regular.ufoz": "e3ed9998f88795059c26cd87b43f50a59a9a46bb75d0d26251670a10dc082866"
+  },
+  "source_built_rc1_sha256": "7523d45040b7d5a55d028d4296117eb475c95da932c93de53ab7dd3beaeae967",
+  "rc2_sha256": "ffd034a93cd5f9497ab41963c83b624955c9e79be719134ca0c3ab6fe2b6f708",
+  "previous_ufoz_sha256": {
+    "MathematicalSans-Bold.ufoz": "d74669ab52fefdaa362c8f8059126c1fa876c77b97c6a399f96221e107d78865",
+    "MathematicalSans-ExtraLight.ufoz": "a040db949ce9fa0260a07ead63911dce51c445d276814580d99a60713668e77a",
+    "MathematicalSans-Light.ufoz": "f8c3dca0cbaa1618d7461f727dcdf557993c32408da836d01294f56e4b0bc208",
+    "MathematicalSans-Medium.ufoz": "38135a92e202474b97c2bea2a5fc66c9b798189f11d9e0d69e01f6a68531b2d1",
+    "MathematicalSans-Regular.ufoz": "1e2f1bd1ead26fed9099f3cb6de9773706e8cc967944faa1a6879eebe27ebc6e"
+  },
+  "revised_archive_end_to_end_build": {
+    "status": "passed",
+    "input": "Mathematical-Sans-Google-Fonts-Source-Prep-CCMP.zip",
+    "command": "python build.py --fontmake /path/to/fontmake",
+    "from_fresh_extraction": true,
+    "byte_for_byte_match": true,
+    "output_bytes": 3342704,
+    "output_sha256": "ffd034a93cd5f9497ab41963c83b624955c9e79be719134ca0c3ab6fe2b6f708"
+  }
+}

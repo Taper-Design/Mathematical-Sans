@@ -1,0 +1,17 @@
+{
+  "total_codepoints": 506,
+  "reported_codepoints": 506,
+  "unreported_codepoints": [],
+  "groups_with_reports": 69,
+  "groups_without_reports": 0,
+  "unique_findings": 111,
+  "glyphs_with_findings": 47,
+  "encoded_codepoints_with_findings": 47,
+  "finding_categories": {
+    "Wrong start point": 111
+  },
+  "statuses": {
+    "WARN": 117,
+    "PASS": 42
+  }
+}

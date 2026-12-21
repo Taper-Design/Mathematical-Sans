@@ -1,0 +1,30 @@
+{
+  "bytes": 3345188,
+  "sha256": "bdae5b8bc9385758545cd332945d364d4c26587b31fec7e40662c1e41f6083ae",
+  "unchanged_glyphs": 661,
+  "implemented_changes": {
+    "₆": 39,
+    "₉": 53
+  },
+  "tested_weights_per_glyph": 501,
+  "sampling_crossings": {
+    "₆": [],
+    "₉": []
+  },
+  "rendering_cases_per_glyph_and_mode": 2704,
+  "advance_differences": {
+    "₆": 0,
+    "₉": 0
+  },
+  "default_pixel_differences": {
+    "₆": 2013,
+    "₉": 2502
+  },
+  "other_checks": {
+    "SKIP": 62,
+    "PASS": 130,
+    "INFO": 13,
+    "WARN": 6
+  },
+  "interpolation_issues": "unreported in initial and earlier repair audits"
+}

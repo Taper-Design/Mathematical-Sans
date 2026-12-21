@@ -1,0 +1,18 @@
+{
+  "sha256": "ffd034a93cd5f9497ab41963c83b624955c9e79be719134ca0c3ab6fe2b6f708",
+  "glyph": "Ŏ",
+  "accent_points_before": 311,
+  "accent_points_after": 39,
+  "crossing_weights": [],
+  "integer_weights_tested": 501,
+  "advance_differences": 0,
+  "freetype_cases": 10608,
+  "default_pixel_difference_cases": 2649,
+  "individual_interpolation": "PASS",
+  "other_checks": {
+    "SKIP": 62,
+    "PASS": 130,
+    "INFO": 13,
+    "WARN": 6
+  }
+}

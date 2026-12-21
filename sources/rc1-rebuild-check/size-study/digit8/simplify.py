@@ -1,0 +1,77 @@
+from array import array
+from pathlib import Path
+import json
+
+import numpy as np
+from fontTools.ttLib import TTFont
+from fontTools.misc.roundTools import otRound
+from fontTools.ttLib.tables._g_l_y_f import GlyphCoordinates
+
+out = Path(__file__).resolve().parent
+source = out.parents[1] / 'mathematicalsans' / 'MathematicalSans[wght].ttf'
+font = TTFont(source, recalcTimestamp=False)
+name = font.getBestCmap()[ord('8')]
+table = font['glyf']
+glyph = table[name]
+assert all(flag == 1 for flag in glyph.flags)
+coords, controls = table._getCoordinatesAndControls(name, font['hmtx'].metrics)
+variations = font['gvar'].variations[name]
+weights = (200, 300, 400, 500, 700)
+master_coords = []
+for weight in weights:
+    glyphset = font.getGlyphSet(location={'wght':weight})
+    from fontTools.pens.recordingPen import RecordingPen
+    pen = RecordingPen()
+    glyphset[name].draw(pen)
+    master_coords.append([args[0] for cmd,args in pen.value if cmd in ('moveTo','lineTo')])
+points = np.asarray(master_coords, dtype=float)
+assert points.shape == (5, len(glyph.coordinates), 2)
+tolerance = 2.0
+
+def retain(points):
+    keep = {0, points.shape[1] - 1, *points.argmin(axis=1).ravel(), *points.argmax(axis=1).ravel()}
+    landmarks = sorted(keep)
+    pending = list(zip(landmarks, landmarks[1:]))
+    while pending:
+        left, right = pending.pop()
+        if right - left < 2:
+            continue
+        chord = points[:, right] - points[:, left]
+        offsets = points[:, left + 1:right] - points[:, left:left+1]
+        denom = np.square(chord).sum()
+        position = np.einsum('kni,ki->n', offsets, chord) / denom if denom else np.zeros(right-left-1)
+        position = np.clip(position, 0, 1)
+        error = np.linalg.norm(offsets - chord[:,None] * position[None,:,None], axis=2).max(axis=0)
+        pivot = int(error.argmax())
+        if error[pivot] > tolerance or np.any(np.diff(position)<0):
+            mid = left + pivot + 1
+            keep.add(mid)
+            pending.extend(((left, mid), (mid, right)))
+    return sorted(keep)
+
+for variation in variations:
+    variation.calcInferredDeltas(coords, controls.endPts)
+    variation.coordinates = [tuple(map(otRound, point)) for point in variation.coordinates]
+
+selected, ends = [], []
+start=0
+for end in glyph.endPtsOfContours:
+    ring = points[:, start:end+1]
+    ring = np.concatenate((ring, ring[:, :1]), axis=1)
+    kept = retain(ring)[:-1]
+    assert len(kept)>=3
+    selected.extend(start+i for i in kept)
+    ends.append(len(selected)-1)
+    start=end+1
+before=len(glyph.coordinates)
+glyph.coordinates=GlyphCoordinates([glyph.coordinates[i] for i in selected])
+glyph.flags=array('B',[1]*len(selected))
+glyph.endPtsOfContours=ends
+for variation in variations:
+    variation.coordinates=[variation.coordinates[i] for i in selected]+variation.coordinates[-4:]
+    new_coords, _ = table._getCoordinatesAndControls(name, font['hmtx'].metrics)
+    variation.optimize(new_coords, ends, tolerance=0)
+target=out/source.name
+font.save(target)
+print(before,len(selected),source.stat().st_size,target.stat().st_size)
+(out/'Simplification.json').write_text(json.dumps({'before_points':before,'after_points':len(selected),'before_bytes':source.stat().st_size,'after_bytes':target.stat().st_size,'master_tolerance_units':tolerance},indent=2)+'\n')
