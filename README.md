@@ -7,7 +7,18 @@ Mathematical Sans is an original, open-source geometric sans serif typeface desi
 
 Its design explores mathematical proportions, symmetry, and geometric continuity.
 
-## Typeface — Version 1.009
+## Development preview — v1.012 RC1
+
+A new variable-font evaluation candidate is available:
+
+- [Download v1.012 RC1 (TTF, WOFF, OFL and QA)](releases/v1.012-rc1/Mathematical-Sans-v1.012-RC1.zip)
+- [Release candidate notes](releases/v1.012-rc1/README.md)
+- 1,000 Unicode codepoints; 1,165 glyphs; weight axis 200–700
+- Fontspector: FATAL 0 / ERROR 0 / FAIL 0 / WARN 3
+
+This preview is not a Google Fonts-approved release. The stable v1.009 files and their editable sources remain below; the RC1 matching build sources are not yet synchronized.
+
+## Stable typeface — Version 1.009
 
 - ExtraLight (200)
 - Light (300)
