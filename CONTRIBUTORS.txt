@@ -1,1 +1,4 @@
-Takashi Nagai
+# Human contributors to Mathematical Sans.
+# Name <email address>
+
+Takashi Nagai <cast@taper.design>
