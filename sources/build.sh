@@ -16,7 +16,8 @@ python "$TOOLS/assemble_kerning.py" 'build/MathematicalSans-Substitution[wght].t
 python "$TOOLS/optimization/optimize.py" 'build/MathematicalSansIntegratedPreview[wght].ttf' 'build/MathematicalSansSparsePreview[wght].ttf' sources "$TOOLS/optimization/supports.json" qa/sparse-recovery.json
 python "$TOOLS/optimization/resolve_ambiguous.py" apply 'build/MathematicalSansSparsePreview[wght].ttf' 'build/MathematicalSansOptimizedPreview[wght].ttf' sources "$TOOLS/optimization/ambiguous-variations.json" qa/ambiguity-resolution.json
 python "$TOOLS/finalize_release.py" 'build/MathematicalSansOptimizedPreview[wght].ttf' 'build/MathematicalSans-Base[wght].ttf' "$TOOLS/restore/overlap-flags.json" qa/finalization.json
-python "$TOOLS/assemble_latin_plus.py" 'build/MathematicalSans-Base[wght].ttf' sources 'build/MathematicalSans[wght].ttf' qa/latin-plus-assembly.json
+python "$TOOLS/assemble_latin_plus.py" 'build/MathematicalSans-Base[wght].ttf' sources 'build/MathematicalSans-Pre-ANG[wght].ttf' qa/latin-plus-assembly.json
+python "$TOOLS/correct_ang.py" 'build/MathematicalSans-Pre-ANG[wght].ttf' 'build/MathematicalSans[wght].ttf' "$TOOLS/ang-200-deltas.json"
 
 # Publish only the final completed binary; intermediate files are not artifacts.
 cp "build/MathematicalSans[wght].ttf" "fonts/.MathematicalSans-build.tmp"

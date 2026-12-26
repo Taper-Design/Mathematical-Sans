@@ -1,0 +1,68 @@
+INFO:fontmake.font_project:Loading 11 DesignSpace source UFOs
+INFO:fontmake.font_project:Building variable fonts build/MathematicalSans-Recovery[wght].ttf
+INFO:fontmake.font_project:Generated preliminary openTypeCategories from GlyphData.xml: 19 mark, 0 ligature
+INFO:ufo2ft:Features are compatible across masters; building later
+INFO:ufo2ft:Pre-processing glyphs
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-ExtraLight
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-ExtraLight250
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-Light
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-Light350
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-Regular
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-Regular450
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-Medium
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-Medium550
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-SemiBold
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-SemiBold650
+INFO:ufo2ft:Building OpenType tables for MathematicalSans-Bold
+INFO:ufo2ft:Building variable font: MathematicalSans-VF
+INFO:fontTools.varLib:Axes:
+[{'axisLabels': [],
+  'axisOrdering': None,
+  'default': 400.0,
+  'hidden': False,
+  'labelNames': {'en': 'Weight'},
+  'map': [],
+  'maximum': 700.0,
+  'minimum': 200.0,
+  'name': 'Weight',
+  'tag': 'wght'}]
+INFO:fontTools.varLib:Internal master locations:
+[{'Weight': 200.0},
+ {'Weight': 250.0},
+ {'Weight': 300.0},
+ {'Weight': 350.0},
+ {'Weight': 400.0},
+ {'Weight': 450.0},
+ {'Weight': 500.0},
+ {'Weight': 550.0},
+ {'Weight': 600.0},
+ {'Weight': 650.0},
+ {'Weight': 700.0}]
+INFO:fontTools.varLib:Internal axis supports:
+{'Weight': [200.0, 400.0, 700.0]}
+INFO:fontTools.varLib:Normalized master locations:
+[{'Weight': -1.0},
+ {'Weight': -0.75},
+ {'Weight': -0.5},
+ {'Weight': -0.25},
+ {'Weight': 0.0},
+ {'Weight': 0.16666666666666666},
+ {'Weight': 0.3333333333333333},
+ {'Weight': 0.5},
+ {'Weight': 0.6666666666666666},
+ {'Weight': 0.8333333333333334},
+ {'Weight': 1.0}]
+INFO:fontTools.varLib:Index of base master: 4
+INFO:fontTools.varLib:Building variable font
+INFO:fontTools.varLib:Loading master fonts
+INFO:fontTools.varLib:Generating fvar
+INFO:fontTools.varLib:Building variations tables
+INFO:fontTools.varLib:Generating avar
+INFO:fontTools.varLib:No need for avar
+INFO:fontTools.varLib:Generating MVAR
+INFO:fontTools.varLib:Generating HVAR
+INFO:fontTools.varLib:Generating gvar
+INFO:fontTools.varLib:Merging TT hinting
+INFO:ufo2ft:Compiling variable features for MathematicalSans-VF
+INFO:fontmake.font_project:Saving build/MathematicalSans-Recovery[wght].ttf
+recovered 1014 fallback 87 unchanged 74 gvar 1475648 757654

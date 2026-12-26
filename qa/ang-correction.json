@@ -1,0 +1,39 @@
+{
+  "base_sha256": "d5cfc90d103f8c6bfecb65ffd4746fc95edbd5735f98c4253671f11b15328b71",
+  "candidate_sha256": "09c48c16a3c7443d1bd0a899272bcd75ef4fc9b20eded5f8a45293eee4fab85f",
+  "encoded": 1043,
+  "glyphs": 1217,
+  "changed_tables": [
+    "head",
+    "gvar"
+  ],
+  "corrected_glyphs": [
+    "A",
+    "N",
+    "G"
+  ],
+  "unchanged_weights": [
+    300,
+    700
+  ],
+  "exact_outline_checks_at_integer_weights_300_700": 1203,
+  "approved_200_exact": true,
+  "checked_intermediate_weights": [
+    210,
+    225,
+    250,
+    275,
+    290
+  ],
+  "all_advance_tables_unchanged": true,
+  "note": "Composite glyphs referencing corrected bases inherit the correction. Full FontBakery not yet run; preview not release.",
+  "rebuild_raw_table_differences": [
+    "head",
+    "GPOS",
+    "GSUB"
+  ],
+  "rebuild_GPOS_GSUB_TTX_identical": true,
+  "rebuild_normalized_head_identical": true,
+  "rebuild_gvar_identical": true,
+  "clean_rebuilt_sha256": "227c5548b3996ee00eea59d0ffc639b8a0a308d6d460c5ec2ef4921ea0ed52f4"
+}

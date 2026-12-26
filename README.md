@@ -11,6 +11,22 @@ AI-assisted design prototyping and font engineering were used.
 
 [Typeface samples and tester](https://taper.design/mathematical-sans/)
 
+## ANG low-weight revision (2026-12-26)
+
+This development branch preserves the submitted Sync 10 checkpoint on
+`v1.012-rc1-sync10`. The approved A, N and G outline corrections affect
+weight 200 and taper to zero at 300. The base masters are unchanged;
+`sources/build.sh` applies the recorded variation deltas as a final step.
+Weights 300–700 are unchanged, and character count, glyph count,
+advance widths and numeric features are preserved. Composite glyphs
+referencing the corrected bases inherit the low-weight adjustment.
+The clean rebuild has identical gvar and decompiled GPOS/GSUB data;
+raw layout serialization and head checksums can differ. See
+[ANG correction QA](qa/ang-correction.json). Full FontBakery retesting
+and fresh native Windows testing are pending. This is not a new release
+or a Google Fonts acceptance claim. The specimen and Sync 10 baseline
+records below remain historical.
+
 ## Build from source
 
 The v1.012 RC1 Source Sync 10 candidate is an upstream-layout preparation
@@ -68,8 +84,8 @@ FontBakery/Fontspector proof records are historical, and native Windows
 tests have not been repeated. Vendor ID and Google Fonts onboarding
 remain pending. No adoption or release is claimed.
 
-The exact source geometry and font are preserved while organizing the
-build structure. Dependencies are pinned to the observed local tool
+Apart from the ANG low-weight correction described above, the Sync 10
+geometry and font data are preserved. Dependencies are pinned to the observed local tool
 versions; an independent fresh pip installation and hosted CI were not
 performed in this environment.
 
