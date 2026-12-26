@@ -1,0 +1,62 @@
+{
+  "added_glyphs": 42,
+  "added_characters": 43,
+  "masters": [
+    {
+      "weight": 200,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    },
+    {
+      "weight": 250,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    },
+    {
+      "weight": 300,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    },
+    {
+      "weight": 350,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    },
+    {
+      "weight": 400,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    },
+    {
+      "weight": 450,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    },
+    {
+      "weight": 500,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    },
+    {
+      "weight": 550,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    },
+    {
+      "weight": 600,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    },
+    {
+      "weight": 650,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    },
+    {
+      "weight": 700,
+      "max_point_error": 0,
+      "glyphs_checked": 42
+    }
+  ],
+  "variation_deltas_from_UFO": true
+}

@@ -1,0 +1,168 @@
+{
+  "source_sha256": "665a360853aa855ed7837cb76b33ac0637dc20acbe8e9d97db06a7212272b3d2",
+  "source_encoded": 1043,
+  "source_glyphs": 1217,
+  "simulated_union_encoded": 1023,
+  "missing_count": 20,
+  "design_glyphset_counts": {
+    "GF_Latin_Core": {
+      "present": 319,
+      "total": 319,
+      "omitted": 8
+    },
+    "GF_Latin_Plus": {
+      "present": 110,
+      "total": 110,
+      "omitted": 4
+    },
+    "GF_Latin_Vietnamese": {
+      "present": 138,
+      "total": 231,
+      "omitted": 3
+    },
+    "GF_Greek_Core": {
+      "present": 197,
+      "total": 197,
+      "omitted": 0
+    },
+    "GF_Greek_Plus": {
+      "present": 115,
+      "total": 238,
+      "omitted": 2
+    },
+    "GF_Greek_Pro": {
+      "present": 11,
+      "total": 82,
+      "omitted": 1
+    },
+    "GF_Greek_Expert": {
+      "present": 0,
+      "total": 0,
+      "omitted": 0
+    }
+  },
+  "category_counts": {
+    "Latin letter": 2,
+    "combining mark": 9,
+    "layout separator": 2,
+    "spacing diacritic": 3,
+    "symbol/punctuation": 4
+  },
+  "canonical_affected_precomposed": 155,
+  "canonical_shape_tests": 1860,
+  "canonical_matches": 1752,
+  "canonical_notdef": 108,
+  "canonical_original_notdef": 0,
+  "explicit_tests": 108,
+  "explicit_union_notdef": 96,
+  "explicit_original_notdef": 0,
+  "optional_subset_coverage": {
+    "vietnamese": {
+      "unique_defined": 115,
+      "font_matches": 20,
+      "remaining_recovered": [
+        "U+1EBC",
+        "U+1EBD"
+      ]
+    },
+    "thai": {
+      "unique_defined": 99,
+      "font_matches": 5,
+      "remaining_recovered": [
+        "U+0E3F"
+      ]
+    },
+    "cyrillic": {
+      "unique_defined": 106,
+      "font_matches": 4,
+      "remaining_recovered": [
+        "U+2116"
+      ]
+    },
+    "adlam": {
+      "unique_defined": 149,
+      "font_matches": 51,
+      "remaining_recovered": [
+        "U+2021",
+        "U+2030"
+      ]
+    },
+    "canadian-aboriginal": {
+      "unique_defined": 738,
+      "font_matches": 10,
+      "remaining_recovered": [
+        "U+02D8",
+        "U+02D9",
+        "U+02DB"
+      ]
+    },
+    "yi": {
+      "unique_defined": 1304,
+      "font_matches": 9,
+      "remaining_recovered": [
+        "U+02D8",
+        "U+02D9",
+        "U+02DB"
+      ]
+    },
+    "old-permic": {
+      "unique_defined": 56,
+      "font_matches": 9,
+      "remaining_recovered": [
+        "U+0306",
+        "U+0313"
+      ]
+    },
+    "tifinagh": {
+      "unique_defined": 77,
+      "font_matches": 9,
+      "remaining_recovered": [
+        "U+0306"
+      ]
+    },
+    "duployan": {
+      "unique_defined": 162,
+      "font_matches": 7,
+      "remaining_recovered": [
+        "U+030A"
+      ]
+    },
+    "syriac": {
+      "unique_defined": 165,
+      "font_matches": 27,
+      "remaining_recovered": [
+        "U+030A"
+      ]
+    },
+    "cherokee": {
+      "unique_defined": 186,
+      "font_matches": 8,
+      "remaining_recovered": [
+        "U+030B",
+        "U+030C"
+      ]
+    },
+    "osage": {
+      "unique_defined": 81,
+      "font_matches": 6,
+      "remaining_recovered": [
+        "U+030B"
+      ]
+    },
+    "tai-le": {
+      "unique_defined": 64,
+      "font_matches": 8,
+      "remaining_recovered": [
+        "U+030C"
+      ]
+    },
+    "todhri": {
+      "unique_defined": 62,
+      "font_matches": 6,
+      "remaining_recovered": [
+        "U+0313"
+      ]
+    }
+  },
+  "warning": "Local union simulation, not production API; per-subset fonts and CSS fallback can differ."
+}

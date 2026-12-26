@@ -1,0 +1,21 @@
+codepoint,name,category,design_glyphsets,other_delivery_subsets,decomposition_dependents,dependents_in_union,direct_cmap_in_full,direct_cmap_in_simulated_subset
+U+02D8,BREVE,spacing diacritic,GF_Latin_Core,canadian-aboriginal; yi,0,0,True,False
+U+02D9,DOT ABOVE,spacing diacritic,GF_Latin_Core; GF_Greek_Pro,canadian-aboriginal; yi,0,0,True,False
+U+02DB,OGONEK,spacing diacritic,GF_Latin_Core,canadian-aboriginal; yi,0,0,True,False
+U+0306,COMBINING BREVE,combining mark,GF_Latin_Core; GF_Latin_Vietnamese,old-permic; tifinagh,12,12,True,False
+U+030A,COMBINING RING ABOVE,combining mark,GF_Latin_Core,duployan; syriac,4,4,True,False
+U+030B,COMBINING DOUBLE ACUTE ACCENT,combining mark,GF_Latin_Core,cherokee; osage,4,4,True,False
+U+030C,COMBINING CARON,combining mark,GF_Latin_Core,cherokee; tai-le,30,30,True,False
+U+0313,COMBINING COMMA ABOVE,combining mark,,old-permic; todhri,44,44,True,False
+U+0314,COMBINING REVERSED COMMA ABOVE,combining mark,,,46,46,True,False
+U+0328,COMBINING OGONEK,combining mark,GF_Latin_Core,,8,8,True,False
+U+0342,COMBINING GREEK PERISPOMENI,combining mark,GF_Greek_Plus,,26,26,True,False
+U+0345,COMBINING GREEK YPOGEGRAMMENI,combining mark,GF_Greek_Plus,,0,0,True,False
+U+0E3F,THAI CURRENCY SYMBOL BAHT,symbol/punctuation,GF_Latin_Plus,thai,0,0,True,False
+U+1EBC,LATIN CAPITAL LETTER E WITH TILDE,Latin letter,GF_Latin_Vietnamese,vietnamese,0,0,True,False
+U+1EBD,LATIN SMALL LETTER E WITH TILDE,Latin letter,GF_Latin_Vietnamese,vietnamese,0,0,True,False
+U+2021,DOUBLE DAGGER,symbol/punctuation,GF_Latin_Plus,adlam,0,0,True,False
+U+2028,LINE SEPARATOR,layout separator,,,0,0,True,False
+U+2029,PARAGRAPH SEPARATOR,layout separator,,,0,0,True,False
+U+2030,PER MILLE SIGN,symbol/punctuation,GF_Latin_Plus,adlam,0,0,True,False
+U+2116,NUMERO SIGN,symbol/punctuation,GF_Latin_Plus,cyrillic,0,0,True,False

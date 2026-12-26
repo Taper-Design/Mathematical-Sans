@@ -1,0 +1,8 @@
+languagesystem DFLT dflt;
+feature kern {
+    pos uni0030.pnum uni0031.pnum -35;
+    pos uni0031.pnum uni0030.pnum -25;
+    pos uni0031.pnum uni0032.pnum -35;
+    pos uni0032.pnum uni0031.pnum -25;
+    pos uni0031.pnum uni0031.pnum -10;
+} kern;

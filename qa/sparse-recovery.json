@@ -1,0 +1,4227 @@
+{
+  "before_gvar": 1475648,
+  "recovered": [
+    {
+      "glyph": ".notdef",
+      "fit_error": 0.0026549482743405406
+    },
+    {
+      "glyph": "A",
+      "fit_error": 0.005005188304949115
+    },
+    {
+      "glyph": "B",
+      "fit_error": 0.0042116828419693775
+    },
+    {
+      "glyph": "C",
+      "fit_error": 0.005676616004393509
+    },
+    {
+      "glyph": "D",
+      "fit_error": 0.0029909052066159347
+    },
+    {
+      "glyph": "E",
+      "fit_error": 0.006225965940302558
+    },
+    {
+      "glyph": "F",
+      "fit_error": 0.005066227186716787
+    },
+    {
+      "glyph": "G",
+      "fit_error": 0.009827259964595214
+    },
+    {
+      "glyph": "H",
+      "fit_error": 0.0024415552707068855
+    },
+    {
+      "glyph": "I",
+      "fit_error": 0.0022887485123206375
+    },
+    {
+      "glyph": "J",
+      "fit_error": 0.005676616004393509
+    },
+    {
+      "glyph": "K",
+      "fit_error": 0.005615577122625837
+    },
+    {
+      "glyph": "L",
+      "fit_error": 0.004333760605504722
+    },
+    {
+      "glyph": "M",
+      "fit_error": 0.008057132393332722
+    },
+    {
+      "glyph": "N",
+      "fit_error": 0.006225965940302558
+    },
+    {
+      "glyph": "O",
+      "fit_error": 0.0026244316274599555
+    },
+    {
+      "glyph": "P",
+      "fit_error": 0.0028077885613129183
+    },
+    {
+      "glyph": "Q",
+      "fit_error": 0.003997680734954656
+    },
+    {
+      "glyph": "R",
+      "fit_error": 0.005310382713787476
+    },
+    {
+      "glyph": "S",
+      "fit_error": 0.004883110541413771
+    },
+    {
+      "glyph": "T",
+      "fit_error": 0.004089605078434033
+    },
+    {
+      "glyph": "U",
+      "fit_error": 0.005493499359090492
+    },
+    {
+      "glyph": "V",
+      "fit_error": 0.006348043703837902
+    },
+    {
+      "glyph": "W",
+      "fit_error": 0.008118171275100394
+    },
+    {
+      "glyph": "X",
+      "fit_error": 0.0037840642071103048
+    },
+    {
+      "glyph": "Y",
+      "fit_error": 0.0038454495513633447
+    },
+    {
+      "glyph": "Z",
+      "fit_error": 0.006287004821956543
+    },
+    {
+      "glyph": "a",
+      "fit_error": 0.003051944088383607
+    },
+    {
+      "glyph": "b",
+      "fit_error": 0.0032042479172673666
+    },
+    {
+      "glyph": "c",
+      "fit_error": 0.0055545382408581645
+    },
+    {
+      "glyph": "d",
+      "fit_error": 0.003295797857731486
+    },
+    {
+      "glyph": "e",
+      "fit_error": 0.005310382713787476
+    },
+    {
+      "glyph": "f",
+      "fit_error": 0.005172571637899637
+    },
+    {
+      "glyph": "g",
+      "fit_error": 0.0043638804968111344
+    },
+    {
+      "glyph": "h",
+      "fit_error": 0.0036623329060603282
+    },
+    {
+      "glyph": "i",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "j",
+      "fit_error": 0.003540255142524984
+    },
+    {
+      "glyph": "k",
+      "fit_error": 0.003540255142524984
+    },
+    {
+      "glyph": "l",
+      "fit_error": 0.0022887485123206375
+    },
+    {
+      "glyph": "m",
+      "fit_error": 0.003936647441179275
+    },
+    {
+      "glyph": "n",
+      "fit_error": 0.0033571384972219676
+    },
+    {
+      "glyph": "o",
+      "fit_error": 0.002410815099693764
+    },
+    {
+      "glyph": "p",
+      "fit_error": 0.0033873477982382383
+    },
+    {
+      "glyph": "q",
+      "fit_error": 0.0034178644450690854
+    },
+    {
+      "glyph": "r",
+      "fit_error": 0.0035704476792375317
+    },
+    {
+      "glyph": "s",
+      "fit_error": 0.004822071659646099
+    },
+    {
+      "glyph": "t",
+      "fit_error": 0.005066227186716787
+    },
+    {
+      "glyph": "u",
+      "fit_error": 0.0034181773789896397
+    },
+    {
+      "glyph": "v",
+      "fit_error": 0.005371421595555148
+    },
+    {
+      "glyph": "w",
+      "fit_error": 0.005798693767928853
+    },
+    {
+      "glyph": "x",
+      "fit_error": 0.0038454495513633447
+    },
+    {
+      "glyph": "y",
+      "fit_error": 0.00543246047732282
+    },
+    {
+      "glyph": "z",
+      "fit_error": 0.006316945894099035
+    },
+    {
+      "glyph": "uni0030",
+      "fit_error": 0.00231926515915859
+    },
+    {
+      "glyph": "uni0031",
+      "fit_error": 0.0072636269302392975
+    },
+    {
+      "glyph": "uni0032",
+      "fit_error": 0.005737654886161181
+    },
+    {
+      "glyph": "uni0033",
+      "fit_error": 0.007354511886262571
+    },
+    {
+      "glyph": "uni0034",
+      "fit_error": 0.004394799487272394
+    },
+    {
+      "glyph": "uni0035",
+      "fit_error": 0.004699993896110755
+    },
+    {
+      "glyph": "uni0036",
+      "fit_error": 0.005493499359090492
+    },
+    {
+      "glyph": "uni0037",
+      "fit_error": 0.004333760605504722
+    },
+    {
+      "glyph": "uni0038",
+      "fit_error": 0.0031432146235772507
+    },
+    {
+      "glyph": "uni0039",
+      "fit_error": 0.005493499359090492
+    },
+    {
+      "glyph": "uni002B",
+      "fit_error": 0.0037844106695956725
+    },
+    {
+      "glyph": "uni002D",
+      "fit_error": 0.0036623329060603282
+    },
+    {
+      "glyph": "uni2212",
+      "fit_error": 0.004516877250807738
+    },
+    {
+      "glyph": "uni003D",
+      "fit_error": 0.004516877250807738
+    },
+    {
+      "glyph": "uni00D7",
+      "fit_error": 0.004028566196666361
+    },
+    {
+      "glyph": "uni00F7",
+      "fit_error": 0.004516877250807738
+    },
+    {
+      "glyph": "uni00B1",
+      "fit_error": 0.004761032777878427
+    },
+    {
+      "glyph": "uni2213",
+      "fit_error": 0.004516877250807738
+    },
+    {
+      "glyph": "uni2260",
+      "fit_error": 0.004945043109302105
+    },
+    {
+      "glyph": "uni2248",
+      "fit_error": 0.0034181773789896397
+    },
+    {
+      "glyph": "uni2261",
+      "fit_error": 0.004516877250807738
+    },
+    {
+      "glyph": "uni003C",
+      "fit_error": 0.005859732649696525
+    },
+    {
+      "glyph": "uni003E",
+      "fit_error": 0.004150643960201705
+    },
+    {
+      "glyph": "uni2264",
+      "fit_error": 0.006103888176767214
+    },
+    {
+      "glyph": "uni2265",
+      "fit_error": 0.0046389550143430824
+    },
+    {
+      "glyph": "uni221A",
+      "fit_error": 0.00494414942329513
+    },
+    {
+      "glyph": "uni03C0",
+      "fit_error": 0.005798693767815166
+    },
+    {
+      "glyph": "uni2211",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni220F",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni222B",
+      "fit_error": 0.00543246047732282
+    },
+    {
+      "glyph": "uni221E",
+      "fit_error": 0.0029298663248482626
+    },
+    {
+      "glyph": "uni2206",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0394",
+      "fit_error": 0.0037844106695956725
+    },
+    {
+      "glyph": "uni2202",
+      "fit_error": 0.0059818104132318695
+    },
+    {
+      "glyph": "uni2207",
+      "fit_error": 0.0037844106695956725
+    },
+    {
+      "glyph": "uni2208",
+      "fit_error": 0.0055545382408581645
+    },
+    {
+      "glyph": "uni2205",
+      "fit_error": 0.003967527315012376
+    },
+    {
+      "glyph": "uni2192",
+      "fit_error": 0.00427272172373705
+    },
+    {
+      "glyph": "uni2190",
+      "fit_error": 0.0073246658121206565
+    },
+    {
+      "glyph": "uni002E",
+      "fit_error": 0.0023194775071715412
+    },
+    {
+      "glyph": "uni002C",
+      "fit_error": 0.0028990814489446848
+    },
+    {
+      "glyph": "uni003A",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni003B",
+      "fit_error": 0.0028990814489446848
+    },
+    {
+      "glyph": "uni0021",
+      "fit_error": 0.003051944088383607
+    },
+    {
+      "glyph": "uni003F",
+      "fit_error": 0.004974213433428076
+    },
+    {
+      "glyph": "uni0027",
+      "fit_error": 0.0023194775071715412
+    },
+    {
+      "glyph": "uni0022",
+      "fit_error": 0.0023194775071715412
+    },
+    {
+      "glyph": "uni0028",
+      "fit_error": 0.005737654886161181
+    },
+    {
+      "glyph": "uni0029",
+      "fit_error": 0.0029298663248482626
+    },
+    {
+      "glyph": "uni005B",
+      "fit_error": 0.008118171275100394
+    },
+    {
+      "glyph": "uni005D",
+      "fit_error": 0.003906488433131017
+    },
+    {
+      "glyph": "uni002F",
+      "fit_error": 0.0034792162608709987
+    },
+    {
+      "glyph": "uni005C",
+      "fit_error": 0.003906488433131017
+    },
+    {
+      "glyph": "uni005F",
+      "fit_error": 0.004028566196666361
+    },
+    {
+      "glyph": "uni007C",
+      "fit_error": 0.00323506073380031
+    },
+    {
+      "glyph": "uni0025",
+      "fit_error": 0.0034181773789896397
+    },
+    {
+      "glyph": "uni00B0",
+      "fit_error": 0.00231926515915859
+    },
+    {
+      "glyph": "uni005E",
+      "fit_error": 0.0037233717878280004
+    },
+    {
+      "glyph": "uni002A",
+      "fit_error": 0.0042116828419693775
+    },
+    {
+      "glyph": "uni0023",
+      "fit_error": 0.006348043703837902
+    },
+    {
+      "glyph": "uni00B7",
+      "fit_error": 0.0023194775071715412
+    },
+    {
+      "glyph": "uni00B2",
+      "fit_error": 0.006103888176767214
+    },
+    {
+      "glyph": "uni00B3",
+      "fit_error": 0.004394799487272394
+    },
+    {
+      "glyph": "uni2032",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni2033",
+      "fit_error": 0.003112982970151279
+    },
+    {
+      "glyph": "dotlessi.proto",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "uni00C0",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00C1",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00C2",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00C4",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00C5",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00C7",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00C8",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00C9",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00CA",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00CB",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00CC",
+      "fit_error": 0.002197399743636197
+    },
+    {
+      "glyph": "uni00CD",
+      "fit_error": 0.002197399743636197
+    },
+    {
+      "glyph": "uni00CE",
+      "fit_error": 0.002197399743636197
+    },
+    {
+      "glyph": "uni00CF",
+      "fit_error": 0.002197399743636197
+    },
+    {
+      "glyph": "uni00D1",
+      "fit_error": 0.006164927058648573
+    },
+    {
+      "glyph": "uni00D2",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00D3",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00D4",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00D5",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00D6",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00D9",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00DA",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00DB",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00DC",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00DD",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00E0",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00E1",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00E2",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00E3",
+      "fit_error": 0.003112982970151279
+    },
+    {
+      "glyph": "uni00E4",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00E5",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00E7",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00E8",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00E9",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00EA",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00EB",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00EC",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "uni00ED",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "uni00EE",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "uni00EF",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "uni00F1",
+      "fit_error": 0.0034181773789896397
+    },
+    {
+      "glyph": "uni00F2",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00F3",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00F4",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00F5",
+      "fit_error": 0.002410815099693764
+    },
+    {
+      "glyph": "uni00F6",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00F9",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00FA",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00FB",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00FC",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00FD",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni00FF",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0106",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0107",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0108",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0109",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni011C",
+      "fit_error": 0.009827259964595214
+    },
+    {
+      "glyph": "uni011D",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0122",
+      "fit_error": 0.009827259964595214
+    },
+    {
+      "glyph": "uni0123",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0124",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0125",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0128",
+      "fit_error": 0.002197399743636197
+    },
+    {
+      "glyph": "uni0129",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "uni0134",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0135",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0136",
+      "fit_error": 0.003540255142524984
+    },
+    {
+      "glyph": "uni0137",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0139",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni013A",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni013B",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni013C",
+      "fit_error": 0.002197399743636197
+    },
+    {
+      "glyph": "uni0143",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0144",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0145",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0146",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0154",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0155",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0156",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0157",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni015A",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni015B",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni015C",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni015D",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni015E",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni015F",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0162",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0163",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0168",
+      "fit_error": 0.005554538240744478
+    },
+    {
+      "glyph": "uni0169",
+      "fit_error": 0.0034181773789896397
+    },
+    {
+      "glyph": "uni016E",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni016F",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0174",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0175",
+      "fit_error": 0.005798693767928853
+    },
+    {
+      "glyph": "uni0176",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0177",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0178",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0179",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni017A",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni01F4",
+      "fit_error": 0.009827259964595214
+    },
+    {
+      "glyph": "uni01F5",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni01F8",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni01F9",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0228",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0229",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0300",
+      "fit_error": 0.001342855398888787
+    },
+    {
+      "glyph": "uni0301",
+      "fit_error": 0.0009766221082827542
+    },
+    {
+      "glyph": "uni0302",
+      "fit_error": 0.0009766221082827542
+    },
+    {
+      "glyph": "uni0303",
+      "fit_error": 0.0015259720441918034
+    },
+    {
+      "glyph": "uni0304",
+      "fit_error": 0.0009155832265150821
+    },
+    {
+      "glyph": "uni0306",
+      "fit_error": 0.0028688274430805905
+    },
+    {
+      "glyph": "uni0307",
+      "fit_error": 0.0010986998718180985
+    },
+    {
+      "glyph": "uni0308",
+      "fit_error": 0.0014038942806564592
+    },
+    {
+      "glyph": "uni030A",
+      "fit_error": 0.0007018828771130359
+    },
+    {
+      "glyph": "uni030B",
+      "fit_error": 0.0014649331624241313
+    },
+    {
+      "glyph": "uni030C",
+      "fit_error": 0.0018922053347978363
+    },
+    {
+      "glyph": "uni0326",
+      "fit_error": 0.0007935054629797378
+    },
+    {
+      "glyph": "uni0327",
+      "fit_error": 0.0009766221082827542
+    },
+    {
+      "glyph": "uni0328",
+      "fit_error": 0.001342855398888787
+    },
+    {
+      "glyph": "uni0237",
+      "fit_error": 0.003540255142524984
+    },
+    {
+      "glyph": "uni0100",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0101",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0103",
+      "fit_error": 0.003112982970151279
+    },
+    {
+      "glyph": "uni0104",
+      "fit_error": 0.003174021851918951
+    },
+    {
+      "glyph": "uni0105",
+      "fit_error": 0.0034483810918857216
+    },
+    {
+      "glyph": "uni010A",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni010B",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni010C",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni010D",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni010E",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni010F",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0112",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0113",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0116",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0117",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0118",
+      "fit_error": 0.005798693767928853
+    },
+    {
+      "glyph": "uni0119",
+      "fit_error": 0.005371421595555148
+    },
+    {
+      "glyph": "uni011A",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni011B",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni011E",
+      "fit_error": 0.009827259964595214
+    },
+    {
+      "glyph": "uni011F",
+      "fit_error": 0.004302847203177862
+    },
+    {
+      "glyph": "uni0120",
+      "fit_error": 0.009827259964595214
+    },
+    {
+      "glyph": "uni0121",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni012A",
+      "fit_error": 0.002197399743636197
+    },
+    {
+      "glyph": "uni012B",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "uni012E",
+      "fit_error": 0.0020142830983331805
+    },
+    {
+      "glyph": "uni012F",
+      "fit_error": 0.0020142830983331805
+    },
+    {
+      "glyph": "uni0130",
+      "fit_error": 0.002288748512313532
+    },
+    {
+      "glyph": "uni013D",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni013E",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0147",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0148",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0150",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0151",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0158",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0159",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0160",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0161",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0164",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0165",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni016A",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni016B",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0170",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0171",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0172",
+      "fit_error": 0.007263626930352984
+    },
+    {
+      "glyph": "uni0173",
+      "fit_error": 0.003540255142524984
+    },
+    {
+      "glyph": "uni017B",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni017C",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni017D",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni017E",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0218",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0219",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni021A",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni021B",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni1E80",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni1E81",
+      "fit_error": 0.005798693767928853
+    },
+    {
+      "glyph": "uni1E82",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni1E83",
+      "fit_error": 0.005798693767928853
+    },
+    {
+      "glyph": "uni1E84",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni1E85",
+      "fit_error": 0.005798693767928853
+    },
+    {
+      "glyph": "uni1EF2",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni1EF3",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0060",
+      "fit_error": 0.001342855398888787
+    },
+    {
+      "glyph": "uni007E",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "uni00A8",
+      "fit_error": 0.0019532442165655084
+    },
+    {
+      "glyph": "uni00B4",
+      "fit_error": 0.0012818165171211149
+    },
+    {
+      "glyph": "uni00B8",
+      "fit_error": 0.001342855398888787
+    },
+    {
+      "glyph": "uni02C6",
+      "fit_error": 0.0009766221082827542
+    },
+    {
+      "glyph": "uni02C7",
+      "fit_error": 0.0018922053346841494
+    },
+    {
+      "glyph": "uni02D8",
+      "fit_error": 0.0028688274429669036
+    },
+    {
+      "glyph": "uni02D9",
+      "fit_error": 0.0010986998718180985
+    },
+    {
+      "glyph": "uni02DA",
+      "fit_error": 0.0007324665812120656
+    },
+    {
+      "glyph": "uni02DB",
+      "fit_error": 0.0015870109259594756
+    },
+    {
+      "glyph": "uni02DC",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "uni02DD",
+      "fit_error": 0.001770127571262492
+    },
+    {
+      "glyph": "uni00A1",
+      "fit_error": 0.003112982970151279
+    },
+    {
+      "glyph": "uni00BF",
+      "fit_error": 0.004852146846104688
+    },
+    {
+      "glyph": "uni0024",
+      "fit_error": 0.005218346608089064
+    },
+    {
+      "glyph": "uni0026",
+      "fit_error": 0.006530562421801278
+    },
+    {
+      "glyph": "uni0040",
+      "fit_error": 0.010803882072877968
+    },
+    {
+      "glyph": "uni007B",
+      "fit_error": 0.007659678354571042
+    },
+    {
+      "glyph": "uni00A2",
+      "fit_error": 0.006103329366226262
+    },
+    {
+      "glyph": "uni00A3",
+      "fit_error": 0.01074185968451502
+    },
+    {
+      "glyph": "uni00A5",
+      "fit_error": 0.005188304950252132
+    },
+    {
+      "glyph": "uni00A7",
+      "fit_error": 0.005371421595555148
+    },
+    {
+      "glyph": "uni00B6",
+      "fit_error": 0.003601294024292656
+    },
+    {
+      "glyph": "uni20AC",
+      "fit_error": 0.005371421595555148
+    },
+    {
+      "glyph": "uni00DE",
+      "fit_error": 0.003478897738773412
+    },
+    {
+      "glyph": "uni00FE",
+      "fit_error": 0.003326314504590755
+    },
+    {
+      "glyph": "uni00DF",
+      "fit_error": 0.0050047300803441885
+    },
+    {
+      "glyph": "uni1E9E",
+      "fit_error": 0.005187829961300849
+    },
+    {
+      "glyph": "uni00F0",
+      "fit_error": 0.003997680734840969
+    },
+    {
+      "glyph": "uni00C6",
+      "fit_error": 0.006286429247182923
+    },
+    {
+      "glyph": "uni00E6",
+      "fit_error": 0.005676096310580192
+    },
+    {
+      "glyph": "uni0152",
+      "fit_error": 0.007049345418010944
+    },
+    {
+      "glyph": "uni0153",
+      "fit_error": 0.004852146846161531
+    },
+    {
+      "glyph": "uni007D",
+      "fit_error": 0.004699993896110755
+    },
+    {
+      "glyph": "uni00D8",
+      "fit_error": 0.004058714028545296
+    },
+    {
+      "glyph": "uni00F8",
+      "fit_error": 0.004241813909501957
+    },
+    {
+      "glyph": "uni00D0",
+      "fit_error": 0.004608013671457911
+    },
+    {
+      "glyph": "uni0110",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0111",
+      "fit_error": 0.008392077878539794
+    },
+    {
+      "glyph": "uni0126",
+      "fit_error": 0.003723371787941687
+    },
+    {
+      "glyph": "uni0127",
+      "fit_error": 0.01785223839618766
+    },
+    {
+      "glyph": "uni0141",
+      "fit_error": 0.005950746132029394
+    },
+    {
+      "glyph": "uni0142",
+      "fit_error": 0.0036314809729276476
+    },
+    {
+      "glyph": "uni2013",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "uni2014",
+      "fit_error": 0.002258438625517556
+    },
+    {
+      "glyph": "uni00AB",
+      "fit_error": 0.005737129604199254
+    },
+    {
+      "glyph": "uni00BB",
+      "fit_error": 0.0029909052066159347
+    },
+    {
+      "glyph": "uni2039",
+      "fit_error": 0.004150263969052048
+    },
+    {
+      "glyph": "uni203A",
+      "fit_error": 0.002624671916009902
+    },
+    {
+      "glyph": "uni2018",
+      "fit_error": 0.003967527314898689
+    },
+    {
+      "glyph": "uni2019",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni201A",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni201C",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni201D",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni201E",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni2022",
+      "fit_error": 0.0044249137904870395
+    },
+    {
+      "glyph": "uni2026",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "circle.00A9",
+      "fit_error": 0.0012818165172348017
+    },
+    {
+      "glyph": "uni00A9",
+      "fit_error": 0.0019225487503504723
+    },
+    {
+      "glyph": "circle.00AE",
+      "fit_error": 0.0012818165172348017
+    },
+    {
+      "glyph": "uni00AE",
+      "fit_error": 0.0019225487503504723
+    },
+    {
+      "glyph": "uni00AA",
+      "fit_error": 0.0019532442165655084
+    },
+    {
+      "glyph": "uni00BA",
+      "fit_error": 0.0015563489884229398
+    },
+    {
+      "glyph": "uni2122",
+      "fit_error": 0.004333760605391035
+    },
+    {
+      "glyph": "uni25CC",
+      "fit_error": 0.0015870109259594756
+    },
+    {
+      "glyph": "uni20B9",
+      "fit_error": 0.0088498275810025
+    },
+    {
+      "glyph": "uni012F.dotless",
+      "fit_error": 0.0020142830983331805
+    },
+    {
+      "glyph": "uni0132",
+      "fit_error": 0.005920771531464197
+    },
+    {
+      "glyph": "uni0133",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni013F",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0140",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni014A",
+      "fit_error": 0.0064701214673732466
+    },
+    {
+      "glyph": "uni014B",
+      "fit_error": 0.0051272660684844595
+    },
+    {
+      "glyph": "uni0166",
+      "fit_error": 0.004516877250807738
+    },
+    {
+      "glyph": "uni0167",
+      "fit_error": 0.005188304950252132
+    },
+    {
+      "glyph": "uni017F",
+      "fit_error": 0.0046389550143430824
+    },
+    {
+      "glyph": "uni01B7",
+      "fit_error": 0.006408495834563155
+    },
+    {
+      "glyph": "uni0292",
+      "fit_error": 0.011443742561596082
+    },
+    {
+      "glyph": "uni01E4",
+      "fit_error": 0.014771409387776657
+    },
+    {
+      "glyph": "uni02BB",
+      "fit_error": 0.003967527314898689
+    },
+    {
+      "glyph": "uni0114",
+      "fit_error": 0.006225965940302558
+    },
+    {
+      "glyph": "uni0115",
+      "fit_error": 0.005249343832019804
+    },
+    {
+      "glyph": "uni012C",
+      "fit_error": 0.003051944088383607
+    },
+    {
+      "glyph": "uni012D",
+      "fit_error": 0.0036623329060603282
+    },
+    {
+      "glyph": "uni014C",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni014D",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni014E",
+      "fit_error": 0.003112982970037592
+    },
+    {
+      "glyph": "uni014F",
+      "fit_error": 0.003051944088383607
+    },
+    {
+      "glyph": "uni016C",
+      "fit_error": 0.005554538240744478
+    },
+    {
+      "glyph": "uni016D",
+      "fit_error": 0.0034181773789896397
+    },
+    {
+      "glyph": "uni01CD",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni01CE",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni01D3",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni01D4",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni01E6",
+      "fit_error": 0.009827259964595214
+    },
+    {
+      "glyph": "uni01E7",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni01E8",
+      "fit_error": 0.003540255142524984
+    },
+    {
+      "glyph": "uni01E9",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni01EE",
+      "fit_error": 0.006439012481450845
+    },
+    {
+      "glyph": "uni01EF",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni01FE",
+      "fit_error": 0.004119747322249623
+    },
+    {
+      "glyph": "uni01FF",
+      "fit_error": 0.004089230675333511
+    },
+    {
+      "glyph": "uni021E",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni021F",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni1EBC",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni1EBD",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0391",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0392",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0395",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0396",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0397",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0399",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni039A",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni039C",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni039D",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni039F",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni03A1",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni03A4",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni03A5",
+      "fit_error": 0.0038454495513633447
+    },
+    {
+      "glyph": "uni03A7",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0393",
+      "fit_error": 0.004333760605504722
+    },
+    {
+      "glyph": "uni039B",
+      "fit_error": 0.006348043703837902
+    },
+    {
+      "glyph": "uni03A0",
+      "fit_error": 0.006042849294885855
+    },
+    {
+      "glyph": "uni03A3",
+      "fit_error": 0.007690899102726689
+    },
+    {
+      "glyph": "uni0398",
+      "fit_error": 0.0032960996154542954
+    },
+    {
+      "glyph": "uni039E",
+      "fit_error": 0.003967527315012376
+    },
+    {
+      "glyph": "uni03A6",
+      "fit_error": 0.002685464921128755
+    },
+    {
+      "glyph": "uni03A8",
+      "fit_error": 0.0041197473221785685
+    },
+    {
+      "glyph": "uni03A9",
+      "fit_error": 0.004761032777878427
+    },
+    {
+      "glyph": "uni03B1",
+      "fit_error": 0.004516463731050635
+    },
+    {
+      "glyph": "uni03B2",
+      "fit_error": 0.004883110541413771
+    },
+    {
+      "glyph": "uni03B3",
+      "fit_error": 0.003540255142524984
+    },
+    {
+      "glyph": "uni03B4",
+      "fit_error": 0.0037840642070250397
+    },
+    {
+      "glyph": "uni03B5",
+      "fit_error": 0.003967164088052755
+    },
+    {
+      "glyph": "uni03B6",
+      "fit_error": 0.005035246727118192
+    },
+    {
+      "glyph": "uni03B7",
+      "fit_error": 0.0033571384972219676
+    },
+    {
+      "glyph": "uni03B8",
+      "fit_error": 0.002990631389437226
+    },
+    {
+      "glyph": "uni03B9",
+      "fit_error": 0.006011779425705299
+    },
+    {
+      "glyph": "uni03BA",
+      "fit_error": 0.0042116828419693775
+    },
+    {
+      "glyph": "uni03BB",
+      "fit_error": 0.004699993896110755
+    },
+    {
+      "glyph": "uni03BC",
+      "fit_error": 0.004150643960201705
+    },
+    {
+      "glyph": "uni03BD",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni03BF",
+      "fit_error": 0.002410815099693764
+    },
+    {
+      "glyph": "uni03C1",
+      "fit_error": 0.003112982970151279
+    },
+    {
+      "glyph": "uni03BE",
+      "fit_error": 0.014771409387776657
+    },
+    {
+      "glyph": "uni03C2",
+      "fit_error": 0.005554029723214171
+    },
+    {
+      "glyph": "uni03C3",
+      "fit_error": 0.007568128414050079
+    },
+    {
+      "glyph": "uni03C4",
+      "fit_error": 0.007874015748029706
+    },
+    {
+      "glyph": "uni03C5",
+      "fit_error": 0.0037233717878280004
+    },
+    {
+      "glyph": "uni03C6",
+      "fit_error": 0.002960114742592168
+    },
+    {
+      "glyph": "uni03C7",
+      "fit_error": 0.0028990814489873173
+    },
+    {
+      "glyph": "uni03C8",
+      "fit_error": 0.006348043703837902
+    },
+    {
+      "glyph": "uni03C9",
+      "fit_error": 0.0051267966677102095
+    },
+    {
+      "glyph": "uni03CF",
+      "fit_error": 0.005279379901736547
+    },
+    {
+      "glyph": "uni037E",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0387",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni0374",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni02B9",
+      "fit_error": 0.0028077885613129183
+    },
+    {
+      "glyph": "uni0375",
+      "fit_error": 0.0042116828419693775
+    },
+    {
+      "glyph": "uni0384",
+      "fit_error": 0.0010986998718180985
+    },
+    {
+      "glyph": "uni0385",
+      "fit_error": 0.0022582318655253175
+    },
+    {
+      "glyph": "uni0386",
+      "fit_error": 0.005005188304949115
+    },
+    {
+      "glyph": "uni0388",
+      "fit_error": 0.00762916170782546
+    },
+    {
+      "glyph": "uni0389",
+      "fit_error": 0.003936647441179275
+    },
+    {
+      "glyph": "uni038A",
+      "fit_error": 0.003936647441179275
+    },
+    {
+      "glyph": "uni038C",
+      "fit_error": 0.004485947084191366
+    },
+    {
+      "glyph": "uni038E",
+      "fit_error": 0.005340413195455085
+    },
+    {
+      "glyph": "uni038F",
+      "fit_error": 0.006347462540844617
+    },
+    {
+      "glyph": "uni0390",
+      "fit_error": 0.005462479782778473
+    },
+    {
+      "glyph": "uni03AA",
+      "fit_error": 0.002197399743636197
+    },
+    {
+      "glyph": "uni03AB",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni03AC",
+      "fit_error": 0.004363880496924821
+    },
+    {
+      "glyph": "uni03AD",
+      "fit_error": 0.003967164088052755
+    },
+    {
+      "glyph": "uni03AE",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni03AF",
+      "fit_error": 0.005279379901764969
+    },
+    {
+      "glyph": "uni03B0",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni03CA",
+      "fit_error": 0.007049345417982522
+    },
+    {
+      "glyph": "uni03CB",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni03CC",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni03CD",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni03CE",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni2070",
+      "fit_error": 0.0034483810918857216
+    },
+    {
+      "glyph": "uni00B9",
+      "fit_error": 0.005066227186716787
+    },
+    {
+      "glyph": "uni2074",
+      "fit_error": 0.0033571384972219676
+    },
+    {
+      "glyph": "uni2075",
+      "fit_error": 0.004333760605504722
+    },
+    {
+      "glyph": "uni2077",
+      "fit_error": 0.0035704476792375317
+    },
+    {
+      "glyph": "uni2078",
+      "fit_error": 0.004180780615854474
+    },
+    {
+      "glyph": "uni2079",
+      "fit_error": 0.0032042479172673666
+    },
+    {
+      "glyph": "uni2080",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni2081",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni2082",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni2083",
+      "fit_error": 0.004394799487272394
+    },
+    {
+      "glyph": "uni2084",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni2085",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni2087",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni2088",
+      "fit_error": 0.0
+    },
+    {
+      "glyph": "uni2089",
+      "fit_error": 0.0032042479172815774
+    },
+    {
+      "glyph": "accent.00D6",
+      "fit_error": 0.0024415552707068855
+    },
+    {
+      "glyph": "accent.0150",
+      "fit_error": 0.0025025941524745576
+    },
+    {
+      "glyph": "accent.00D4",
+      "fit_error": 0.0014038942806564592
+    },
+    {
+      "glyph": "accent.00D2",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.00D3",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.014C",
+      "fit_error": 0.0017090886894948198
+    },
+    {
+      "glyph": "accent.00EB",
+      "fit_error": 0.0024415552707068855
+    },
+    {
+      "glyph": "accent.00E9",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.00E8",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.00EA",
+      "fit_error": 0.0014038942806564592
+    },
+    {
+      "glyph": "accent.0113",
+      "fit_error": 0.001770127571262492
+    },
+    {
+      "glyph": "accent.0117",
+      "fit_error": 0.0016480498077271477
+    },
+    {
+      "glyph": "accent.011B",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0121",
+      "fit_error": 0.0015870109259594756
+    },
+    {
+      "glyph": "accent.011D",
+      "fit_error": 0.0014038942806564592
+    },
+    {
+      "glyph": "accent.01F5",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.015A",
+      "fit_error": 0.0023194775071715412
+    },
+    {
+      "glyph": "accent.015C",
+      "fit_error": 0.0016480498077271477
+    },
+    {
+      "glyph": "accent.0160",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.00E5",
+      "fit_error": 0.0015870109259594756
+    },
+    {
+      "glyph": "accent.00E4",
+      "fit_error": 0.0024415552707068855
+    },
+    {
+      "glyph": "accent.00E0",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.00E1",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0101",
+      "fit_error": 0.0017090886894948198
+    },
+    {
+      "glyph": "accent.00E2",
+      "fit_error": 0.0014038942806564592
+    },
+    {
+      "glyph": "accent.01CE",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.015B",
+      "fit_error": 0.0023805163889392134
+    },
+    {
+      "glyph": "accent.015D",
+      "fit_error": 0.0017090886894948198
+    },
+    {
+      "glyph": "accent.0161",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.015F",
+      "fit_error": 0.002136360861868525
+    },
+    {
+      "glyph": "accent.0219",
+      "fit_error": 0.0017090886894948198
+    },
+    {
+      "glyph": "accent.00D9",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.00DA",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.016A",
+      "fit_error": 0.0017090886894948198
+    },
+    {
+      "glyph": "accent.00DB",
+      "fit_error": 0.0014038942806564592
+    },
+    {
+      "glyph": "accent.00DC",
+      "fit_error": 0.0024415552707068855
+    },
+    {
+      "glyph": "accent.016E",
+      "fit_error": 0.0015870109259594756
+    },
+    {
+      "glyph": "accent.0170",
+      "fit_error": 0.0025025941524745576
+    },
+    {
+      "glyph": "accent.01D3",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.016F",
+      "fit_error": 0.0015870109259594756
+    },
+    {
+      "glyph": "accent.00FC",
+      "fit_error": 0.0024415552707068855
+    },
+    {
+      "glyph": "accent.0171",
+      "fit_error": 0.0025025941524745576
+    },
+    {
+      "glyph": "accent.01D4",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.00FB",
+      "fit_error": 0.0014038942806564592
+    },
+    {
+      "glyph": "accent.00FA",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.00F9",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.016B",
+      "fit_error": 0.0017090886894948198
+    },
+    {
+      "glyph": "accent.0106",
+      "fit_error": 0.0023194775071715412
+    },
+    {
+      "glyph": "accent.010C",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.010A",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.00C7",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0108",
+      "fit_error": 0.0016480498077271477
+    },
+    {
+      "glyph": "accent.00E7",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.010B",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.0109",
+      "fit_error": 0.0016480498077271477
+    },
+    {
+      "glyph": "accent.010D",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0107",
+      "fit_error": 0.0023194775071715412
+    },
+    {
+      "glyph": "accent.00C0",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.00C1",
+      "fit_error": 0.0025025941524745576
+    },
+    {
+      "glyph": "accent.00C2",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.00C4",
+      "fit_error": 0.0028688274430805905
+    },
+    {
+      "glyph": "accent.00C5",
+      "fit_error": 0.0020142830983331805
+    },
+    {
+      "glyph": "accent.00C8",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.00C9",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.00CA",
+      "fit_error": 0.0014038942806564592
+    },
+    {
+      "glyph": "accent.00CB",
+      "fit_error": 0.0024415552707068855
+    },
+    {
+      "glyph": "accent.00D5",
+      "fit_error": 0.001922548750393105
+    },
+    {
+      "glyph": "accent.00DD",
+      "fit_error": 0.0025025941524745576
+    },
+    {
+      "glyph": "accent.00F2",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.00F3",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.00F4",
+      "fit_error": 0.0014342824010995514
+    },
+    {
+      "glyph": "accent.00F6",
+      "fit_error": 0.0024415552707068855
+    },
+    {
+      "glyph": "accent.00FD",
+      "fit_error": 0.0024415552707068855
+    },
+    {
+      "glyph": "accent.00FF",
+      "fit_error": 0.0028077885613129183
+    },
+    {
+      "glyph": "accent.0100",
+      "fit_error": 0.002197399743636197
+    },
+    {
+      "glyph": "accent.010E",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.010F",
+      "fit_error": 0.0033571384971082807
+    },
+    {
+      "glyph": "accent.0112",
+      "fit_error": 0.0017090886894948198
+    },
+    {
+      "glyph": "accent.0116",
+      "fit_error": 0.0015870109259594756
+    },
+    {
+      "glyph": "accent.011A",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0123",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.0124",
+      "fit_error": 0.0014038942806564592
+    },
+    {
+      "glyph": "accent.0125",
+      "fit_error": 0.0014038942806564592
+    },
+    {
+      "glyph": "accent.0133",
+      "fit_error": 0.004761032777878427
+    },
+    {
+      "glyph": "accent.0135",
+      "fit_error": 0.0016173822820562123
+    },
+    {
+      "glyph": "accent.0137",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0139",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.013B",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.013D",
+      "fit_error": 0.0033571384971082807
+    },
+    {
+      "glyph": "accent.013E",
+      "fit_error": 0.0033571384972219676
+    },
+    {
+      "glyph": "accent.013F",
+      "fit_error": 0.0023194775071715412
+    },
+    {
+      "glyph": "accent.0140",
+      "fit_error": 0.004455838369040066
+    },
+    {
+      "glyph": "accent.0143",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0144",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0145",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.0146",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.0147",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0148",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.014D",
+      "fit_error": 0.001770127571262492
+    },
+    {
+      "glyph": "accent.0151",
+      "fit_error": 0.0025636330342422298
+    },
+    {
+      "glyph": "accent.0154",
+      "fit_error": 0.0023194775071715412
+    },
+    {
+      "glyph": "accent.0155",
+      "fit_error": 0.002197399743636197
+    },
+    {
+      "glyph": "accent.0156",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0157",
+      "fit_error": 0.0020142830983331805
+    },
+    {
+      "glyph": "accent.0158",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0159",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.015E",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0162",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.0163",
+      "fit_error": 0.0019532442165655084
+    },
+    {
+      "glyph": "accent.0164",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0165",
+      "fit_error": 0.003601294024292656
+    },
+    {
+      "glyph": "accent.0174",
+      "fit_error": 0.0016480498077271477
+    },
+    {
+      "glyph": "accent.0176",
+      "fit_error": 0.0018920321035551524
+    },
+    {
+      "glyph": "accent.0177",
+      "fit_error": 0.001770127571262492
+    },
+    {
+      "glyph": "accent.0178",
+      "fit_error": 0.0028688274430805905
+    },
+    {
+      "glyph": "accent.0179",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.017A",
+      "fit_error": 0.003112982970151279
+    },
+    {
+      "glyph": "accent.017B",
+      "fit_error": 0.0015870109259594756
+    },
+    {
+      "glyph": "accent.017C",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "accent.017D",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.017E",
+      "fit_error": 0.00247184839330572
+    },
+    {
+      "glyph": "accent.01CD",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.01E7",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.01E9",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.01F8",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.01F9",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.0218",
+      "fit_error": 0.0015870109259594756
+    },
+    {
+      "glyph": "accent.021A",
+      "fit_error": 0.001342855398888787
+    },
+    {
+      "glyph": "accent.021B",
+      "fit_error": 0.0014649331624241313
+    },
+    {
+      "glyph": "accent.021E",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.021F",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.0228",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.0229",
+      "fit_error": 0.0018311664530301641
+    },
+    {
+      "glyph": "accent.03AB",
+      "fit_error": 0.0028688274430805905
+    },
+    {
+      "glyph": "accent.03AE",
+      "fit_error": 0.0020142830983331805
+    },
+    {
+      "glyph": "accent.03B0",
+      "fit_error": 0.0025328816870739956
+    },
+    {
+      "glyph": "accent.03CB",
+      "fit_error": 0.0023805163889392134
+    },
+    {
+      "glyph": "accent.03CC",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "accent.03CD",
+      "fit_error": 0.0020142830983331805
+    },
+    {
+      "glyph": "accent.03CE",
+      "fit_error": 0.002258438625403869
+    },
+    {
+      "glyph": "accent.1E80",
+      "fit_error": 0.001647898928865743
+    },
+    {
+      "glyph": "accent.1E82",
+      "fit_error": 0.002258438625403869
+    },
+    {
+      "glyph": "accent.1E84",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "accent.1EF2",
+      "fit_error": 0.001861515456702989
+    },
+    {
+      "glyph": "accent.1EF3",
+      "fit_error": 0.0017699655162246586
+    },
+    {
+      "glyph": "accent.2026",
+      "fit_error": 0.006531160349140919
+    },
+    {
+      "glyph": "accent.0134",
+      "fit_error": 0.0014649331624241313
+    },
+    {
+      "glyph": "accent.1EBC",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.1EBD",
+      "fit_error": 0.0015259720443054903
+    },
+    {
+      "glyph": "accent.201D",
+      "fit_error": 0.005615577122625837
+    },
+    {
+      "glyph": "accent.201E",
+      "fit_error": 0.005615577122625837
+    },
+    {
+      "glyph": "accent.003A",
+      "fit_error": 0.0023194775071715412
+    },
+    {
+      "glyph": "accent.201C",
+      "fit_error": 0.006653238112676263
+    },
+    {
+      "glyph": "accent.01EF",
+      "fit_error": 0.004089230675333511
+    },
+    {
+      "glyph": "uni22C5",
+      "fit_error": 0.0016481224530906502
+    },
+    {
+      "glyph": "uni2219",
+      "fit_error": 0.0021975003295153783
+    },
+    {
+      "glyph": "uni2217",
+      "fit_error": 0.0010071834599401086
+    },
+    {
+      "glyph": "uni2215",
+      "fit_error": 0.0009461445781937527
+    },
+    {
+      "glyph": "uni2044",
+      "fit_error": 0.0009461445781937527
+    },
+    {
+      "glyph": "uni226A",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni226B",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni225C",
+      "fit_error": 0.0012513501632014368
+    },
+    {
+      "glyph": "uni2254",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni2255",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni2218",
+      "fit_error": 0.0008545443447474099
+    },
+    {
+      "glyph": "uni2234",
+      "fit_error": 0.0015256256195925744
+    },
+    {
+      "glyph": "uni2235",
+      "fit_error": 0.0015256256195925744
+    },
+    {
+      "glyph": "uni222C",
+      "fit_error": 0.005066227186716787
+    },
+    {
+      "glyph": "uni222D",
+      "fit_error": 0.005066227186716787
+    },
+    {
+      "glyph": "uni222E",
+      "fit_error": 0.00543246047732282
+    },
+    {
+      "glyph": "uni221B",
+      "fit_error": 0.00494414942329513
+    },
+    {
+      "glyph": "uni221C",
+      "fit_error": 0.00494414942329513
+    },
+    {
+      "glyph": "uni222A",
+      "fit_error": 0.0012513501632582802
+    },
+    {
+      "glyph": "uni2229",
+      "fit_error": 0.0012513501632582802
+    },
+    {
+      "glyph": "uni2282",
+      "fit_error": 0.0011903112815474515
+    },
+    {
+      "glyph": "uni2283",
+      "fit_error": 0.0011903112815474515
+    },
+    {
+      "glyph": "uni2286",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni2287",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni2284",
+      "fit_error": 0.0011903112815474515
+    },
+    {
+      "glyph": "uni2285",
+      "fit_error": 0.0011903112815474515
+    },
+    {
+      "glyph": "uni2288",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni2289",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni2200",
+      "fit_error": 0.0016476754455538867
+    },
+    {
+      "glyph": "uni2203",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni2204",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni2227",
+      "fit_error": 0.0021059336247617466
+    },
+    {
+      "glyph": "uni2228",
+      "fit_error": 0.002105933624733325
+    },
+    {
+      "glyph": "uni22A4",
+      "fit_error": 0.0012208335163848005
+    },
+    {
+      "glyph": "uni22A5",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni22A2",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni22A8",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni2115",
+      "fit_error": 0.0009766221082827542
+    },
+    {
+      "glyph": "uni2124",
+      "fit_error": 0.0009766221082827542
+    },
+    {
+      "glyph": "uni211A",
+      "fit_error": 0.0009766221082827542
+    },
+    {
+      "glyph": "uni211D",
+      "fit_error": 0.007019471403282296
+    },
+    {
+      "glyph": "uni2102",
+      "fit_error": 0.0009155832265150821
+    },
+    {
+      "glyph": "uni2191",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni2193",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni2194",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni2195",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni2196",
+      "fit_error": 0.0012818165172348017
+    },
+    {
+      "glyph": "uni2197",
+      "fit_error": 0.0012818165172348017
+    },
+    {
+      "glyph": "uni2198",
+      "fit_error": 0.0012818165171211149
+    },
+    {
+      "glyph": "uni2199",
+      "fit_error": 0.0012818165171211149
+    },
+    {
+      "glyph": "uni21A6",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni21A9",
+      "fit_error": 0.001770205804774605
+    },
+    {
+      "glyph": "uni21AA",
+      "fit_error": 0.001770205804774605
+    },
+    {
+      "glyph": "uni21D0",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni21D2",
+      "fit_error": 0.0012208335163848005
+    },
+    {
+      "glyph": "uni21D4",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni21D1",
+      "fit_error": 0.0012208335163848005
+    },
+    {
+      "glyph": "uni21D3",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni20D7",
+      "fit_error": 0.0010986998718180985
+    },
+    {
+      "glyph": "uni2016",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni2223",
+      "fit_error": 0.001068227929835075
+    },
+    {
+      "glyph": "uni2225",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni27E8",
+      "fit_error": 0.0011292668116098525
+    },
+    {
+      "glyph": "uni27E9",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni2308",
+      "fit_error": 0.0010682279298421804
+    },
+    {
+      "glyph": "uni2309",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni230A",
+      "fit_error": 0.0010682279298421804
+    },
+    {
+      "glyph": "uni230B",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni2220",
+      "fit_error": 0.0018617669214506805
+    },
+    {
+      "glyph": "uni2300",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni03D1",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni03D5",
+      "fit_error": 0.0011597890465822047
+    },
+    {
+      "glyph": "uni03D6",
+      "fit_error": 0.005127282832830815
+    },
+    {
+      "glyph": "uni03F1",
+      "fit_error": 0.001190311281490608
+    },
+    {
+      "glyph": "uni03F5",
+      "fit_error": 0.004761032777878427
+    },
+    {
+      "glyph": "uni207A",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "uni207B",
+      "fit_error": 0.0025025941524745576
+    },
+    {
+      "glyph": "uni207C",
+      "fit_error": 0.0025025941524745576
+    },
+    {
+      "glyph": "uni207D",
+      "fit_error": 0.003906488433131017
+    },
+    {
+      "glyph": "uni207E",
+      "fit_error": 0.001983319451110077
+    },
+    {
+      "glyph": "uni207F",
+      "fit_error": 0.0018922053347978363
+    },
+    {
+      "glyph": "uni208A",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "uni208B",
+      "fit_error": 0.0025025941524745576
+    },
+    {
+      "glyph": "uni208C",
+      "fit_error": 0.0025025941524745576
+    },
+    {
+      "glyph": "uni208D",
+      "fit_error": 0.003906488433131017
+    },
+    {
+      "glyph": "uni208E",
+      "fit_error": 0.001983319451110077
+    },
+    {
+      "glyph": "uni00BC",
+      "fit_error": 0.004089605078320346
+    },
+    {
+      "glyph": "uni00BD",
+      "fit_error": 0.004699993896224441
+    },
+    {
+      "glyph": "uni00BE",
+      "fit_error": 0.0034181773789896397
+    },
+    {
+      "glyph": "uni2150",
+      "fit_error": 0.004089605078320346
+    },
+    {
+      "glyph": "uni2151",
+      "fit_error": 0.004089605078320346
+    },
+    {
+      "glyph": "uni2152",
+      "fit_error": 0.004089605078434033
+    },
+    {
+      "glyph": "uni2153",
+      "fit_error": 0.004089605078320346
+    },
+    {
+      "glyph": "uni2154",
+      "fit_error": 0.004699993896110755
+    },
+    {
+      "glyph": "uni2155",
+      "fit_error": 0.004089605078320346
+    },
+    {
+      "glyph": "uni2156",
+      "fit_error": 0.004699993896110755
+    },
+    {
+      "glyph": "uni2157",
+      "fit_error": 0.0034181773789896397
+    },
+    {
+      "glyph": "uni2158",
+      "fit_error": 0.0033571384971082807
+    },
+    {
+      "glyph": "uni2159",
+      "fit_error": 0.004089605078320346
+    },
+    {
+      "glyph": "uni215A",
+      "fit_error": 0.0033571384972219676
+    },
+    {
+      "glyph": "uni215B",
+      "fit_error": 0.004089605078320346
+    },
+    {
+      "glyph": "uni215C",
+      "fit_error": 0.0034181773789896397
+    },
+    {
+      "glyph": "uni215D",
+      "fit_error": 0.0033571384972219676
+    },
+    {
+      "glyph": "uni215E",
+      "fit_error": 0.003235155731545092
+    },
+    {
+      "glyph": "uni228A",
+      "fit_error": 0.001128965081548472
+    },
+    {
+      "glyph": "uni228B",
+      "fit_error": 0.001128965081548472
+    },
+    {
+      "glyph": "uni22C3",
+      "fit_error": 0.0013123946331248248
+    },
+    {
+      "glyph": "uni22C2",
+      "fit_error": 0.0013123946331177194
+    },
+    {
+      "glyph": "uni2135",
+      "fit_error": 0.0011597890464685179
+    },
+    {
+      "glyph": "uni222F",
+      "fit_error": 0.005066227186716787
+    },
+    {
+      "glyph": "uni2230",
+      "fit_error": 0.005066227186716787
+    },
+    {
+      "glyph": "uni2295",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni2297",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni220E",
+      "fit_error": 0.0005797380706695776
+    },
+    {
+      "glyph": "uni2210",
+      "fit_error": 0.006042849294885855
+    },
+    {
+      "glyph": "uni2216",
+      "fit_error": 0.0009156223432711386
+    },
+    {
+      "glyph": "uni2224",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni2226",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni2296",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni2298",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni2299",
+      "fit_error": 0.001770205804774605
+    },
+    {
+      "glyph": "uni22A3",
+      "fit_error": 0.0012208335163848005
+    },
+    {
+      "glyph": "uni22AC",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni22AD",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni22C0",
+      "fit_error": 0.0019833138640272807
+    },
+    {
+      "glyph": "uni22C1",
+      "fit_error": 0.0019833138640450443
+    },
+    {
+      "glyph": "uni22EE",
+      "fit_error": 0.001648122453204337
+    },
+    {
+      "glyph": "uni22EF",
+      "fit_error": 0.001648122453204337
+    },
+    {
+      "glyph": "uni22F0",
+      "fit_error": 0.001648122453204337
+    },
+    {
+      "glyph": "uni22F1",
+      "fit_error": 0.001648122453204337
+    },
+    {
+      "glyph": "uni25A1",
+      "fit_error": 0.0021053636901058326
+    },
+    {
+      "glyph": "uni25B3",
+      "fit_error": 0.004120311720839709
+    },
+    {
+      "glyph": "uni25BD",
+      "fit_error": 0.00411918302680192
+    },
+    {
+      "glyph": "uni25C7",
+      "fit_error": 0.0028994782044406975
+    },
+    {
+      "glyph": "uni25CB",
+      "fit_error": 0.0021053636901058326
+    },
+    {
+      "glyph": "uni27F5",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni27F6",
+      "fit_error": 0.0016786446882690598
+    },
+    {
+      "glyph": "uni27F7",
+      "fit_error": 0.0016786446882690598
+    },
+    {
+      "glyph": "uni27F8",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni27F9",
+      "fit_error": 0.0012208335166121742
+    },
+    {
+      "glyph": "uni27FA",
+      "fit_error": 0.0012208335166121742
+    },
+    {
+      "glyph": "uni27FC",
+      "fit_error": 0.0016786446882690598
+    },
+    {
+      "glyph": "uni21A0",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni219E",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni21A3",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni21A2",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni21A4",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni219B",
+      "fit_error": 0.00427272172373705
+    },
+    {
+      "glyph": "uni219A",
+      "fit_error": 0.0073246658121206565
+    },
+    {
+      "glyph": "uni21AE",
+      "fit_error": 0.0017396835698093582
+    },
+    {
+      "glyph": "uni21CF",
+      "fit_error": 0.0012208335163848005
+    },
+    {
+      "glyph": "uni21CD",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni21CE",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni21C4",
+      "fit_error": 0.001648122453204337
+    },
+    {
+      "glyph": "uni21C6",
+      "fit_error": 0.001648122453204337
+    },
+    {
+      "glyph": "uni21CC",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni21CB",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni2071",
+      "fit_error": 0.001373064733652285
+    },
+    {
+      "glyph": "uni2090",
+      "fit_error": 0.001770127571262492
+    },
+    {
+      "glyph": "uni2091",
+      "fit_error": 0.0029909052066159347
+    },
+    {
+      "glyph": "uni2092",
+      "fit_error": 0.0014340924402311828
+    },
+    {
+      "glyph": "uni2093",
+      "fit_error": 0.0022274135161950426
+    },
+    {
+      "glyph": "uni2094",
+      "fit_error": 0.0029909052066159347
+    },
+    {
+      "glyph": "uni2095",
+      "fit_error": 0.0020753219801008527
+    },
+    {
+      "glyph": "uni2096",
+      "fit_error": 0.0020143725080288277
+    },
+    {
+      "glyph": "uni2097",
+      "fit_error": 0.001373064733652285
+    },
+    {
+      "glyph": "uni2098",
+      "fit_error": 0.002228011388268669
+    },
+    {
+      "glyph": "uni2099",
+      "fit_error": 0.0018922053347978363
+    },
+    {
+      "glyph": "uni209A",
+      "fit_error": 0.001953288921413332
+    },
+    {
+      "glyph": "uni209B",
+      "fit_error": 0.002685710797777574
+    },
+    {
+      "glyph": "uni209C",
+      "fit_error": 0.0028077885613129183
+    },
+    {
+      "glyph": "uni1D62",
+      "fit_error": 0.0015259720441918034
+    },
+    {
+      "glyph": "uni2C7C",
+      "fit_error": 0.0020142830983331805
+    },
+    {
+      "glyph": "uni1D63",
+      "fit_error": 0.0021053804513684327
+    },
+    {
+      "glyph": "uni1D64",
+      "fit_error": 0.0019532442165655084
+    },
+    {
+      "glyph": "uni1D65",
+      "fit_error": 0.003112982970151279
+    },
+    {
+      "glyph": "uni229E",
+      "fit_error": 0.0021053636901058326
+    },
+    {
+      "glyph": "uni229F",
+      "fit_error": 0.0021053636901058326
+    },
+    {
+      "glyph": "uni22A0",
+      "fit_error": 0.0021053636901058326
+    },
+    {
+      "glyph": "uni22A1",
+      "fit_error": 0.0021053636901058326
+    },
+    {
+      "glyph": "uni229A",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni229B",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni2293",
+      "fit_error": 0.0010987501648145326
+    },
+    {
+      "glyph": "uni2294",
+      "fit_error": 0.0010987501648145326
+    },
+    {
+      "glyph": "uni2291",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni2292",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22C4",
+      "fit_error": 0.0014650002197527101
+    },
+    {
+      "glyph": "uni22C6",
+      "fit_error": 0.000457811171663991
+    },
+    {
+      "glyph": "uni22C8",
+      "fit_error": 0.00140357579343231
+    },
+    {
+      "glyph": "uni27E6",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni27E7",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni2250",
+      "fit_error": 0.0014951145598018911
+    },
+    {
+      "glyph": "uni2251",
+      "fit_error": 0.0014951145598018911
+    },
+    {
+      "glyph": "uni2252",
+      "fit_error": 0.0014951145598018911
+    },
+    {
+      "glyph": "uni2253",
+      "fit_error": 0.0014951145598018911
+    },
+    {
+      "glyph": "uni2259",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni225F",
+      "fit_error": 0.0017087255005492352
+    },
+    {
+      "glyph": "uni224D",
+      "fit_error": 0.0011597890465822047
+    },
+    {
+      "glyph": "uni224E",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni224F",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni2201",
+      "fit_error": 0.0055545382408581645
+    },
+    {
+      "glyph": "uni220A",
+      "fit_error": 0.004028566196666361
+    },
+    {
+      "glyph": "uni220D",
+      "fit_error": 0.004028566196666361
+    },
+    {
+      "glyph": "uni2236",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni228E",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni228C",
+      "fit_error": 0.00115947614125389
+    },
+    {
+      "glyph": "uni228D",
+      "fit_error": 0.001678644688041686
+    },
+    {
+      "glyph": "uni22D0",
+      "fit_error": 0.0008851001083129972
+    },
+    {
+      "glyph": "uni22D1",
+      "fit_error": 0.0008851001083129972
+    },
+    {
+      "glyph": "uni22D2",
+      "fit_error": 0.0008851001083698407
+    },
+    {
+      "glyph": "uni22D3",
+      "fit_error": 0.0008851001083698407
+    },
+    {
+      "glyph": "uni2A01",
+      "fit_error": 0.0010987501648145326
+    },
+    {
+      "glyph": "uni2A02",
+      "fit_error": 0.0010987501648145326
+    },
+    {
+      "glyph": "uni2A00",
+      "fit_error": 0.0019533336262611556
+    },
+    {
+      "glyph": "uni2A04",
+      "fit_error": 0.0011597890465395722
+    },
+    {
+      "glyph": "uni2221",
+      "fit_error": 0.0016171643858022833
+    },
+    {
+      "glyph": "uni2222",
+      "fit_error": 0.0019533336262611556
+    },
+    {
+      "glyph": "uni22BF",
+      "fit_error": 0.0014039557498364275
+    },
+    {
+      "glyph": "uni27C2",
+      "fit_error": 0.0012208335164132222
+    },
+    {
+      "glyph": "uni2231",
+      "fit_error": 0.00543246047732282
+    },
+    {
+      "glyph": "uni2232",
+      "fit_error": 0.00543246047732282
+    },
+    {
+      "glyph": "uni2233",
+      "fit_error": 0.00543246047732282
+    },
+    {
+      "glyph": "uni2A0C",
+      "fit_error": 0.005066227186716787
+    },
+    {
+      "glyph": "uni2A0D",
+      "fit_error": 0.00543246047732282
+    },
+    {
+      "glyph": "uni2A0E",
+      "fit_error": 0.00543246047732282
+    },
+    {
+      "glyph": "uni2A0F",
+      "fit_error": 0.00543246047732282
+    },
+    {
+      "glyph": "uni2256",
+      "fit_error": 0.0028688274430805905
+    },
+    {
+      "glyph": "uni2257",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni2258",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni225A",
+      "fit_error": 0.001739214211895046
+    },
+    {
+      "glyph": "uni225B",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni225E",
+      "fit_error": 0.0013730814949006742
+    },
+    {
+      "glyph": "uni2263",
+      "fit_error": 0.0009766668131305778
+    },
+    {
+      "glyph": "uni228F",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni2290",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22E2",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni22E3",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni22E4",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni22E5",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni22A6",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni22A7",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni22A9",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni22AA",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni22AB",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni22AE",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni22AF",
+      "fit_error": 0.00103770569489825
+    },
+    {
+      "glyph": "uni22BB",
+      "fit_error": 0.0020754169779593212
+    },
+    {
+      "glyph": "uni22BC",
+      "fit_error": 0.0020754169779593212
+    },
+    {
+      "glyph": "uni22BD",
+      "fit_error": 0.0020754169779166887
+    },
+    {
+      "glyph": "uni2239",
+      "fit_error": 0.0014951145598018911
+    },
+    {
+      "glyph": "uni223A",
+      "fit_error": 0.0014951145598018911
+    },
+    {
+      "glyph": "uni2240",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni226C",
+      "fit_error": 0.001006915255429064
+    },
+    {
+      "glyph": "uni226D",
+      "fit_error": 0.0011597890465822047
+    },
+    {
+      "glyph": "uni229C",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni229D",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22B6",
+      "fit_error": 0.0009766668131305778
+    },
+    {
+      "glyph": "uni22B7",
+      "fit_error": 0.0009766668131305778
+    },
+    {
+      "glyph": "uni22B8",
+      "fit_error": 0.0009766668131305778
+    },
+    {
+      "glyph": "uni22B9",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22BA",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22BE",
+      "fit_error": 0.001068227929835075
+    },
+    {
+      "glyph": "uni22C7",
+      "fit_error": 0.0014951145598018911
+    },
+    {
+      "glyph": "uni22CE",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni22CF",
+      "fit_error": 0.0011292668116311688
+    },
+    {
+      "glyph": "uni22D4",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22D5",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22D8",
+      "fit_error": 0.001648122453204337
+    },
+    {
+      "glyph": "uni22D9",
+      "fit_error": 0.001648122453204337
+    },
+    {
+      "glyph": "uni22DE",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22DF",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22E8",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22E9",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22C9",
+      "fit_error": 0.0010987501647719
+    },
+    {
+      "glyph": "uni22CA",
+      "fit_error": 0.0010987501648145326
+    },
+    {
+      "glyph": "uni22CB",
+      "fit_error": 0.0008240612266021685
+    },
+    {
+      "glyph": "uni22CC",
+      "fit_error": 0.0008240612266021685
+    },
+    {
+      "glyph": "uni22EA",
+      "fit_error": 0.0020142830983331805
+    },
+    {
+      "glyph": "uni22EB",
+      "fit_error": 0.0020142830984468674
+    },
+    {
+      "glyph": "uni22EC",
+      "fit_error": 0.0018617669214506805
+    },
+    {
+      "glyph": "uni22ED",
+      "fit_error": 0.0018617669215075239
+    },
+    {
+      "glyph": "uni22F2",
+      "fit_error": 0.001068227929835075
+    },
+    {
+      "glyph": "uni22F4",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22F7",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22FA",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22FC",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22FE",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni22FF",
+      "fit_error": 0.0010682279298634967
+    },
+    {
+      "glyph": "uni00A4",
+      "fit_error": 0.0032960996154542954
+    },
+    {
+      "glyph": "uni00A6",
+      "fit_error": 0.0022887485123206375
+    },
+    {
+      "glyph": "uni00B5",
+      "fit_error": 0.004150643960201705
+    },
+    {
+      "glyph": "uni1D62.dotless",
+      "fit_error": 0.0015259720441918034
+    },
+    {
+      "glyph": "uni2071.dotless",
+      "fit_error": 0.001373064733652285
+    },
+    {
+      "glyph": "uni2C7C.dotless",
+      "fit_error": 0.0020142830983331805
+    },
+    {
+      "glyph": "uni0314",
+      "fit_error": 0.002899081448930474
+    },
+    {
+      "glyph": "uni0345",
+      "fit_error": 0.002715981567959602
+    },
+    {
+      "glyph": "uni1F08",
+      "fit_error": 0.00027468335011349154
+    },
+    {
+      "glyph": "uni1F09",
+      "fit_error": 0.00027468335011349154
+    },
+    {
+      "glyph": "uni1F0A",
+      "fit_error": 0.003021539203643897
+    },
+    {
+      "glyph": "uni1F0B",
+      "fit_error": 0.003021539203643897
+    },
+    {
+      "glyph": "uni1F0C",
+      "fit_error": 0.0034182835530316424
+    },
+    {
+      "glyph": "uni1F0D",
+      "fit_error": 0.0034182835530316424
+    },
+    {
+      "glyph": "uni1F0E",
+      "fit_error": 0.0012208279283072443
+    },
+    {
+      "glyph": "uni1F0F",
+      "fit_error": 0.0012513501632582802
+    },
+    {
+      "glyph": "uni1F18",
+      "fit_error": 0.0034488225522579796
+    },
+    {
+      "glyph": "uni1F19",
+      "fit_error": 0.0034488225522579796
+    },
+    {
+      "glyph": "uni1F1A",
+      "fit_error": 0.00427288377881041
+    },
+    {
+      "glyph": "uni1F1B",
+      "fit_error": 0.00427288377881041
+    },
+    {
+      "glyph": "uni1F1C",
+      "fit_error": 0.0048832725964871315
+    },
+    {
+      "glyph": "uni1F1D",
+      "fit_error": 0.0048832725964871315
+    },
+    {
+      "glyph": "uni1F28",
+      "fit_error": 0.0034488225522579796
+    },
+    {
+      "glyph": "uni1F29",
+      "fit_error": 0.0034488225522579796
+    },
+    {
+      "glyph": "uni1F2A",
+      "fit_error": 0.00427288377881041
+    },
+    {
+      "glyph": "uni1F2B",
+      "fit_error": 0.00427288377881041
+    },
+    {
+      "glyph": "uni1F2C",
+      "fit_error": 0.0048832725964871315
+    },
+    {
+      "glyph": "uni1F2D",
+      "fit_error": 0.0048832725964871315
+    },
+    {
+      "glyph": "uni1F2E",
+      "fit_error": 0.0015565278077573907
+    },
+    {
+      "glyph": "uni1F2F",
+      "fit_error": 0.0015565278077573907
+    },
+    {
+      "glyph": "uni1F38",
+      "fit_error": 0.0034488225522579796
+    },
+    {
+      "glyph": "uni1F39",
+      "fit_error": 0.0034488225522579796
+    },
+    {
+      "glyph": "uni1F3A",
+      "fit_error": 0.004211844897042738
+    },
+    {
+      "glyph": "uni1F3B",
+      "fit_error": 0.004211844897042738
+    },
+    {
+      "glyph": "uni1F3C",
+      "fit_error": 0.004822233714719459
+    },
+    {
+      "glyph": "uni1F3D",
+      "fit_error": 0.004822233714719459
+    },
+    {
+      "glyph": "uni1F3E",
+      "fit_error": 0.0015565278077573907
+    },
+    {
+      "glyph": "uni1F3F",
+      "fit_error": 0.0015565278077573907
+    },
+    {
+      "glyph": "uni1F4A",
+      "fit_error": 0.005371421595555148
+    },
+    {
+      "glyph": "uni1F4B",
+      "fit_error": 0.005371421595555148
+    },
+    {
+      "glyph": "uni1F4C",
+      "fit_error": 0.00561582299934571
+    },
+    {
+      "glyph": "uni1F59",
+      "fit_error": 0.0034488225522579796
+    },
+    {
+      "glyph": "uni1F5B",
+      "fit_error": 0.00427288377881041
+    },
+    {
+      "glyph": "uni1F5D",
+      "fit_error": 0.0048832725964871315
+    },
+    {
+      "glyph": "uni1F5F",
+      "fit_error": 0.0015565278077573907
+    },
+    {
+      "glyph": "uni1F6A",
+      "fit_error": 0.004883317301334955
+    },
+    {
+      "glyph": "uni1F6B",
+      "fit_error": 0.004883317301334955
+    },
+    {
+      "glyph": "uni1F6C",
+      "fit_error": 0.0054937061190116765
+    },
+    {
+      "glyph": "uni1F6D",
+      "fit_error": 0.0054937061190116765
+    },
+    {
+      "glyph": "uni1F6E",
+      "fit_error": 0.0014344556323138136
+    },
+    {
+      "glyph": "uni1F6F",
+      "fit_error": 0.0014344556323138136
+    },
+    {
+      "glyph": "uni1FBA",
+      "fit_error": 0.00027468335011349154
+    },
+    {
+      "glyph": "uni1FC8",
+      "fit_error": 0.0009458875488661533
+    },
+    {
+      "glyph": "uni1FCA",
+      "fit_error": 0.0009458875488661533
+    },
+    {
+      "glyph": "uni1FDA",
+      "fit_error": 0.0009458875488661533
+    },
+    {
+      "glyph": "uni1FEA",
+      "fit_error": 0.0009458875488661533
+    },
+    {
+      "glyph": "uni1FF8",
+      "fit_error": 0.0027467776200680305
+    },
+    {
+      "glyph": "uni1FFA",
+      "fit_error": 0.0014039501617162387
+    },
+    {
+      "glyph": "greek.capmark.0300",
+      "fit_error": 0.001342855398888787
+    },
+    {
+      "glyph": "greek.capmark.0301",
+      "fit_error": 0.0012818165171211149
+    },
+    {
+      "glyph": "greek.capmark.0313",
+      "fit_error": 0.00317413361403851
+    },
+    {
+      "glyph": "greek.capmark.0314",
+      "fit_error": 0.0032350607336866233
+    },
+    {
+      "glyph": "greek.capmark.0342",
+      "fit_error": 0.0013429001037366106
+    },
+    {
+      "glyph": "uni0030.pnum",
+      "fit_error": 0.0011903001052715467
+    },
+    {
+      "glyph": "uni0031.pnum",
+      "fit_error": 0.0033876607321570162
+    },
+    {
+      "glyph": "uni0032.pnum",
+      "fit_error": 0.0005797492447925379
+    },
+    {
+      "glyph": "uni0033.pnum",
+      "fit_error": 0.0012818444576510046
+    },
+    {
+      "glyph": "uni0034.pnum",
+      "fit_error": 0.00042727776048145927
+    },
+    {
+      "glyph": "uni0035.pnum",
+      "fit_error": 0.001464961102954021
+    },
+    {
+      "glyph": "uni0036.pnum",
+      "fit_error": 0.0008240500503404746
+    },
+    {
+      "glyph": "uni0037.pnum",
+      "fit_error": 0.0011597778703276163
+    },
+    {
+      "glyph": "uni0038.pnum",
+      "fit_error": 0.0012513389870392189
+    },
+    {
+      "glyph": "uni0039.pnum",
+      "fit_error": 0.0008240500503404746
+    }
+  ],
+  "fallback": [
+    "uni00C3",
+    "uni0102",
+    "uni01E5",
+    "uni03D7",
+    "uni2076",
+    "uni2086",
+    "uni221D",
+    "uni2243",
+    "uni2245",
+    "uni2262",
+    "uni223C",
+    "uni2209",
+    "uni220B",
+    "uni220C",
+    "uni00AC",
+    "uni2272",
+    "uni2273",
+    "uni2266",
+    "uni2267",
+    "uni226E",
+    "uni226F",
+    "uni2270",
+    "uni2271",
+    "uni2241",
+    "uni2247",
+    "uni2249",
+    "uni227A",
+    "uni227B",
+    "uni227C",
+    "uni227D",
+    "uni227E",
+    "uni227F",
+    "uni2280",
+    "uni2281",
+    "uni2268",
+    "uni2269",
+    "uni2276",
+    "uni2277",
+    "uni2278",
+    "uni2279",
+    "uni225D",
+    "uni2214",
+    "uni2237",
+    "uni2238",
+    "uni221F",
+    "uni2242",
+    "uni2244",
+    "uni2246",
+    "uni224A",
+    "uni224B",
+    "uni224C",
+    "uni223B",
+    "uni223D",
+    "uni223E",
+    "uni223F",
+    "uni2274",
+    "uni2275",
+    "uni22CD",
+    "uni22B0",
+    "uni22B1",
+    "uni22D6",
+    "uni22D7",
+    "uni22DA",
+    "uni22DB",
+    "uni22DC",
+    "uni22DD",
+    "uni22E0",
+    "uni22E1",
+    "uni22E6",
+    "uni22E7",
+    "uni22B2",
+    "uni22B3",
+    "uni22B4",
+    "uni22B5",
+    "uni22F3",
+    "uni22F5",
+    "uni22F6",
+    "uni22F8",
+    "uni22F9",
+    "uni22FB",
+    "uni22FD",
+    "uni2A7D",
+    "uni2A7E",
+    "uni2AAF",
+    "uni2AB0",
+    "uni2A87",
+    "uni2A88"
+  ],
+  "unchanged": [
+    "space",
+    "uni00AF",
+    "uni2028",
+    "uni2029",
+    "uni25A0",
+    "uni25B2",
+    "uni25BC",
+    "uni25C6",
+    "uni25CF",
+    "uni0313",
+    "uni0342",
+    "uni1F00",
+    "uni1F01",
+    "uni1F02",
+    "uni1F03",
+    "uni1F04",
+    "uni1F05",
+    "uni1F06",
+    "uni1F07",
+    "uni1F10",
+    "uni1F11",
+    "uni1F12",
+    "uni1F13",
+    "uni1F14",
+    "uni1F15",
+    "uni1F20",
+    "uni1F21",
+    "uni1F22",
+    "uni1F23",
+    "uni1F24",
+    "uni1F25",
+    "uni1F26",
+    "uni1F27",
+    "uni1F30",
+    "uni1F31",
+    "uni1F32",
+    "uni1F33",
+    "uni1F34",
+    "uni1F35",
+    "uni1F36",
+    "uni1F37",
+    "uni1F42",
+    "uni1F43",
+    "uni1F44",
+    "uni1F50",
+    "uni1F51",
+    "uni1F52",
+    "uni1F53",
+    "uni1F54",
+    "uni1F55",
+    "uni1F56",
+    "uni1F57",
+    "uni1F62",
+    "uni1F63",
+    "uni1F64",
+    "uni1F65",
+    "uni1F66",
+    "uni1F67",
+    "uni1F70",
+    "uni1F72",
+    "uni1F74",
+    "uni1F76",
+    "uni1F78",
+    "uni1F7A",
+    "uni1F7C",
+    "uni1FB6",
+    "uni1FC6",
+    "uni1FD2",
+    "uni1FD6",
+    "uni1FD7",
+    "uni1FE2",
+    "uni1FE6",
+    "uni1FE7",
+    "uni1FF6"
+  ],
+  "after_gvar": 757654
+}

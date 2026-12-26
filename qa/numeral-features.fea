@@ -1,0 +1,25 @@
+languagesystem DFLT dflt;
+feature pnum {
+sub uni0030 by uni0030.pnum;
+sub uni0031 by uni0031.pnum;
+sub uni0032 by uni0032.pnum;
+sub uni0033 by uni0033.pnum;
+sub uni0034 by uni0034.pnum;
+sub uni0035 by uni0035.pnum;
+sub uni0036 by uni0036.pnum;
+sub uni0037 by uni0037.pnum;
+sub uni0038 by uni0038.pnum;
+sub uni0039 by uni0039.pnum;
+} pnum;
+feature tnum {
+sub uni0030.pnum by uni0030;
+sub uni0031.pnum by uni0031;
+sub uni0032.pnum by uni0032;
+sub uni0033.pnum by uni0033;
+sub uni0034.pnum by uni0034;
+sub uni0035.pnum by uni0035;
+sub uni0036.pnum by uni0036;
+sub uni0037.pnum by uni0037;
+sub uni0038.pnum by uni0038;
+sub uni0039.pnum by uni0039;
+} tnum;

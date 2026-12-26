@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="200" maximum="700" default="400"/>
+  </axes>
+  <sources>
+    <source filename="MathematicalSans-200.ufo" name="w200" familyname="Mathematical Sans" stylename="ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </source>
+    <source filename="MathematicalSans-250.ufo" name="w250" familyname="Mathematical Sans" stylename="ExtraLight250">
+      <location>
+        <dimension name="Weight" xvalue="250"/>
+      </location>
+    </source>
+    <source filename="MathematicalSans-300.ufo" name="w300" familyname="Mathematical Sans" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="MathematicalSans-350.ufo" name="w350" familyname="Mathematical Sans" stylename="Light350">
+      <location>
+        <dimension name="Weight" xvalue="350"/>
+      </location>
+    </source>
+    <source filename="MathematicalSans-400.ufo" name="w400" familyname="Mathematical Sans" stylename="Regular">
+      <lib copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="MathematicalSans-450.ufo" name="w450" familyname="Mathematical Sans" stylename="Regular450">
+      <location>
+        <dimension name="Weight" xvalue="450"/>
+      </location>
+    </source>
+    <source filename="MathematicalSans-500.ufo" name="w500" familyname="Mathematical Sans" stylename="Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </source>
+    <source filename="MathematicalSans-550.ufo" name="w550" familyname="Mathematical Sans" stylename="Medium550">
+      <location>
+        <dimension name="Weight" xvalue="550"/>
+      </location>
+    </source>
+    <source filename="MathematicalSans-600.ufo" name="w600" familyname="Mathematical Sans" stylename="SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </source>
+    <source filename="MathematicalSans-650.ufo" name="w650" familyname="Mathematical Sans" stylename="SemiBold650">
+      <location>
+        <dimension name="Weight" xvalue="650"/>
+      </location>
+    </source>
+    <source filename="MathematicalSans-700.ufo" name="w700" familyname="Mathematical Sans" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="ExtraLight" familyname="Mathematical Sans" stylename="ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance name="Light" familyname="Mathematical Sans" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="Regular" familyname="Mathematical Sans" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Medium" familyname="Mathematical Sans" stylename="Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="SemiBold" familyname="Mathematical Sans" stylename="SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="Bold" familyname="Mathematical Sans" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

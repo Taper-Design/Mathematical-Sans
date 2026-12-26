@@ -1,0 +1,1452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.69">
+
+  <HVAR>
+    <Version value="0x00010000"/>
+    <VarStore Format="1">
+      <Format value="1"/>
+      <VarRegionList>
+        <!-- RegionAxisCount=1 -->
+        <!-- RegionCount=6 -->
+        <Region index="0">
+          <VarRegionAxis index="0">
+            <StartCoord value="-1.0"/>
+            <PeakCoord value="-0.5"/>
+            <EndCoord value="0.0"/>
+          </VarRegionAxis>
+        </Region>
+        <Region index="1">
+          <VarRegionAxis index="0">
+            <StartCoord value="-1.0"/>
+            <PeakCoord value="-1.0"/>
+            <EndCoord value="-0.5"/>
+          </VarRegionAxis>
+        </Region>
+        <Region index="2">
+          <VarRegionAxis index="0">
+            <StartCoord value="0.0"/>
+            <PeakCoord value="0.3333"/>
+            <EndCoord value="1.0"/>
+          </VarRegionAxis>
+        </Region>
+        <Region index="3">
+          <VarRegionAxis index="0">
+            <StartCoord value="0.3333"/>
+            <PeakCoord value="1.0"/>
+            <EndCoord value="1.0"/>
+          </VarRegionAxis>
+        </Region>
+        <Region index="4">
+          <VarRegionAxis index="0">
+            <StartCoord value="0.3333"/>
+            <PeakCoord value="0.6667"/>
+            <EndCoord value="1.0"/>
+          </VarRegionAxis>
+        </Region>
+        <Region index="5">
+          <VarRegionAxis index="0">
+            <StartCoord value="0.6667"/>
+            <PeakCoord value="1.0"/>
+            <EndCoord value="1.0"/>
+          </VarRegionAxis>
+        </Region>
+      </VarRegionList>
+      <!-- VarDataCount=6 -->
+      <VarData index="0">
+        <!-- ItemCount=17 -->
+        <NumShorts value="0"/>
+        <!-- VarRegionCount=2 -->
+        <VarRegionIndex index="0" value="2"/>
+        <VarRegionIndex index="1" value="3"/>
+        <Item index="0" value="[0, 0]"/>
+        <Item index="1" value="[0, 126]"/>
+        <Item index="2" value="[23, 68]"/>
+        <Item index="3" value="[23, 69]"/>
+        <Item index="4" value="[34, 104]"/>
+        <Item index="5" value="[35, 104]"/>
+        <Item index="6" value="[35, 106]"/>
+        <Item index="7" value="[36, 107]"/>
+        <Item index="8" value="[36, 108]"/>
+        <Item index="9" value="[37, 111]"/>
+        <Item index="10" value="[38, 115]"/>
+        <Item index="11" value="[39, 117]"/>
+        <Item index="12" value="[40, 119]"/>
+        <Item index="13" value="[40, 121]"/>
+        <Item index="14" value="[41, 122]"/>
+        <Item index="15" value="[41, 123]"/>
+        <Item index="16" value="[42, 127]"/>
+      </VarData>
+      <VarData index="1">
+        <!-- ItemCount=26 -->
+        <NumShorts value="1"/>
+        <!-- VarRegionCount=2 -->
+        <VarRegionIndex index="0" value="3"/>
+        <VarRegionIndex index="1" value="2"/>
+        <Item index="0" value="[128, 43]"/>
+        <Item index="1" value="[129, 43]"/>
+        <Item index="2" value="[130, 43]"/>
+        <Item index="3" value="[133, 44]"/>
+        <Item index="4" value="[134, 45]"/>
+        <Item index="5" value="[135, 45]"/>
+        <Item index="6" value="[136, 45]"/>
+        <Item index="7" value="[156, 45]"/>
+        <Item index="8" value="[141, 47]"/>
+        <Item index="9" value="[142, 47]"/>
+        <Item index="10" value="[147, 49]"/>
+        <Item index="11" value="[148, 49]"/>
+        <Item index="12" value="[173, 49]"/>
+        <Item index="13" value="[149, 50]"/>
+        <Item index="14" value="[150, 50]"/>
+        <Item index="15" value="[151, 50]"/>
+        <Item index="16" value="[152, 51]"/>
+        <Item index="17" value="[153, 51]"/>
+        <Item index="18" value="[157, 52]"/>
+        <Item index="19" value="[190, 63]"/>
+        <Item index="20" value="[192, 64]"/>
+        <Item index="21" value="[208, 70]"/>
+        <Item index="22" value="[210, 70]"/>
+        <Item index="23" value="[226, 76]"/>
+        <Item index="24" value="[268, 89]"/>
+        <Item index="25" value="[312, 104]"/>
+      </VarData>
+      <VarData index="2">
+        <!-- ItemCount=54 -->
+        <NumShorts value="0"/>
+        <!-- VarRegionCount=4 -->
+        <VarRegionIndex index="0" value="0"/>
+        <VarRegionIndex index="1" value="1"/>
+        <VarRegionIndex index="2" value="2"/>
+        <VarRegionIndex index="3" value="3"/>
+        <Item index="0" value="[-53, -84, 17, 52]"/>
+        <Item index="1" value="[-52, -82, 17, 52]"/>
+        <Item index="2" value="[-52, -82, 18, 52]"/>
+        <Item index="3" value="[-51, -80, 17, 52]"/>
+        <Item index="4" value="[-45, -71, 40, 121]"/>
+        <Item index="5" value="[-45, -70, 40, 120]"/>
+        <Item index="6" value="[-44, -70, 40, 120]"/>
+        <Item index="7" value="[-42, -66, 37, 112]"/>
+        <Item index="8" value="[-41, -63, 36, 108]"/>
+        <Item index="9" value="[-40, -62, 35, 105]"/>
+        <Item index="10" value="[-39, -60, 34, 103]"/>
+        <Item index="11" value="[-38, -58, 12, 38]"/>
+        <Item index="12" value="[-38, -58, 13, 38]"/>
+        <Item index="13" value="[-37, -58, 34, 101]"/>
+        <Item index="14" value="[-33, -50, 10, 30]"/>
+        <Item index="15" value="[-32, -50, 11, 32]"/>
+        <Item index="16" value="[-32, -48, 11, 32]"/>
+        <Item index="17" value="[-31, -50, 11, 32]"/>
+        <Item index="18" value="[-28, -42, 25, 74]"/>
+        <Item index="19" value="[-23, -35, 20, 60]"/>
+        <Item index="20" value="[-22, -35, 37, 112]"/>
+        <Item index="21" value="[-22, -35, 40, 120]"/>
+        <Item index="22" value="[-22, -34, 7, 20]"/>
+        <Item index="23" value="[-22, -34, 7, 22]"/>
+        <Item index="24" value="[-21, -32, 18, 55]"/>
+        <Item index="25" value="[-17, -27, 15, 45]"/>
+        <Item index="26" value="[-13, -13, 22, 91]"/>
+        <Item index="27" value="[-8, -12, 12, 36]"/>
+        <Item index="28" value="[-6, -9, 39, 119]"/>
+        <Item index="29" value="[-6, 1, 8, 78]"/>
+        <Item index="30" value="[-5, 1, 8, 61]"/>
+        <Item index="31" value="[-3, -4, 38, 114]"/>
+        <Item index="32" value="[-2, -1, 34, 105]"/>
+        <Item index="33" value="[-1, 0, 34, 104]"/>
+        <Item index="34" value="[-1, 1, 34, 105]"/>
+        <Item index="35" value="[0, 1, 34, 103]"/>
+        <Item index="36" value="[0, 2, 34, 102]"/>
+        <Item index="37" value="[1, -2, 39, 118]"/>
+        <Item index="38" value="[1, 4, 31, 96]"/>
+        <Item index="39" value="[1, 5, 31, 95]"/>
+        <Item index="40" value="[2, 4, 32, 98]"/>
+        <Item index="41" value="[2, 4, 32, 109]"/>
+        <Item index="42" value="[3, 4, 32, 97]"/>
+        <Item index="43" value="[3, 6, 30, 89]"/>
+        <Item index="44" value="[3, 7, 29, 90]"/>
+        <Item index="45" value="[5, 9, 29, 85]"/>
+        <Item index="46" value="[7, 13, 27, 83]"/>
+        <Item index="47" value="[8, 14, 25, 74]"/>
+        <Item index="48" value="[8, 14, 27, 82]"/>
+        <Item index="49" value="[9, 16, 30, 104]"/>
+        <Item index="50" value="[10, 18, 22, 67]"/>
+        <Item index="51" value="[11, 20, 26, 83]"/>
+        <Item index="52" value="[12, 20, 4, 16]"/>
+        <Item index="53" value="[32, 52, 25, 74]"/>
+      </VarData>
+      <VarData index="3">
+        <!-- ItemCount=27 -->
+        <NumShorts value="1"/>
+        <!-- VarRegionCount=4 -->
+        <VarRegionIndex index="0" value="3"/>
+        <VarRegionIndex index="1" value="0"/>
+        <VarRegionIndex index="2" value="1"/>
+        <VarRegionIndex index="3" value="2"/>
+        <Item index="0" value="[216, -81, -126, 72]"/>
+        <Item index="1" value="[169, -69, -109, 56]"/>
+        <Item index="2" value="[182, -67, -105, 61]"/>
+        <Item index="3" value="[156, -65, -101, 52]"/>
+        <Item index="4" value="[156, -64, -101, 52]"/>
+        <Item index="5" value="[128, -48, -75, 43]"/>
+        <Item index="6" value="[183, -46, -69, 52]"/>
+        <Item index="7" value="[215, -41, -63, 62]"/>
+        <Item index="8" value="[163, -40, -58, 44]"/>
+        <Item index="9" value="[149, -36, -56, 50]"/>
+        <Item index="10" value="[170, -32, -50, 47]"/>
+        <Item index="11" value="[356, -32, -48, 109]"/>
+        <Item index="12" value="[191, -23, -35, 60]"/>
+        <Item index="13" value="[144, -13, -18, 46]"/>
+        <Item index="14" value="[135, -12, -18, 45]"/>
+        <Item index="15" value="[130, -10, -16, 43]"/>
+        <Item index="16" value="[129, -9, -13, 43]"/>
+        <Item index="17" value="[169, -1, 0, 46]"/>
+        <Item index="18" value="[163, -1, 8, 48]"/>
+        <Item index="19" value="[158, 3, 6, 51]"/>
+        <Item index="20" value="[141, 8, 14, 46]"/>
+        <Item index="21" value="[157, 9, 17, 50]"/>
+        <Item index="22" value="[163, 11, 17, 52]"/>
+        <Item index="23" value="[143, 11, 18, 47]"/>
+        <Item index="24" value="[156, 19, 32, 24]"/>
+        <Item index="25" value="[152, 35, 54, 26]"/>
+        <Item index="26" value="[188, 50, 79, 38]"/>
+      </VarData>
+      <VarData index="4">
+        <!-- ItemCount=2 -->
+        <NumShorts value="3"/>
+        <!-- VarRegionCount=4 -->
+        <VarRegionIndex index="0" value="1"/>
+        <VarRegionIndex index="1" value="2"/>
+        <VarRegionIndex index="2" value="3"/>
+        <VarRegionIndex index="3" value="0"/>
+        <Item index="0" value="[-140, 81, 242, -90]"/>
+        <Item index="1" value="[-102, -158, -73, -71]"/>
+      </VarData>
+      <VarData index="5">
+        <!-- ItemCount=50 -->
+        <NumShorts value="5"/>
+        <!-- VarRegionCount=5 -->
+        <VarRegionIndex index="0" value="0"/>
+        <VarRegionIndex index="1" value="1"/>
+        <VarRegionIndex index="2" value="2"/>
+        <VarRegionIndex index="3" value="4"/>
+        <VarRegionIndex index="4" value="5"/>
+        <Item index="0" value="[0, 0, 49, 75, 148]"/>
+        <Item index="1" value="[0, 0, 49, 75, 148]"/>
+        <Item index="2" value="[-62, -100, 87, 121, 259]"/>
+        <Item index="3" value="[-62, -100, 87, 121, 259]"/>
+        <Item index="4" value="[-62, -100, 87, 111, 259]"/>
+        <Item index="5" value="[-62, -100, 87, 111, 259]"/>
+        <Item index="6" value="[-6, -6, 43, 72, 142]"/>
+        <Item index="7" value="[-6, -6, 43, 72, 142]"/>
+        <Item index="8" value="[-50, -79, 80, 106, 237]"/>
+        <Item index="9" value="[-50, -79, 80, 106, 237]"/>
+        <Item index="10" value="[-85, -135, 93, 127, 277]"/>
+        <Item index="11" value="[-85, -135, 93, 127, 277]"/>
+        <Item index="12" value="[-85, -135, 93, 117, 277]"/>
+        <Item index="13" value="[-85, -135, 93, 117, 277]"/>
+        <Item index="14" value="[-50, -79, 80, 106, 237]"/>
+        <Item index="15" value="[-50, -79, 80, 106, 237]"/>
+        <Item index="16" value="[-85, -135, 93, 127, 277]"/>
+        <Item index="17" value="[-85, -135, 93, 127, 277]"/>
+        <Item index="18" value="[-85, -135, 93, 117, 277]"/>
+        <Item index="19" value="[-85, -135, 93, 117, 277]"/>
+        <Item index="20" value="[-30, -47, 48, 59, 143]"/>
+        <Item index="21" value="[-30, -47, 48, 59, 143]"/>
+        <Item index="22" value="[-50, -79, 80, 106, 237]"/>
+        <Item index="23" value="[-50, -79, 80, 106, 237]"/>
+        <Item index="24" value="[-85, -135, 93, 127, 277]"/>
+        <Item index="25" value="[-85, -135, 93, 127, 277]"/>
+        <Item index="26" value="[-85, -135, 93, 117, 277]"/>
+        <Item index="27" value="[-85, -135, 93, 117, 277]"/>
+        <Item index="28" value="[-30, -47, 48, 59, 143]"/>
+        <Item index="29" value="[-30, -47, 48, 59, 143]"/>
+        <Item index="30" value="[-95, -154, 123, 161, 338]"/>
+        <Item index="31" value="[-95, -154, 123, 161, 338]"/>
+        <Item index="32" value="[-95, -154, 123, 151, 338]"/>
+        <Item index="33" value="[-50, -79, 95, 129, 282]"/>
+        <Item index="34" value="[-85, -135, 108, 149, 322]"/>
+        <Item index="35" value="[-85, -135, 108, 139, 322]"/>
+        <Item index="36" value="[-30, -47, 63, 82, 188]"/>
+        <Item index="37" value="[-97, -147, 105, 141, 305]"/>
+        <Item index="38" value="[-97, -147, 105, 141, 305]"/>
+        <Item index="39" value="[-97, -147, 105, 131, 305]"/>
+        <Item index="40" value="[-97, -147, 105, 131, 305]"/>
+        <Item index="41" value="[-37, -60, 46, 53, 132]"/>
+        <Item index="42" value="[-37, -60, 46, 53, 132]"/>
+        <Item index="43" value="[0, 0, 49, 75, 148]"/>
+        <Item index="44" value="[-37, -59, 50, 75, 149]"/>
+        <Item index="45" value="[-37, -59, 50, 75, 149]"/>
+        <Item index="46" value="[-37, -59, 50, 75, 149]"/>
+        <Item index="47" value="[-37, -59, 65, 98, 194]"/>
+        <Item index="48" value="[-46, -78, 45, 68, 169]"/>
+        <Item index="49" value="[-42, -65, 51, 68, 148]"/>
+      </VarData>
+    </VarStore>
+    <AdvWidthMap>
+      <Map glyph=".notdef" outer="0" inner="0"/>
+      <Map glyph="A" outer="1" inner="11"/>
+      <Map glyph="B" outer="0" inner="5"/>
+      <Map glyph="C" outer="1" inner="1"/>
+      <Map glyph="D" outer="0" inner="5"/>
+      <Map glyph="E" outer="0" inner="5"/>
+      <Map glyph="F" outer="0" inner="5"/>
+      <Map glyph="G" outer="0" inner="9"/>
+      <Map glyph="H" outer="0" inner="5"/>
+      <Map glyph="I" outer="0" inner="5"/>
+      <Map glyph="J" outer="0" inner="6"/>
+      <Map glyph="K" outer="1" inner="0"/>
+      <Map glyph="L" outer="0" inner="5"/>
+      <Map glyph="M" outer="0" inner="5"/>
+      <Map glyph="N" outer="0" inner="5"/>
+      <Map glyph="O" outer="0" inner="5"/>
+      <Map glyph="P" outer="0" inner="5"/>
+      <Map glyph="Q" outer="1" inner="1"/>
+      <Map glyph="R" outer="1" inner="0"/>
+      <Map glyph="S" outer="1" inner="0"/>
+      <Map glyph="T" outer="0" inner="5"/>
+      <Map glyph="U" outer="0" inner="5"/>
+      <Map glyph="V" outer="1" inner="5"/>
+      <Map glyph="W" outer="1" inner="1"/>
+      <Map glyph="X" outer="1" inner="13"/>
+      <Map glyph="Y" outer="1" inner="13"/>
+      <Map glyph="Z" outer="0" inner="5"/>
+      <Map glyph="a" outer="0" inner="5"/>
+      <Map glyph="accent.003A" outer="65535" inner="65535"/>
+      <Map glyph="accent.00C0" outer="65535" inner="65535"/>
+      <Map glyph="accent.00C1" outer="65535" inner="65535"/>
+      <Map glyph="accent.00C2" outer="65535" inner="65535"/>
+      <Map glyph="accent.00C4" outer="65535" inner="65535"/>
+      <Map glyph="accent.00C5" outer="65535" inner="65535"/>
+      <Map glyph="accent.00C7" outer="65535" inner="65535"/>
+      <Map glyph="accent.00C8" outer="65535" inner="65535"/>
+      <Map glyph="accent.00C9" outer="65535" inner="65535"/>
+      <Map glyph="accent.00CA" outer="65535" inner="65535"/>
+      <Map glyph="accent.00CB" outer="65535" inner="65535"/>
+      <Map glyph="accent.00D2" outer="65535" inner="65535"/>
+      <Map glyph="accent.00D3" outer="65535" inner="65535"/>
+      <Map glyph="accent.00D4" outer="65535" inner="65535"/>
+      <Map glyph="accent.00D5" outer="65535" inner="65535"/>
+      <Map glyph="accent.00D6" outer="65535" inner="65535"/>
+      <Map glyph="accent.00D9" outer="65535" inner="65535"/>
+      <Map glyph="accent.00DA" outer="65535" inner="65535"/>
+      <Map glyph="accent.00DB" outer="65535" inner="65535"/>
+      <Map glyph="accent.00DC" outer="65535" inner="65535"/>
+      <Map glyph="accent.00DD" outer="65535" inner="65535"/>
+      <Map glyph="accent.00E0" outer="65535" inner="65535"/>
+      <Map glyph="accent.00E1" outer="65535" inner="65535"/>
+      <Map glyph="accent.00E2" outer="65535" inner="65535"/>
+      <Map glyph="accent.00E4" outer="65535" inner="65535"/>
+      <Map glyph="accent.00E5" outer="65535" inner="65535"/>
+      <Map glyph="accent.00E7" outer="65535" inner="65535"/>
+      <Map glyph="accent.00E8" outer="65535" inner="65535"/>
+      <Map glyph="accent.00E9" outer="65535" inner="65535"/>
+      <Map glyph="accent.00EA" outer="65535" inner="65535"/>
+      <Map glyph="accent.00EB" outer="65535" inner="65535"/>
+      <Map glyph="accent.00F2" outer="65535" inner="65535"/>
+      <Map glyph="accent.00F3" outer="65535" inner="65535"/>
+      <Map glyph="accent.00F4" outer="65535" inner="65535"/>
+      <Map glyph="accent.00F6" outer="65535" inner="65535"/>
+      <Map glyph="accent.00F9" outer="65535" inner="65535"/>
+      <Map glyph="accent.00FA" outer="65535" inner="65535"/>
+      <Map glyph="accent.00FB" outer="65535" inner="65535"/>
+      <Map glyph="accent.00FC" outer="65535" inner="65535"/>
+      <Map glyph="accent.00FD" outer="65535" inner="65535"/>
+      <Map glyph="accent.00FF" outer="65535" inner="65535"/>
+      <Map glyph="accent.0100" outer="65535" inner="65535"/>
+      <Map glyph="accent.0101" outer="65535" inner="65535"/>
+      <Map glyph="accent.0106" outer="65535" inner="65535"/>
+      <Map glyph="accent.0107" outer="65535" inner="65535"/>
+      <Map glyph="accent.0108" outer="65535" inner="65535"/>
+      <Map glyph="accent.0109" outer="65535" inner="65535"/>
+      <Map glyph="accent.010A" outer="65535" inner="65535"/>
+      <Map glyph="accent.010B" outer="65535" inner="65535"/>
+      <Map glyph="accent.010C" outer="65535" inner="65535"/>
+      <Map glyph="accent.010D" outer="65535" inner="65535"/>
+      <Map glyph="accent.010E" outer="65535" inner="65535"/>
+      <Map glyph="accent.010F" outer="65535" inner="65535"/>
+      <Map glyph="accent.0112" outer="65535" inner="65535"/>
+      <Map glyph="accent.0113" outer="65535" inner="65535"/>
+      <Map glyph="accent.0116" outer="65535" inner="65535"/>
+      <Map glyph="accent.0117" outer="65535" inner="65535"/>
+      <Map glyph="accent.011A" outer="65535" inner="65535"/>
+      <Map glyph="accent.011B" outer="65535" inner="65535"/>
+      <Map glyph="accent.011D" outer="65535" inner="65535"/>
+      <Map glyph="accent.0121" outer="65535" inner="65535"/>
+      <Map glyph="accent.0123" outer="65535" inner="65535"/>
+      <Map glyph="accent.0124" outer="65535" inner="65535"/>
+      <Map glyph="accent.0125" outer="65535" inner="65535"/>
+      <Map glyph="accent.0133" outer="65535" inner="65535"/>
+      <Map glyph="accent.0134" outer="65535" inner="65535"/>
+      <Map glyph="accent.0135" outer="65535" inner="65535"/>
+      <Map glyph="accent.0137" outer="65535" inner="65535"/>
+      <Map glyph="accent.0139" outer="65535" inner="65535"/>
+      <Map glyph="accent.013B" outer="65535" inner="65535"/>
+      <Map glyph="accent.013D" outer="65535" inner="65535"/>
+      <Map glyph="accent.013E" outer="65535" inner="65535"/>
+      <Map glyph="accent.013F" outer="65535" inner="65535"/>
+      <Map glyph="accent.0140" outer="65535" inner="65535"/>
+      <Map glyph="accent.0143" outer="65535" inner="65535"/>
+      <Map glyph="accent.0144" outer="65535" inner="65535"/>
+      <Map glyph="accent.0145" outer="65535" inner="65535"/>
+      <Map glyph="accent.0146" outer="65535" inner="65535"/>
+      <Map glyph="accent.0147" outer="65535" inner="65535"/>
+      <Map glyph="accent.0148" outer="65535" inner="65535"/>
+      <Map glyph="accent.014C" outer="65535" inner="65535"/>
+      <Map glyph="accent.014D" outer="65535" inner="65535"/>
+      <Map glyph="accent.0150" outer="65535" inner="65535"/>
+      <Map glyph="accent.0151" outer="65535" inner="65535"/>
+      <Map glyph="accent.0154" outer="65535" inner="65535"/>
+      <Map glyph="accent.0155" outer="65535" inner="65535"/>
+      <Map glyph="accent.0156" outer="65535" inner="65535"/>
+      <Map glyph="accent.0157" outer="65535" inner="65535"/>
+      <Map glyph="accent.0158" outer="65535" inner="65535"/>
+      <Map glyph="accent.0159" outer="65535" inner="65535"/>
+      <Map glyph="accent.015A" outer="65535" inner="65535"/>
+      <Map glyph="accent.015B" outer="65535" inner="65535"/>
+      <Map glyph="accent.015C" outer="65535" inner="65535"/>
+      <Map glyph="accent.015D" outer="65535" inner="65535"/>
+      <Map glyph="accent.015E" outer="65535" inner="65535"/>
+      <Map glyph="accent.015F" outer="65535" inner="65535"/>
+      <Map glyph="accent.0160" outer="65535" inner="65535"/>
+      <Map glyph="accent.0161" outer="65535" inner="65535"/>
+      <Map glyph="accent.0162" outer="65535" inner="65535"/>
+      <Map glyph="accent.0163" outer="65535" inner="65535"/>
+      <Map glyph="accent.0164" outer="65535" inner="65535"/>
+      <Map glyph="accent.0165" outer="65535" inner="65535"/>
+      <Map glyph="accent.016A" outer="65535" inner="65535"/>
+      <Map glyph="accent.016B" outer="65535" inner="65535"/>
+      <Map glyph="accent.016E" outer="65535" inner="65535"/>
+      <Map glyph="accent.016F" outer="65535" inner="65535"/>
+      <Map glyph="accent.0170" outer="65535" inner="65535"/>
+      <Map glyph="accent.0171" outer="65535" inner="65535"/>
+      <Map glyph="accent.0174" outer="65535" inner="65535"/>
+      <Map glyph="accent.0176" outer="65535" inner="65535"/>
+      <Map glyph="accent.0177" outer="65535" inner="65535"/>
+      <Map glyph="accent.0178" outer="65535" inner="65535"/>
+      <Map glyph="accent.0179" outer="65535" inner="65535"/>
+      <Map glyph="accent.017A" outer="65535" inner="65535"/>
+      <Map glyph="accent.017B" outer="65535" inner="65535"/>
+      <Map glyph="accent.017C" outer="65535" inner="65535"/>
+      <Map glyph="accent.017D" outer="65535" inner="65535"/>
+      <Map glyph="accent.017E" outer="65535" inner="65535"/>
+      <Map glyph="accent.01CD" outer="65535" inner="65535"/>
+      <Map glyph="accent.01CE" outer="65535" inner="65535"/>
+      <Map glyph="accent.01D3" outer="65535" inner="65535"/>
+      <Map glyph="accent.01D4" outer="65535" inner="65535"/>
+      <Map glyph="accent.01E7" outer="65535" inner="65535"/>
+      <Map glyph="accent.01E9" outer="65535" inner="65535"/>
+      <Map glyph="accent.01EF" outer="65535" inner="65535"/>
+      <Map glyph="accent.01F5" outer="65535" inner="65535"/>
+      <Map glyph="accent.01F8" outer="65535" inner="65535"/>
+      <Map glyph="accent.01F9" outer="65535" inner="65535"/>
+      <Map glyph="accent.0218" outer="65535" inner="65535"/>
+      <Map glyph="accent.0219" outer="65535" inner="65535"/>
+      <Map glyph="accent.021A" outer="65535" inner="65535"/>
+      <Map glyph="accent.021B" outer="65535" inner="65535"/>
+      <Map glyph="accent.021E" outer="65535" inner="65535"/>
+      <Map glyph="accent.021F" outer="65535" inner="65535"/>
+      <Map glyph="accent.0228" outer="65535" inner="65535"/>
+      <Map glyph="accent.0229" outer="65535" inner="65535"/>
+      <Map glyph="accent.03AB" outer="65535" inner="65535"/>
+      <Map glyph="accent.03AE" outer="65535" inner="65535"/>
+      <Map glyph="accent.03B0" outer="65535" inner="65535"/>
+      <Map glyph="accent.03CB" outer="65535" inner="65535"/>
+      <Map glyph="accent.03CC" outer="65535" inner="65535"/>
+      <Map glyph="accent.03CD" outer="65535" inner="65535"/>
+      <Map glyph="accent.03CE" outer="65535" inner="65535"/>
+      <Map glyph="accent.1E80" outer="65535" inner="65535"/>
+      <Map glyph="accent.1E82" outer="65535" inner="65535"/>
+      <Map glyph="accent.1E84" outer="65535" inner="65535"/>
+      <Map glyph="accent.1EBC" outer="65535" inner="65535"/>
+      <Map glyph="accent.1EBD" outer="65535" inner="65535"/>
+      <Map glyph="accent.1EF2" outer="65535" inner="65535"/>
+      <Map glyph="accent.1EF3" outer="65535" inner="65535"/>
+      <Map glyph="accent.201C" outer="65535" inner="65535"/>
+      <Map glyph="accent.201D" outer="65535" inner="65535"/>
+      <Map glyph="accent.201E" outer="65535" inner="65535"/>
+      <Map glyph="accent.2026" outer="65535" inner="65535"/>
+      <Map glyph="b" outer="0" inner="6"/>
+      <Map glyph="c" outer="1" inner="1"/>
+      <Map glyph="circle.00A9" outer="0" inner="0"/>
+      <Map glyph="circle.00AE" outer="0" inner="0"/>
+      <Map glyph="d" outer="0" inner="5"/>
+      <Map glyph="dotlessi.proto" outer="0" inner="5"/>
+      <Map glyph="e" outer="0" inner="6"/>
+      <Map glyph="f" outer="0" inner="12"/>
+      <Map glyph="g" outer="0" inner="5"/>
+      <Map glyph="greek.capmark.0300" outer="0" inner="0"/>
+      <Map glyph="greek.capmark.0301" outer="0" inner="0"/>
+      <Map glyph="greek.capmark.0313" outer="0" inner="0"/>
+      <Map glyph="greek.capmark.0314" outer="0" inner="0"/>
+      <Map glyph="greek.capmark.0342" outer="0" inner="0"/>
+      <Map glyph="h" outer="0" inner="5"/>
+      <Map glyph="i" outer="0" inner="5"/>
+      <Map glyph="j" outer="0" inner="14"/>
+      <Map glyph="k" outer="0" inner="16"/>
+      <Map glyph="l" outer="0" inner="5"/>
+      <Map glyph="m" outer="0" inner="5"/>
+      <Map glyph="n" outer="0" inner="5"/>
+      <Map glyph="o" outer="0" inner="6"/>
+      <Map glyph="p" outer="0" inner="6"/>
+      <Map glyph="q" outer="0" inner="5"/>
+      <Map glyph="r" outer="0" inner="13"/>
+      <Map glyph="s" outer="1" inner="6"/>
+      <Map glyph="space" outer="0" inner="0"/>
+      <Map glyph="t" outer="0" inner="11"/>
+      <Map glyph="u" outer="0" inner="5"/>
+      <Map glyph="uni0021" outer="0" inner="5"/>
+      <Map glyph="uni0022" outer="0" inner="5"/>
+      <Map glyph="uni0023" outer="0" inner="5"/>
+      <Map glyph="uni0024" outer="2" inner="10"/>
+      <Map glyph="uni0025" outer="0" inner="5"/>
+      <Map glyph="uni0026" outer="2" inner="9"/>
+      <Map glyph="uni0027" outer="0" inner="5"/>
+      <Map glyph="uni0028" outer="1" inner="1"/>
+      <Map glyph="uni0029" outer="1" inner="1"/>
+      <Map glyph="uni002A" outer="1" inner="10"/>
+      <Map glyph="uni002B" outer="1" inner="14"/>
+      <Map glyph="uni002C" outer="1" inner="4"/>
+      <Map glyph="uni002D" outer="0" inner="5"/>
+      <Map glyph="uni002E" outer="0" inner="5"/>
+      <Map glyph="uni002F" outer="1" inner="9"/>
+      <Map glyph="uni0030" outer="0" inner="0"/>
+      <Map glyph="uni0031" outer="0" inner="0"/>
+      <Map glyph="uni0032" outer="0" inner="0"/>
+      <Map glyph="uni0033" outer="0" inner="0"/>
+      <Map glyph="uni0034" outer="0" inner="0"/>
+      <Map glyph="uni0035" outer="0" inner="0"/>
+      <Map glyph="uni0036" outer="0" inner="0"/>
+      <Map glyph="uni0037" outer="0" inner="0"/>
+      <Map glyph="uni0038" outer="0" inner="0"/>
+      <Map glyph="uni0039" outer="0" inner="0"/>
+      <Map glyph="uni003A" outer="0" inner="5"/>
+      <Map glyph="uni003B" outer="1" inner="4"/>
+      <Map glyph="uni003C" outer="1" inner="14"/>
+      <Map glyph="uni003D" outer="1" inner="14"/>
+      <Map glyph="uni003E" outer="1" inner="14"/>
+      <Map glyph="uni003F" outer="0" inner="7"/>
+      <Map glyph="uni0040" outer="2" inner="5"/>
+      <Map glyph="uni005B" outer="0" inner="5"/>
+      <Map glyph="uni005C" outer="1" inner="9"/>
+      <Map glyph="uni005D" outer="0" inner="5"/>
+      <Map glyph="uni005E" outer="1" inner="15"/>
+      <Map glyph="uni005F" outer="0" inner="5"/>
+      <Map glyph="uni0060" outer="2" inner="15"/>
+      <Map glyph="uni007B" outer="3" inner="2"/>
+      <Map glyph="uni007C" outer="0" inner="5"/>
+      <Map glyph="uni007D" outer="3" inner="2"/>
+      <Map glyph="uni007E" outer="2" inner="16"/>
+      <Map glyph="uni00A1" outer="0" inner="5"/>
+      <Map glyph="uni00A2" outer="2" inner="8"/>
+      <Map glyph="uni00A3" outer="4" inner="0"/>
+      <Map glyph="uni00A4" outer="1" inner="14"/>
+      <Map glyph="uni00A5" outer="2" inner="13"/>
+      <Map glyph="uni00A6" outer="0" inner="5"/>
+      <Map glyph="uni00A7" outer="2" inner="7"/>
+      <Map glyph="uni00A8" outer="2" inner="1"/>
+      <Map glyph="uni00A9" outer="0" inner="1"/>
+      <Map glyph="uni00AA" outer="0" inner="2"/>
+      <Map glyph="uni00AB" outer="3" inner="5"/>
+      <Map glyph="uni00AC" outer="1" inner="14"/>
+      <Map glyph="uni00AE" outer="0" inner="1"/>
+      <Map glyph="uni00AF" outer="0" inner="0"/>
+      <Map glyph="uni00B0" outer="0" inner="5"/>
+      <Map glyph="uni00B1" outer="1" inner="14"/>
+      <Map glyph="uni00B2" outer="0" inner="10"/>
+      <Map glyph="uni00B3" outer="0" inner="15"/>
+      <Map glyph="uni00B4" outer="2" inner="15"/>
+      <Map glyph="uni00B5" outer="2" inner="33"/>
+      <Map glyph="uni00B6" outer="2" inner="5"/>
+      <Map glyph="uni00B7" outer="0" inner="5"/>
+      <Map glyph="uni00B8" outer="2" inner="1"/>
+      <Map glyph="uni00B9" outer="2" inner="53"/>
+      <Map glyph="uni00BA" outer="0" inner="3"/>
+      <Map glyph="uni00BB" outer="3" inner="5"/>
+      <Map glyph="uni00BC" outer="65535" inner="65535"/>
+      <Map glyph="uni00BD" outer="65535" inner="65535"/>
+      <Map glyph="uni00BE" outer="65535" inner="65535"/>
+      <Map glyph="uni00BF" outer="0" inner="7"/>
+      <Map glyph="uni00C0" outer="1" inner="11"/>
+      <Map glyph="uni00C1" outer="1" inner="11"/>
+      <Map glyph="uni00C2" outer="1" inner="11"/>
+      <Map glyph="uni00C3" outer="1" inner="11"/>
+      <Map glyph="uni00C4" outer="1" inner="11"/>
+      <Map glyph="uni00C5" outer="1" inner="11"/>
+      <Map glyph="uni00C6" outer="2" inner="24"/>
+      <Map glyph="uni00C7" outer="1" inner="1"/>
+      <Map glyph="uni00C8" outer="0" inner="5"/>
+      <Map glyph="uni00C9" outer="0" inner="5"/>
+      <Map glyph="uni00CA" outer="0" inner="5"/>
+      <Map glyph="uni00CB" outer="0" inner="5"/>
+      <Map glyph="uni00CC" outer="2" inner="17"/>
+      <Map glyph="uni00CD" outer="2" inner="17"/>
+      <Map glyph="uni00CE" outer="2" inner="17"/>
+      <Map glyph="uni00CF" outer="2" inner="3"/>
+      <Map glyph="uni00D0" outer="2" inner="20"/>
+      <Map glyph="uni00D1" outer="0" inner="5"/>
+      <Map glyph="uni00D2" outer="0" inner="5"/>
+      <Map glyph="uni00D3" outer="0" inner="5"/>
+      <Map glyph="uni00D4" outer="0" inner="5"/>
+      <Map glyph="uni00D5" outer="0" inner="5"/>
+      <Map glyph="uni00D6" outer="0" inner="5"/>
+      <Map glyph="uni00D7" outer="1" inner="14"/>
+      <Map glyph="uni00D8" outer="1" inner="19"/>
+      <Map glyph="uni00D9" outer="0" inner="5"/>
+      <Map glyph="uni00DA" outer="0" inner="5"/>
+      <Map glyph="uni00DB" outer="0" inner="5"/>
+      <Map glyph="uni00DC" outer="0" inner="5"/>
+      <Map glyph="uni00DD" outer="1" inner="13"/>
+      <Map glyph="uni00DE" outer="2" inner="5"/>
+      <Map glyph="uni00DF" outer="2" inner="5"/>
+      <Map glyph="uni00E0" outer="0" inner="5"/>
+      <Map glyph="uni00E1" outer="0" inner="5"/>
+      <Map glyph="uni00E2" outer="0" inner="5"/>
+      <Map glyph="uni00E3" outer="0" inner="5"/>
+      <Map glyph="uni00E4" outer="0" inner="5"/>
+      <Map glyph="uni00E5" outer="0" inner="5"/>
+      <Map glyph="uni00E6" outer="2" inner="4"/>
+      <Map glyph="uni00E7" outer="1" inner="1"/>
+      <Map glyph="uni00E8" outer="0" inner="6"/>
+      <Map glyph="uni00E9" outer="0" inner="6"/>
+      <Map glyph="uni00EA" outer="0" inner="6"/>
+      <Map glyph="uni00EB" outer="0" inner="6"/>
+      <Map glyph="uni00EC" outer="2" inner="15"/>
+      <Map glyph="uni00ED" outer="2" inner="15"/>
+      <Map glyph="uni00EE" outer="2" inner="15"/>
+      <Map glyph="uni00EF" outer="2" inner="1"/>
+      <Map glyph="uni00F0" outer="2" inner="5"/>
+      <Map glyph="uni00F1" outer="0" inner="5"/>
+      <Map glyph="uni00F2" outer="0" inner="6"/>
+      <Map glyph="uni00F3" outer="0" inner="6"/>
+      <Map glyph="uni00F4" outer="0" inner="6"/>
+      <Map glyph="uni00F5" outer="0" inner="6"/>
+      <Map glyph="uni00F6" outer="0" inner="6"/>
+      <Map glyph="uni00F7" outer="1" inner="14"/>
+      <Map glyph="uni00F8" outer="1" inner="20"/>
+      <Map glyph="uni00F9" outer="0" inner="5"/>
+      <Map glyph="uni00FA" outer="0" inner="5"/>
+      <Map glyph="uni00FB" outer="0" inner="5"/>
+      <Map glyph="uni00FC" outer="0" inner="5"/>
+      <Map glyph="uni00FD" outer="1" inner="8"/>
+      <Map glyph="uni00FE" outer="2" inner="5"/>
+      <Map glyph="uni00FF" outer="1" inner="8"/>
+      <Map glyph="uni0100" outer="1" inner="11"/>
+      <Map glyph="uni0101" outer="0" inner="5"/>
+      <Map glyph="uni0102" outer="1" inner="11"/>
+      <Map glyph="uni0103" outer="0" inner="5"/>
+      <Map glyph="uni0104" outer="1" inner="11"/>
+      <Map glyph="uni0105" outer="0" inner="5"/>
+      <Map glyph="uni0106" outer="1" inner="1"/>
+      <Map glyph="uni0107" outer="1" inner="1"/>
+      <Map glyph="uni0108" outer="1" inner="1"/>
+      <Map glyph="uni0109" outer="1" inner="1"/>
+      <Map glyph="uni010A" outer="1" inner="1"/>
+      <Map glyph="uni010B" outer="1" inner="1"/>
+      <Map glyph="uni010C" outer="1" inner="1"/>
+      <Map glyph="uni010D" outer="1" inner="1"/>
+      <Map glyph="uni010E" outer="0" inner="5"/>
+      <Map glyph="uni010F" outer="3" inner="4"/>
+      <Map glyph="uni0110" outer="2" inner="20"/>
+      <Map glyph="uni0111" outer="2" inner="21"/>
+      <Map glyph="uni0112" outer="0" inner="5"/>
+      <Map glyph="uni0113" outer="0" inner="6"/>
+      <Map glyph="uni0114" outer="0" inner="5"/>
+      <Map glyph="uni0115" outer="0" inner="6"/>
+      <Map glyph="uni0116" outer="0" inner="5"/>
+      <Map glyph="uni0117" outer="0" inner="6"/>
+      <Map glyph="uni0118" outer="0" inner="5"/>
+      <Map glyph="uni0119" outer="0" inner="6"/>
+      <Map glyph="uni011A" outer="0" inner="5"/>
+      <Map glyph="uni011B" outer="0" inner="6"/>
+      <Map glyph="uni011C" outer="0" inner="9"/>
+      <Map glyph="uni011D" outer="0" inner="5"/>
+      <Map glyph="uni011E" outer="0" inner="9"/>
+      <Map glyph="uni011F" outer="0" inner="5"/>
+      <Map glyph="uni0120" outer="0" inner="9"/>
+      <Map glyph="uni0121" outer="0" inner="5"/>
+      <Map glyph="uni0122" outer="0" inner="9"/>
+      <Map glyph="uni0123" outer="0" inner="5"/>
+      <Map glyph="uni0124" outer="0" inner="5"/>
+      <Map glyph="uni0125" outer="0" inner="5"/>
+      <Map glyph="uni0126" outer="2" inner="6"/>
+      <Map glyph="uni0127" outer="2" inner="5"/>
+      <Map glyph="uni0128" outer="2" inner="14"/>
+      <Map glyph="uni0129" outer="2" inner="16"/>
+      <Map glyph="uni012A" outer="0" inner="0"/>
+      <Map glyph="uni012B" outer="0" inner="0"/>
+      <Map glyph="uni012C" outer="2" inner="11"/>
+      <Map glyph="uni012D" outer="2" inner="11"/>
+      <Map glyph="uni012E" outer="2" inner="30"/>
+      <Map glyph="uni012F" outer="2" inner="29"/>
+      <Map glyph="uni012F.dotless" outer="2" inner="29"/>
+      <Map glyph="uni0130" outer="2" inner="26"/>
+      <Map glyph="uni0132" outer="1" inner="22"/>
+      <Map glyph="uni0133" outer="1" inner="23"/>
+      <Map glyph="uni0134" outer="0" inner="6"/>
+      <Map glyph="uni0135" outer="0" inner="14"/>
+      <Map glyph="uni0136" outer="1" inner="0"/>
+      <Map glyph="uni0137" outer="0" inner="16"/>
+      <Map glyph="uni0139" outer="0" inner="5"/>
+      <Map glyph="uni013A" outer="2" inner="17"/>
+      <Map glyph="uni013B" outer="0" inner="5"/>
+      <Map glyph="uni013C" outer="2" inner="0"/>
+      <Map glyph="uni013D" outer="3" inner="3"/>
+      <Map glyph="uni013E" outer="3" inner="3"/>
+      <Map glyph="uni013F" outer="0" inner="5"/>
+      <Map glyph="uni0140" outer="1" inner="21"/>
+      <Map glyph="uni0141" outer="3" inner="9"/>
+      <Map glyph="uni0142" outer="2" inner="18"/>
+      <Map glyph="uni0143" outer="0" inner="5"/>
+      <Map glyph="uni0144" outer="0" inner="5"/>
+      <Map glyph="uni0145" outer="0" inner="5"/>
+      <Map glyph="uni0146" outer="0" inner="5"/>
+      <Map glyph="uni0147" outer="0" inner="5"/>
+      <Map glyph="uni0148" outer="0" inner="5"/>
+      <Map glyph="uni014A" outer="0" inner="5"/>
+      <Map glyph="uni014B" outer="0" inner="5"/>
+      <Map glyph="uni014C" outer="0" inner="5"/>
+      <Map glyph="uni014D" outer="0" inner="6"/>
+      <Map glyph="uni014E" outer="0" inner="5"/>
+      <Map glyph="uni014F" outer="0" inner="6"/>
+      <Map glyph="uni0150" outer="0" inner="5"/>
+      <Map glyph="uni0151" outer="0" inner="6"/>
+      <Map glyph="uni0152" outer="2" inner="19"/>
+      <Map glyph="uni0153" outer="2" inner="4"/>
+      <Map glyph="uni0154" outer="1" inner="0"/>
+      <Map glyph="uni0155" outer="0" inner="13"/>
+      <Map glyph="uni0156" outer="1" inner="0"/>
+      <Map glyph="uni0157" outer="0" inner="13"/>
+      <Map glyph="uni0158" outer="1" inner="0"/>
+      <Map glyph="uni0159" outer="0" inner="13"/>
+      <Map glyph="uni015A" outer="1" inner="0"/>
+      <Map glyph="uni015B" outer="1" inner="6"/>
+      <Map glyph="uni015C" outer="1" inner="0"/>
+      <Map glyph="uni015D" outer="1" inner="6"/>
+      <Map glyph="uni015E" outer="1" inner="0"/>
+      <Map glyph="uni015F" outer="1" inner="6"/>
+      <Map glyph="uni0160" outer="1" inner="0"/>
+      <Map glyph="uni0161" outer="1" inner="6"/>
+      <Map glyph="uni0162" outer="0" inner="5"/>
+      <Map glyph="uni0163" outer="0" inner="11"/>
+      <Map glyph="uni0164" outer="0" inner="5"/>
+      <Map glyph="uni0165" outer="3" inner="1"/>
+      <Map glyph="uni0166" outer="0" inner="5"/>
+      <Map glyph="uni0167" outer="0" inner="11"/>
+      <Map glyph="uni0168" outer="0" inner="5"/>
+      <Map glyph="uni0169" outer="0" inner="5"/>
+      <Map glyph="uni016A" outer="0" inner="5"/>
+      <Map glyph="uni016B" outer="0" inner="5"/>
+      <Map glyph="uni016C" outer="0" inner="5"/>
+      <Map glyph="uni016D" outer="0" inner="5"/>
+      <Map glyph="uni016E" outer="0" inner="5"/>
+      <Map glyph="uni016F" outer="0" inner="5"/>
+      <Map glyph="uni0170" outer="0" inner="5"/>
+      <Map glyph="uni0171" outer="0" inner="5"/>
+      <Map glyph="uni0172" outer="0" inner="5"/>
+      <Map glyph="uni0173" outer="0" inner="5"/>
+      <Map glyph="uni0174" outer="1" inner="1"/>
+      <Map glyph="uni0175" outer="1" inner="3"/>
+      <Map glyph="uni0176" outer="1" inner="13"/>
+      <Map glyph="uni0177" outer="1" inner="8"/>
+      <Map glyph="uni0178" outer="1" inner="13"/>
+      <Map glyph="uni0179" outer="0" inner="5"/>
+      <Map glyph="uni017A" outer="1" inner="22"/>
+      <Map glyph="uni017B" outer="0" inner="5"/>
+      <Map glyph="uni017C" outer="1" inner="22"/>
+      <Map glyph="uni017D" outer="0" inner="5"/>
+      <Map glyph="uni017E" outer="1" inner="22"/>
+      <Map glyph="uni017F" outer="2" inner="28"/>
+      <Map glyph="uni01B7" outer="3" inner="12"/>
+      <Map glyph="uni01CD" outer="1" inner="11"/>
+      <Map glyph="uni01CE" outer="0" inner="5"/>
+      <Map glyph="uni01D3" outer="0" inner="5"/>
+      <Map glyph="uni01D4" outer="0" inner="5"/>
+      <Map glyph="uni01E4" outer="3" inner="18"/>
+      <Map glyph="uni01E5" outer="1" inner="7"/>
+      <Map glyph="uni01E6" outer="0" inner="9"/>
+      <Map glyph="uni01E7" outer="0" inner="5"/>
+      <Map glyph="uni01E8" outer="1" inner="0"/>
+      <Map glyph="uni01E9" outer="0" inner="16"/>
+      <Map glyph="uni01EE" outer="3" inner="12"/>
+      <Map glyph="uni01EF" outer="3" inner="11"/>
+      <Map glyph="uni01F4" outer="0" inner="9"/>
+      <Map glyph="uni01F5" outer="0" inner="5"/>
+      <Map glyph="uni01F8" outer="0" inner="5"/>
+      <Map glyph="uni01F9" outer="0" inner="5"/>
+      <Map glyph="uni01FE" outer="1" inner="19"/>
+      <Map glyph="uni01FF" outer="1" inner="20"/>
+      <Map glyph="uni0218" outer="1" inner="0"/>
+      <Map glyph="uni0219" outer="1" inner="6"/>
+      <Map glyph="uni021A" outer="0" inner="5"/>
+      <Map glyph="uni021B" outer="0" inner="11"/>
+      <Map glyph="uni021E" outer="0" inner="5"/>
+      <Map glyph="uni021F" outer="0" inner="5"/>
+      <Map glyph="uni0228" outer="0" inner="5"/>
+      <Map glyph="uni0229" outer="0" inner="6"/>
+      <Map glyph="uni0237" outer="0" inner="14"/>
+      <Map glyph="uni0292" outer="3" inner="11"/>
+      <Map glyph="uni02B9" outer="1" inner="2"/>
+      <Map glyph="uni02BB" outer="1" inner="4"/>
+      <Map glyph="uni02C6" outer="2" inner="15"/>
+      <Map glyph="uni02C7" outer="2" inner="15"/>
+      <Map glyph="uni02D8" outer="2" inner="12"/>
+      <Map glyph="uni02D9" outer="2" inner="1"/>
+      <Map glyph="uni02DA" outer="2" inner="22"/>
+      <Map glyph="uni02DB" outer="2" inner="23"/>
+      <Map glyph="uni02DC" outer="2" inner="16"/>
+      <Map glyph="uni02DD" outer="2" inner="15"/>
+      <Map glyph="uni0300" outer="0" inner="0"/>
+      <Map glyph="uni0301" outer="0" inner="0"/>
+      <Map glyph="uni0302" outer="0" inner="0"/>
+      <Map glyph="uni0303" outer="0" inner="0"/>
+      <Map glyph="uni0304" outer="0" inner="0"/>
+      <Map glyph="uni0306" outer="0" inner="0"/>
+      <Map glyph="uni0307" outer="0" inner="0"/>
+      <Map glyph="uni0308" outer="0" inner="0"/>
+      <Map glyph="uni030A" outer="0" inner="0"/>
+      <Map glyph="uni030B" outer="0" inner="0"/>
+      <Map glyph="uni030C" outer="0" inner="0"/>
+      <Map glyph="uni0313" outer="0" inner="0"/>
+      <Map glyph="uni0314" outer="0" inner="0"/>
+      <Map glyph="uni0326" outer="0" inner="0"/>
+      <Map glyph="uni0327" outer="0" inner="0"/>
+      <Map glyph="uni0328" outer="0" inner="0"/>
+      <Map glyph="uni0342" outer="0" inner="0"/>
+      <Map glyph="uni0345" outer="65535" inner="65535"/>
+      <Map glyph="uni0374" outer="1" inner="2"/>
+      <Map glyph="uni0375" outer="3" inner="15"/>
+      <Map glyph="uni037E" outer="1" inner="4"/>
+      <Map glyph="uni0384" outer="2" inner="52"/>
+      <Map glyph="uni0385" outer="2" inner="27"/>
+      <Map glyph="uni0386" outer="1" inner="12"/>
+      <Map glyph="uni0387" outer="0" inner="5"/>
+      <Map glyph="uni0388" outer="3" inner="10"/>
+      <Map glyph="uni0389" outer="3" inner="10"/>
+      <Map glyph="uni038A" outer="3" inner="10"/>
+      <Map glyph="uni038C" outer="3" inner="6"/>
+      <Map glyph="uni038E" outer="3" inner="7"/>
+      <Map glyph="uni038F" outer="3" inner="8"/>
+      <Map glyph="uni0390" outer="3" inner="24"/>
+      <Map glyph="uni0391" outer="1" inner="11"/>
+      <Map glyph="uni0392" outer="0" inner="5"/>
+      <Map glyph="uni0393" outer="2" inner="33"/>
+      <Map glyph="uni0394" outer="1" inner="18"/>
+      <Map glyph="uni0395" outer="0" inner="5"/>
+      <Map glyph="uni0396" outer="0" inner="5"/>
+      <Map glyph="uni0397" outer="0" inner="5"/>
+      <Map glyph="uni0398" outer="0" inner="5"/>
+      <Map glyph="uni0399" outer="0" inner="5"/>
+      <Map glyph="uni039A" outer="1" inner="0"/>
+      <Map glyph="uni039B" outer="3" inner="14"/>
+      <Map glyph="uni039C" outer="0" inner="5"/>
+      <Map glyph="uni039D" outer="0" inner="5"/>
+      <Map glyph="uni039E" outer="2" inner="42"/>
+      <Map glyph="uni039F" outer="0" inner="5"/>
+      <Map glyph="uni03A0" outer="0" inner="5"/>
+      <Map glyph="uni03A1" outer="0" inner="5"/>
+      <Map glyph="uni03A3" outer="0" inner="10"/>
+      <Map glyph="uni03A4" outer="0" inner="5"/>
+      <Map glyph="uni03A5" outer="1" inner="13"/>
+      <Map glyph="uni03A6" outer="2" inner="44"/>
+      <Map glyph="uni03A7" outer="1" inner="13"/>
+      <Map glyph="uni03A8" outer="2" inner="46"/>
+      <Map glyph="uni03A9" outer="2" inner="39"/>
+      <Map glyph="uni03AA" outer="2" inner="2"/>
+      <Map glyph="uni03AB" outer="1" inner="13"/>
+      <Map glyph="uni03AC" outer="2" inner="41"/>
+      <Map glyph="uni03AD" outer="2" inner="49"/>
+      <Map glyph="uni03AE" outer="2" inner="33"/>
+      <Map glyph="uni03AF" outer="3" inner="25"/>
+      <Map glyph="uni03B0" outer="2" inner="35"/>
+      <Map glyph="uni03B1" outer="2" inner="41"/>
+      <Map glyph="uni03B2" outer="2" inner="32"/>
+      <Map glyph="uni03B3" outer="2" inner="34"/>
+      <Map glyph="uni03B4" outer="2" inner="40"/>
+      <Map glyph="uni03B5" outer="2" inner="49"/>
+      <Map glyph="uni03B6" outer="3" inner="13"/>
+      <Map glyph="uni03B7" outer="2" inner="33"/>
+      <Map glyph="uni03B8" outer="2" inner="48"/>
+      <Map glyph="uni03B9" outer="3" inner="26"/>
+      <Map glyph="uni03BA" outer="2" inner="50"/>
+      <Map glyph="uni03BB" outer="2" inner="47"/>
+      <Map glyph="uni03BC" outer="2" inner="33"/>
+      <Map glyph="uni03BD" outer="1" inner="8"/>
+      <Map glyph="uni03BE" outer="4" inner="1"/>
+      <Map glyph="uni03BF" outer="0" inner="6"/>
+      <Map glyph="uni03C0" outer="0" inner="5"/>
+      <Map glyph="uni03C1" outer="0" inner="6"/>
+      <Map glyph="uni03C2" outer="2" inner="51"/>
+      <Map glyph="uni03C3" outer="3" inner="17"/>
+      <Map glyph="uni03C4" outer="2" inner="38"/>
+      <Map glyph="uni03C5" outer="2" inner="35"/>
+      <Map glyph="uni03C6" outer="2" inner="36"/>
+      <Map glyph="uni03C7" outer="2" inner="45"/>
+      <Map glyph="uni03C8" outer="2" inner="31"/>
+      <Map glyph="uni03C9" outer="3" inner="16"/>
+      <Map glyph="uni03CA" outer="3" inner="24"/>
+      <Map glyph="uni03CB" outer="2" inner="35"/>
+      <Map glyph="uni03CC" outer="0" inner="6"/>
+      <Map glyph="uni03CD" outer="2" inner="35"/>
+      <Map glyph="uni03CE" outer="3" inner="16"/>
+      <Map glyph="uni03CF" outer="0" inner="4"/>
+      <Map glyph="uni03D1" outer="65535" inner="65535"/>
+      <Map glyph="uni03D5" outer="65535" inner="65535"/>
+      <Map glyph="uni03D6" outer="65535" inner="65535"/>
+      <Map glyph="uni03D7" outer="2" inner="43"/>
+      <Map glyph="uni03F1" outer="65535" inner="65535"/>
+      <Map glyph="uni03F5" outer="65535" inner="65535"/>
+      <Map glyph="uni1D62" outer="65535" inner="65535"/>
+      <Map glyph="uni1D62.dotless" outer="65535" inner="65535"/>
+      <Map glyph="uni1D63" outer="65535" inner="65535"/>
+      <Map glyph="uni1D64" outer="65535" inner="65535"/>
+      <Map glyph="uni1D65" outer="65535" inner="65535"/>
+      <Map glyph="uni1E80" outer="1" inner="1"/>
+      <Map glyph="uni1E81" outer="1" inner="3"/>
+      <Map glyph="uni1E82" outer="1" inner="1"/>
+      <Map glyph="uni1E83" outer="1" inner="3"/>
+      <Map glyph="uni1E84" outer="1" inner="1"/>
+      <Map glyph="uni1E85" outer="1" inner="3"/>
+      <Map glyph="uni1E9E" outer="2" inner="5"/>
+      <Map glyph="uni1EBC" outer="0" inner="5"/>
+      <Map glyph="uni1EBD" outer="0" inner="6"/>
+      <Map glyph="uni1EF2" outer="1" inner="13"/>
+      <Map glyph="uni1EF3" outer="1" inner="8"/>
+      <Map glyph="uni1F00" outer="2" inner="41"/>
+      <Map glyph="uni1F01" outer="2" inner="41"/>
+      <Map glyph="uni1F02" outer="2" inner="41"/>
+      <Map glyph="uni1F03" outer="2" inner="41"/>
+      <Map glyph="uni1F04" outer="2" inner="41"/>
+      <Map glyph="uni1F05" outer="2" inner="41"/>
+      <Map glyph="uni1F06" outer="2" inner="41"/>
+      <Map glyph="uni1F07" outer="2" inner="41"/>
+      <Map glyph="uni1F08" outer="5" inner="0"/>
+      <Map glyph="uni1F09" outer="5" inner="1"/>
+      <Map glyph="uni1F0A" outer="5" inner="2"/>
+      <Map glyph="uni1F0B" outer="5" inner="3"/>
+      <Map glyph="uni1F0C" outer="5" inner="4"/>
+      <Map glyph="uni1F0D" outer="5" inner="5"/>
+      <Map glyph="uni1F0E" outer="5" inner="6"/>
+      <Map glyph="uni1F0F" outer="5" inner="7"/>
+      <Map glyph="uni1F10" outer="2" inner="49"/>
+      <Map glyph="uni1F11" outer="2" inner="49"/>
+      <Map glyph="uni1F12" outer="2" inner="49"/>
+      <Map glyph="uni1F13" outer="2" inner="49"/>
+      <Map glyph="uni1F14" outer="2" inner="49"/>
+      <Map glyph="uni1F15" outer="2" inner="49"/>
+      <Map glyph="uni1F18" outer="5" inner="8"/>
+      <Map glyph="uni1F19" outer="5" inner="9"/>
+      <Map glyph="uni1F1A" outer="5" inner="10"/>
+      <Map glyph="uni1F1B" outer="5" inner="11"/>
+      <Map glyph="uni1F1C" outer="5" inner="12"/>
+      <Map glyph="uni1F1D" outer="5" inner="13"/>
+      <Map glyph="uni1F20" outer="2" inner="33"/>
+      <Map glyph="uni1F21" outer="2" inner="33"/>
+      <Map glyph="uni1F22" outer="2" inner="33"/>
+      <Map glyph="uni1F23" outer="2" inner="33"/>
+      <Map glyph="uni1F24" outer="2" inner="33"/>
+      <Map glyph="uni1F25" outer="2" inner="33"/>
+      <Map glyph="uni1F26" outer="2" inner="33"/>
+      <Map glyph="uni1F27" outer="2" inner="33"/>
+      <Map glyph="uni1F28" outer="5" inner="14"/>
+      <Map glyph="uni1F29" outer="5" inner="15"/>
+      <Map glyph="uni1F2A" outer="5" inner="16"/>
+      <Map glyph="uni1F2B" outer="5" inner="17"/>
+      <Map glyph="uni1F2C" outer="5" inner="18"/>
+      <Map glyph="uni1F2D" outer="5" inner="19"/>
+      <Map glyph="uni1F2E" outer="5" inner="20"/>
+      <Map glyph="uni1F2F" outer="5" inner="21"/>
+      <Map glyph="uni1F30" outer="3" inner="26"/>
+      <Map glyph="uni1F31" outer="3" inner="26"/>
+      <Map glyph="uni1F32" outer="3" inner="26"/>
+      <Map glyph="uni1F33" outer="3" inner="26"/>
+      <Map glyph="uni1F34" outer="3" inner="26"/>
+      <Map glyph="uni1F35" outer="3" inner="26"/>
+      <Map glyph="uni1F36" outer="3" inner="26"/>
+      <Map glyph="uni1F37" outer="3" inner="26"/>
+      <Map glyph="uni1F38" outer="5" inner="22"/>
+      <Map glyph="uni1F39" outer="5" inner="23"/>
+      <Map glyph="uni1F3A" outer="5" inner="24"/>
+      <Map glyph="uni1F3B" outer="5" inner="25"/>
+      <Map glyph="uni1F3C" outer="5" inner="26"/>
+      <Map glyph="uni1F3D" outer="5" inner="27"/>
+      <Map glyph="uni1F3E" outer="5" inner="28"/>
+      <Map glyph="uni1F3F" outer="5" inner="29"/>
+      <Map glyph="uni1F42" outer="0" inner="6"/>
+      <Map glyph="uni1F43" outer="0" inner="6"/>
+      <Map glyph="uni1F44" outer="0" inner="6"/>
+      <Map glyph="uni1F4A" outer="5" inner="30"/>
+      <Map glyph="uni1F4B" outer="5" inner="31"/>
+      <Map glyph="uni1F4C" outer="5" inner="32"/>
+      <Map glyph="uni1F50" outer="2" inner="35"/>
+      <Map glyph="uni1F51" outer="2" inner="35"/>
+      <Map glyph="uni1F52" outer="2" inner="35"/>
+      <Map glyph="uni1F53" outer="2" inner="35"/>
+      <Map glyph="uni1F54" outer="2" inner="35"/>
+      <Map glyph="uni1F55" outer="2" inner="35"/>
+      <Map glyph="uni1F56" outer="2" inner="35"/>
+      <Map glyph="uni1F57" outer="2" inner="35"/>
+      <Map glyph="uni1F59" outer="5" inner="33"/>
+      <Map glyph="uni1F5B" outer="5" inner="34"/>
+      <Map glyph="uni1F5D" outer="5" inner="35"/>
+      <Map glyph="uni1F5F" outer="5" inner="36"/>
+      <Map glyph="uni1F62" outer="3" inner="16"/>
+      <Map glyph="uni1F63" outer="3" inner="16"/>
+      <Map glyph="uni1F64" outer="3" inner="16"/>
+      <Map glyph="uni1F65" outer="3" inner="16"/>
+      <Map glyph="uni1F66" outer="3" inner="16"/>
+      <Map glyph="uni1F67" outer="3" inner="16"/>
+      <Map glyph="uni1F6A" outer="5" inner="37"/>
+      <Map glyph="uni1F6B" outer="5" inner="38"/>
+      <Map glyph="uni1F6C" outer="5" inner="39"/>
+      <Map glyph="uni1F6D" outer="5" inner="40"/>
+      <Map glyph="uni1F6E" outer="5" inner="41"/>
+      <Map glyph="uni1F6F" outer="5" inner="42"/>
+      <Map glyph="uni1F70" outer="2" inner="41"/>
+      <Map glyph="uni1F72" outer="2" inner="49"/>
+      <Map glyph="uni1F74" outer="2" inner="33"/>
+      <Map glyph="uni1F76" outer="3" inner="26"/>
+      <Map glyph="uni1F78" outer="0" inner="6"/>
+      <Map glyph="uni1F7A" outer="2" inner="35"/>
+      <Map glyph="uni1F7C" outer="3" inner="16"/>
+      <Map glyph="uni1FB6" outer="2" inner="41"/>
+      <Map glyph="uni1FBA" outer="5" inner="43"/>
+      <Map glyph="uni1FC6" outer="2" inner="33"/>
+      <Map glyph="uni1FC8" outer="5" inner="44"/>
+      <Map glyph="uni1FCA" outer="5" inner="45"/>
+      <Map glyph="uni1FD2" outer="3" inner="26"/>
+      <Map glyph="uni1FD6" outer="3" inner="26"/>
+      <Map glyph="uni1FD7" outer="3" inner="26"/>
+      <Map glyph="uni1FDA" outer="5" inner="46"/>
+      <Map glyph="uni1FE2" outer="2" inner="35"/>
+      <Map glyph="uni1FE6" outer="2" inner="35"/>
+      <Map glyph="uni1FE7" outer="2" inner="35"/>
+      <Map glyph="uni1FEA" outer="5" inner="47"/>
+      <Map glyph="uni1FF6" outer="3" inner="16"/>
+      <Map glyph="uni1FF8" outer="5" inner="48"/>
+      <Map glyph="uni1FFA" outer="5" inner="49"/>
+      <Map glyph="uni2013" outer="0" inner="0"/>
+      <Map glyph="uni2014" outer="0" inner="0"/>
+      <Map glyph="uni2016" outer="65535" inner="65535"/>
+      <Map glyph="uni2018" outer="1" inner="4"/>
+      <Map glyph="uni2019" outer="1" inner="4"/>
+      <Map glyph="uni201A" outer="1" inner="4"/>
+      <Map glyph="uni201C" outer="1" inner="24"/>
+      <Map glyph="uni201D" outer="1" inner="24"/>
+      <Map glyph="uni201E" outer="1" inner="24"/>
+      <Map glyph="uni2022" outer="3" inner="0"/>
+      <Map glyph="uni2026" outer="1" inner="25"/>
+      <Map glyph="uni2028" outer="0" inner="0"/>
+      <Map glyph="uni2029" outer="0" inner="0"/>
+      <Map glyph="uni2032" outer="1" inner="2"/>
+      <Map glyph="uni2033" outer="1" inner="2"/>
+      <Map glyph="uni2039" outer="3" inner="5"/>
+      <Map glyph="uni203A" outer="3" inner="5"/>
+      <Map glyph="uni2044" outer="65535" inner="65535"/>
+      <Map glyph="uni2070" outer="3" inner="21"/>
+      <Map glyph="uni2071" outer="65535" inner="65535"/>
+      <Map glyph="uni2071.dotless" outer="65535" inner="65535"/>
+      <Map glyph="uni2074" outer="2" inner="37"/>
+      <Map glyph="uni2075" outer="3" inner="23"/>
+      <Map glyph="uni2076" outer="3" inner="20"/>
+      <Map glyph="uni2077" outer="3" inner="19"/>
+      <Map glyph="uni2078" outer="3" inner="22"/>
+      <Map glyph="uni2079" outer="3" inner="20"/>
+      <Map glyph="uni207A" outer="65535" inner="65535"/>
+      <Map glyph="uni207B" outer="65535" inner="65535"/>
+      <Map glyph="uni207C" outer="65535" inner="65535"/>
+      <Map glyph="uni207D" outer="65535" inner="65535"/>
+      <Map glyph="uni207E" outer="65535" inner="65535"/>
+      <Map glyph="uni207F" outer="65535" inner="65535"/>
+      <Map glyph="uni2080" outer="3" inner="21"/>
+      <Map glyph="uni2081" outer="2" inner="53"/>
+      <Map glyph="uni2082" outer="0" inner="10"/>
+      <Map glyph="uni2083" outer="0" inner="15"/>
+      <Map glyph="uni2084" outer="2" inner="37"/>
+      <Map glyph="uni2085" outer="3" inner="23"/>
+      <Map glyph="uni2086" outer="3" inner="20"/>
+      <Map glyph="uni2087" outer="3" inner="19"/>
+      <Map glyph="uni2088" outer="3" inner="22"/>
+      <Map glyph="uni2089" outer="3" inner="20"/>
+      <Map glyph="uni208A" outer="65535" inner="65535"/>
+      <Map glyph="uni208B" outer="65535" inner="65535"/>
+      <Map glyph="uni208C" outer="65535" inner="65535"/>
+      <Map glyph="uni208D" outer="65535" inner="65535"/>
+      <Map glyph="uni208E" outer="65535" inner="65535"/>
+      <Map glyph="uni2090" outer="65535" inner="65535"/>
+      <Map glyph="uni2091" outer="65535" inner="65535"/>
+      <Map glyph="uni2092" outer="65535" inner="65535"/>
+      <Map glyph="uni2093" outer="65535" inner="65535"/>
+      <Map glyph="uni2094" outer="65535" inner="65535"/>
+      <Map glyph="uni2095" outer="65535" inner="65535"/>
+      <Map glyph="uni2096" outer="65535" inner="65535"/>
+      <Map glyph="uni2097" outer="65535" inner="65535"/>
+      <Map glyph="uni2098" outer="65535" inner="65535"/>
+      <Map glyph="uni2099" outer="65535" inner="65535"/>
+      <Map glyph="uni209A" outer="65535" inner="65535"/>
+      <Map glyph="uni209B" outer="65535" inner="65535"/>
+      <Map glyph="uni209C" outer="65535" inner="65535"/>
+      <Map glyph="uni20AC" outer="2" inner="25"/>
+      <Map glyph="uni20B9" outer="0" inner="0"/>
+      <Map glyph="uni20D7" outer="65535" inner="65535"/>
+      <Map glyph="uni2102" outer="65535" inner="65535"/>
+      <Map glyph="uni2115" outer="65535" inner="65535"/>
+      <Map glyph="uni211A" outer="65535" inner="65535"/>
+      <Map glyph="uni211D" outer="65535" inner="65535"/>
+      <Map glyph="uni2122" outer="0" inner="8"/>
+      <Map glyph="uni2124" outer="65535" inner="65535"/>
+      <Map glyph="uni2135" outer="65535" inner="65535"/>
+      <Map glyph="uni2150" outer="65535" inner="65535"/>
+      <Map glyph="uni2151" outer="65535" inner="65535"/>
+      <Map glyph="uni2152" outer="65535" inner="65535"/>
+      <Map glyph="uni2153" outer="65535" inner="65535"/>
+      <Map glyph="uni2154" outer="65535" inner="65535"/>
+      <Map glyph="uni2155" outer="65535" inner="65535"/>
+      <Map glyph="uni2156" outer="65535" inner="65535"/>
+      <Map glyph="uni2157" outer="65535" inner="65535"/>
+      <Map glyph="uni2158" outer="65535" inner="65535"/>
+      <Map glyph="uni2159" outer="65535" inner="65535"/>
+      <Map glyph="uni215A" outer="65535" inner="65535"/>
+      <Map glyph="uni215B" outer="65535" inner="65535"/>
+      <Map glyph="uni215C" outer="65535" inner="65535"/>
+      <Map glyph="uni215D" outer="65535" inner="65535"/>
+      <Map glyph="uni215E" outer="65535" inner="65535"/>
+      <Map glyph="uni2190" outer="1" inner="1"/>
+      <Map glyph="uni2191" outer="65535" inner="65535"/>
+      <Map glyph="uni2192" outer="1" inner="1"/>
+      <Map glyph="uni2193" outer="65535" inner="65535"/>
+      <Map glyph="uni2194" outer="65535" inner="65535"/>
+      <Map glyph="uni2195" outer="65535" inner="65535"/>
+      <Map glyph="uni2196" outer="65535" inner="65535"/>
+      <Map glyph="uni2197" outer="65535" inner="65535"/>
+      <Map glyph="uni2198" outer="65535" inner="65535"/>
+      <Map glyph="uni2199" outer="65535" inner="65535"/>
+      <Map glyph="uni219A" outer="65535" inner="65535"/>
+      <Map glyph="uni219B" outer="65535" inner="65535"/>
+      <Map glyph="uni219E" outer="65535" inner="65535"/>
+      <Map glyph="uni21A0" outer="65535" inner="65535"/>
+      <Map glyph="uni21A2" outer="65535" inner="65535"/>
+      <Map glyph="uni21A3" outer="65535" inner="65535"/>
+      <Map glyph="uni21A4" outer="65535" inner="65535"/>
+      <Map glyph="uni21A6" outer="65535" inner="65535"/>
+      <Map glyph="uni21A9" outer="65535" inner="65535"/>
+      <Map glyph="uni21AA" outer="65535" inner="65535"/>
+      <Map glyph="uni21AE" outer="65535" inner="65535"/>
+      <Map glyph="uni21C4" outer="65535" inner="65535"/>
+      <Map glyph="uni21C6" outer="65535" inner="65535"/>
+      <Map glyph="uni21CB" outer="65535" inner="65535"/>
+      <Map glyph="uni21CC" outer="65535" inner="65535"/>
+      <Map glyph="uni21CD" outer="65535" inner="65535"/>
+      <Map glyph="uni21CE" outer="65535" inner="65535"/>
+      <Map glyph="uni21CF" outer="65535" inner="65535"/>
+      <Map glyph="uni21D0" outer="65535" inner="65535"/>
+      <Map glyph="uni21D1" outer="65535" inner="65535"/>
+      <Map glyph="uni21D2" outer="65535" inner="65535"/>
+      <Map glyph="uni21D3" outer="65535" inner="65535"/>
+      <Map glyph="uni21D4" outer="65535" inner="65535"/>
+      <Map glyph="uni2200" outer="65535" inner="65535"/>
+      <Map glyph="uni2201" outer="65535" inner="65535"/>
+      <Map glyph="uni2202" outer="0" inner="5"/>
+      <Map glyph="uni2203" outer="65535" inner="65535"/>
+      <Map glyph="uni2204" outer="65535" inner="65535"/>
+      <Map glyph="uni2205" outer="1" inner="16"/>
+      <Map glyph="uni2206" outer="1" inner="18"/>
+      <Map glyph="uni2207" outer="1" inner="18"/>
+      <Map glyph="uni2208" outer="1" inner="14"/>
+      <Map glyph="uni2209" outer="1" inner="14"/>
+      <Map glyph="uni220A" outer="65535" inner="65535"/>
+      <Map glyph="uni220B" outer="1" inner="14"/>
+      <Map glyph="uni220C" outer="1" inner="14"/>
+      <Map glyph="uni220D" outer="65535" inner="65535"/>
+      <Map glyph="uni220E" outer="65535" inner="65535"/>
+      <Map glyph="uni220F" outer="0" inner="5"/>
+      <Map glyph="uni2210" outer="65535" inner="65535"/>
+      <Map glyph="uni2211" outer="0" inner="10"/>
+      <Map glyph="uni2212" outer="1" inner="14"/>
+      <Map glyph="uni2213" outer="1" inner="14"/>
+      <Map glyph="uni2214" outer="1" inner="14"/>
+      <Map glyph="uni2215" outer="65535" inner="65535"/>
+      <Map glyph="uni2216" outer="65535" inner="65535"/>
+      <Map glyph="uni2217" outer="65535" inner="65535"/>
+      <Map glyph="uni2218" outer="65535" inner="65535"/>
+      <Map glyph="uni2219" outer="65535" inner="65535"/>
+      <Map glyph="uni221A" outer="0" inner="5"/>
+      <Map glyph="uni221B" outer="65535" inner="65535"/>
+      <Map glyph="uni221C" outer="65535" inner="65535"/>
+      <Map glyph="uni221D" outer="1" inner="14"/>
+      <Map glyph="uni221E" outer="0" inner="5"/>
+      <Map glyph="uni221F" outer="1" inner="14"/>
+      <Map glyph="uni2220" outer="1" inner="14"/>
+      <Map glyph="uni2221" outer="1" inner="14"/>
+      <Map glyph="uni2222" outer="1" inner="14"/>
+      <Map glyph="uni2223" outer="65535" inner="65535"/>
+      <Map glyph="uni2224" outer="65535" inner="65535"/>
+      <Map glyph="uni2225" outer="65535" inner="65535"/>
+      <Map glyph="uni2226" outer="65535" inner="65535"/>
+      <Map glyph="uni2227" outer="65535" inner="65535"/>
+      <Map glyph="uni2228" outer="65535" inner="65535"/>
+      <Map glyph="uni2229" outer="65535" inner="65535"/>
+      <Map glyph="uni222A" outer="65535" inner="65535"/>
+      <Map glyph="uni222B" outer="1" inner="6"/>
+      <Map glyph="uni222C" outer="65535" inner="65535"/>
+      <Map glyph="uni222D" outer="65535" inner="65535"/>
+      <Map glyph="uni222E" outer="65535" inner="65535"/>
+      <Map glyph="uni222F" outer="65535" inner="65535"/>
+      <Map glyph="uni2230" outer="65535" inner="65535"/>
+      <Map glyph="uni2231" outer="65535" inner="65535"/>
+      <Map glyph="uni2232" outer="65535" inner="65535"/>
+      <Map glyph="uni2233" outer="65535" inner="65535"/>
+      <Map glyph="uni2234" outer="65535" inner="65535"/>
+      <Map glyph="uni2235" outer="65535" inner="65535"/>
+      <Map glyph="uni2236" outer="65535" inner="65535"/>
+      <Map glyph="uni2237" outer="1" inner="14"/>
+      <Map glyph="uni2238" outer="1" inner="14"/>
+      <Map glyph="uni2239" outer="65535" inner="65535"/>
+      <Map glyph="uni223A" outer="65535" inner="65535"/>
+      <Map glyph="uni223B" outer="1" inner="14"/>
+      <Map glyph="uni223C" outer="1" inner="14"/>
+      <Map glyph="uni223D" outer="1" inner="14"/>
+      <Map glyph="uni223E" outer="1" inner="14"/>
+      <Map glyph="uni223F" outer="1" inner="14"/>
+      <Map glyph="uni2240" outer="65535" inner="65535"/>
+      <Map glyph="uni2241" outer="1" inner="14"/>
+      <Map glyph="uni2242" outer="1" inner="14"/>
+      <Map glyph="uni2243" outer="1" inner="14"/>
+      <Map glyph="uni2244" outer="1" inner="14"/>
+      <Map glyph="uni2245" outer="1" inner="14"/>
+      <Map glyph="uni2246" outer="1" inner="14"/>
+      <Map glyph="uni2247" outer="1" inner="14"/>
+      <Map glyph="uni2248" outer="1" inner="14"/>
+      <Map glyph="uni2249" outer="1" inner="14"/>
+      <Map glyph="uni224A" outer="1" inner="14"/>
+      <Map glyph="uni224B" outer="1" inner="14"/>
+      <Map glyph="uni224C" outer="1" inner="14"/>
+      <Map glyph="uni224D" outer="65535" inner="65535"/>
+      <Map glyph="uni224E" outer="65535" inner="65535"/>
+      <Map glyph="uni224F" outer="65535" inner="65535"/>
+      <Map glyph="uni2250" outer="65535" inner="65535"/>
+      <Map glyph="uni2251" outer="65535" inner="65535"/>
+      <Map glyph="uni2252" outer="65535" inner="65535"/>
+      <Map glyph="uni2253" outer="65535" inner="65535"/>
+      <Map glyph="uni2254" outer="65535" inner="65535"/>
+      <Map glyph="uni2255" outer="65535" inner="65535"/>
+      <Map glyph="uni2256" outer="65535" inner="65535"/>
+      <Map glyph="uni2257" outer="65535" inner="65535"/>
+      <Map glyph="uni2258" outer="65535" inner="65535"/>
+      <Map glyph="uni2259" outer="65535" inner="65535"/>
+      <Map glyph="uni225A" outer="65535" inner="65535"/>
+      <Map glyph="uni225B" outer="65535" inner="65535"/>
+      <Map glyph="uni225C" outer="65535" inner="65535"/>
+      <Map glyph="uni225D" outer="1" inner="14"/>
+      <Map glyph="uni225E" outer="65535" inner="65535"/>
+      <Map glyph="uni225F" outer="65535" inner="65535"/>
+      <Map glyph="uni2260" outer="1" inner="14"/>
+      <Map glyph="uni2261" outer="1" inner="14"/>
+      <Map glyph="uni2262" outer="1" inner="14"/>
+      <Map glyph="uni2263" outer="65535" inner="65535"/>
+      <Map glyph="uni2264" outer="1" inner="14"/>
+      <Map glyph="uni2265" outer="1" inner="14"/>
+      <Map glyph="uni2266" outer="1" inner="14"/>
+      <Map glyph="uni2267" outer="1" inner="14"/>
+      <Map glyph="uni2268" outer="1" inner="14"/>
+      <Map glyph="uni2269" outer="1" inner="14"/>
+      <Map glyph="uni226A" outer="65535" inner="65535"/>
+      <Map glyph="uni226B" outer="65535" inner="65535"/>
+      <Map glyph="uni226C" outer="65535" inner="65535"/>
+      <Map glyph="uni226D" outer="65535" inner="65535"/>
+      <Map glyph="uni226E" outer="1" inner="14"/>
+      <Map glyph="uni226F" outer="1" inner="14"/>
+      <Map glyph="uni2270" outer="1" inner="14"/>
+      <Map glyph="uni2271" outer="1" inner="14"/>
+      <Map glyph="uni2272" outer="1" inner="14"/>
+      <Map glyph="uni2273" outer="1" inner="14"/>
+      <Map glyph="uni2274" outer="1" inner="14"/>
+      <Map glyph="uni2275" outer="1" inner="14"/>
+      <Map glyph="uni2276" outer="1" inner="14"/>
+      <Map glyph="uni2277" outer="1" inner="14"/>
+      <Map glyph="uni2278" outer="1" inner="14"/>
+      <Map glyph="uni2279" outer="1" inner="14"/>
+      <Map glyph="uni227A" outer="1" inner="14"/>
+      <Map glyph="uni227B" outer="1" inner="14"/>
+      <Map glyph="uni227C" outer="1" inner="14"/>
+      <Map glyph="uni227D" outer="1" inner="14"/>
+      <Map glyph="uni227E" outer="1" inner="14"/>
+      <Map glyph="uni227F" outer="1" inner="14"/>
+      <Map glyph="uni2280" outer="1" inner="14"/>
+      <Map glyph="uni2281" outer="1" inner="14"/>
+      <Map glyph="uni2282" outer="65535" inner="65535"/>
+      <Map glyph="uni2283" outer="65535" inner="65535"/>
+      <Map glyph="uni2284" outer="65535" inner="65535"/>
+      <Map glyph="uni2285" outer="65535" inner="65535"/>
+      <Map glyph="uni2286" outer="65535" inner="65535"/>
+      <Map glyph="uni2287" outer="65535" inner="65535"/>
+      <Map glyph="uni2288" outer="65535" inner="65535"/>
+      <Map glyph="uni2289" outer="65535" inner="65535"/>
+      <Map glyph="uni228A" outer="65535" inner="65535"/>
+      <Map glyph="uni228B" outer="65535" inner="65535"/>
+      <Map glyph="uni228C" outer="65535" inner="65535"/>
+      <Map glyph="uni228D" outer="65535" inner="65535"/>
+      <Map glyph="uni228E" outer="65535" inner="65535"/>
+      <Map glyph="uni228F" outer="65535" inner="65535"/>
+      <Map glyph="uni2290" outer="65535" inner="65535"/>
+      <Map glyph="uni2291" outer="65535" inner="65535"/>
+      <Map glyph="uni2292" outer="65535" inner="65535"/>
+      <Map glyph="uni2293" outer="65535" inner="65535"/>
+      <Map glyph="uni2294" outer="65535" inner="65535"/>
+      <Map glyph="uni2295" outer="65535" inner="65535"/>
+      <Map glyph="uni2296" outer="65535" inner="65535"/>
+      <Map glyph="uni2297" outer="65535" inner="65535"/>
+      <Map glyph="uni2298" outer="65535" inner="65535"/>
+      <Map glyph="uni2299" outer="65535" inner="65535"/>
+      <Map glyph="uni229A" outer="65535" inner="65535"/>
+      <Map glyph="uni229B" outer="65535" inner="65535"/>
+      <Map glyph="uni229C" outer="65535" inner="65535"/>
+      <Map glyph="uni229D" outer="65535" inner="65535"/>
+      <Map glyph="uni229E" outer="65535" inner="65535"/>
+      <Map glyph="uni229F" outer="65535" inner="65535"/>
+      <Map glyph="uni22A0" outer="65535" inner="65535"/>
+      <Map glyph="uni22A1" outer="65535" inner="65535"/>
+      <Map glyph="uni22A2" outer="65535" inner="65535"/>
+      <Map glyph="uni22A3" outer="65535" inner="65535"/>
+      <Map glyph="uni22A4" outer="65535" inner="65535"/>
+      <Map glyph="uni22A5" outer="65535" inner="65535"/>
+      <Map glyph="uni22A6" outer="65535" inner="65535"/>
+      <Map glyph="uni22A7" outer="65535" inner="65535"/>
+      <Map glyph="uni22A8" outer="65535" inner="65535"/>
+      <Map glyph="uni22A9" outer="65535" inner="65535"/>
+      <Map glyph="uni22AA" outer="65535" inner="65535"/>
+      <Map glyph="uni22AB" outer="65535" inner="65535"/>
+      <Map glyph="uni22AC" outer="65535" inner="65535"/>
+      <Map glyph="uni22AD" outer="65535" inner="65535"/>
+      <Map glyph="uni22AE" outer="65535" inner="65535"/>
+      <Map glyph="uni22AF" outer="65535" inner="65535"/>
+      <Map glyph="uni22B0" outer="1" inner="14"/>
+      <Map glyph="uni22B1" outer="1" inner="14"/>
+      <Map glyph="uni22B2" outer="1" inner="14"/>
+      <Map glyph="uni22B3" outer="1" inner="14"/>
+      <Map glyph="uni22B4" outer="1" inner="14"/>
+      <Map glyph="uni22B5" outer="1" inner="14"/>
+      <Map glyph="uni22B6" outer="65535" inner="65535"/>
+      <Map glyph="uni22B7" outer="65535" inner="65535"/>
+      <Map glyph="uni22B8" outer="65535" inner="65535"/>
+      <Map glyph="uni22B9" outer="65535" inner="65535"/>
+      <Map glyph="uni22BA" outer="65535" inner="65535"/>
+      <Map glyph="uni22BB" outer="65535" inner="65535"/>
+      <Map glyph="uni22BC" outer="65535" inner="65535"/>
+      <Map glyph="uni22BD" outer="65535" inner="65535"/>
+      <Map glyph="uni22BE" outer="65535" inner="65535"/>
+      <Map glyph="uni22BF" outer="65535" inner="65535"/>
+      <Map glyph="uni22C0" outer="65535" inner="65535"/>
+      <Map glyph="uni22C1" outer="65535" inner="65535"/>
+      <Map glyph="uni22C2" outer="65535" inner="65535"/>
+      <Map glyph="uni22C3" outer="65535" inner="65535"/>
+      <Map glyph="uni22C4" outer="65535" inner="65535"/>
+      <Map glyph="uni22C5" outer="65535" inner="65535"/>
+      <Map glyph="uni22C6" outer="65535" inner="65535"/>
+      <Map glyph="uni22C7" outer="65535" inner="65535"/>
+      <Map glyph="uni22C8" outer="65535" inner="65535"/>
+      <Map glyph="uni22C9" outer="65535" inner="65535"/>
+      <Map glyph="uni22CA" outer="65535" inner="65535"/>
+      <Map glyph="uni22CB" outer="65535" inner="65535"/>
+      <Map glyph="uni22CC" outer="65535" inner="65535"/>
+      <Map glyph="uni22CD" outer="1" inner="14"/>
+      <Map glyph="uni22CE" outer="65535" inner="65535"/>
+      <Map glyph="uni22CF" outer="65535" inner="65535"/>
+      <Map glyph="uni22D0" outer="1" inner="14"/>
+      <Map glyph="uni22D1" outer="1" inner="14"/>
+      <Map glyph="uni22D2" outer="65535" inner="65535"/>
+      <Map glyph="uni22D3" outer="65535" inner="65535"/>
+      <Map glyph="uni22D4" outer="65535" inner="65535"/>
+      <Map glyph="uni22D5" outer="65535" inner="65535"/>
+      <Map glyph="uni22D6" outer="1" inner="14"/>
+      <Map glyph="uni22D7" outer="1" inner="14"/>
+      <Map glyph="uni22D8" outer="65535" inner="65535"/>
+      <Map glyph="uni22D9" outer="65535" inner="65535"/>
+      <Map glyph="uni22DA" outer="1" inner="14"/>
+      <Map glyph="uni22DB" outer="1" inner="14"/>
+      <Map glyph="uni22DC" outer="1" inner="14"/>
+      <Map glyph="uni22DD" outer="1" inner="14"/>
+      <Map glyph="uni22DE" outer="65535" inner="65535"/>
+      <Map glyph="uni22DF" outer="65535" inner="65535"/>
+      <Map glyph="uni22E0" outer="1" inner="14"/>
+      <Map glyph="uni22E1" outer="1" inner="14"/>
+      <Map glyph="uni22E2" outer="65535" inner="65535"/>
+      <Map glyph="uni22E3" outer="65535" inner="65535"/>
+      <Map glyph="uni22E4" outer="65535" inner="65535"/>
+      <Map glyph="uni22E5" outer="65535" inner="65535"/>
+      <Map glyph="uni22E6" outer="1" inner="14"/>
+      <Map glyph="uni22E7" outer="1" inner="14"/>
+      <Map glyph="uni22E8" outer="65535" inner="65535"/>
+      <Map glyph="uni22E9" outer="65535" inner="65535"/>
+      <Map glyph="uni22EA" outer="65535" inner="65535"/>
+      <Map glyph="uni22EB" outer="65535" inner="65535"/>
+      <Map glyph="uni22EC" outer="65535" inner="65535"/>
+      <Map glyph="uni22ED" outer="65535" inner="65535"/>
+      <Map glyph="uni22EE" outer="65535" inner="65535"/>
+      <Map glyph="uni22EF" outer="65535" inner="65535"/>
+      <Map glyph="uni22F0" outer="65535" inner="65535"/>
+      <Map glyph="uni22F1" outer="65535" inner="65535"/>
+      <Map glyph="uni22F2" outer="65535" inner="65535"/>
+      <Map glyph="uni22F3" outer="1" inner="14"/>
+      <Map glyph="uni22F4" outer="65535" inner="65535"/>
+      <Map glyph="uni22F5" outer="1" inner="14"/>
+      <Map glyph="uni22F6" outer="1" inner="14"/>
+      <Map glyph="uni22F7" outer="65535" inner="65535"/>
+      <Map glyph="uni22F8" outer="1" inner="14"/>
+      <Map glyph="uni22F9" outer="1" inner="14"/>
+      <Map glyph="uni22FA" outer="65535" inner="65535"/>
+      <Map glyph="uni22FB" outer="1" inner="14"/>
+      <Map glyph="uni22FC" outer="65535" inner="65535"/>
+      <Map glyph="uni22FD" outer="1" inner="14"/>
+      <Map glyph="uni22FE" outer="65535" inner="65535"/>
+      <Map glyph="uni22FF" outer="65535" inner="65535"/>
+      <Map glyph="uni2300" outer="65535" inner="65535"/>
+      <Map glyph="uni2308" outer="65535" inner="65535"/>
+      <Map glyph="uni2309" outer="65535" inner="65535"/>
+      <Map glyph="uni230A" outer="65535" inner="65535"/>
+      <Map glyph="uni230B" outer="65535" inner="65535"/>
+      <Map glyph="uni25A0" outer="65535" inner="65535"/>
+      <Map glyph="uni25A1" outer="65535" inner="65535"/>
+      <Map glyph="uni25B2" outer="65535" inner="65535"/>
+      <Map glyph="uni25B3" outer="65535" inner="65535"/>
+      <Map glyph="uni25BC" outer="65535" inner="65535"/>
+      <Map glyph="uni25BD" outer="65535" inner="65535"/>
+      <Map glyph="uni25C6" outer="65535" inner="65535"/>
+      <Map glyph="uni25C7" outer="65535" inner="65535"/>
+      <Map glyph="uni25CB" outer="65535" inner="65535"/>
+      <Map glyph="uni25CC" outer="0" inner="0"/>
+      <Map glyph="uni25CF" outer="65535" inner="65535"/>
+      <Map glyph="uni27C2" outer="65535" inner="65535"/>
+      <Map glyph="uni27E6" outer="65535" inner="65535"/>
+      <Map glyph="uni27E7" outer="65535" inner="65535"/>
+      <Map glyph="uni27E8" outer="65535" inner="65535"/>
+      <Map glyph="uni27E9" outer="65535" inner="65535"/>
+      <Map glyph="uni27F5" outer="65535" inner="65535"/>
+      <Map glyph="uni27F6" outer="65535" inner="65535"/>
+      <Map glyph="uni27F7" outer="65535" inner="65535"/>
+      <Map glyph="uni27F8" outer="65535" inner="65535"/>
+      <Map glyph="uni27F9" outer="65535" inner="65535"/>
+      <Map glyph="uni27FA" outer="65535" inner="65535"/>
+      <Map glyph="uni27FC" outer="65535" inner="65535"/>
+      <Map glyph="uni2A00" outer="65535" inner="65535"/>
+      <Map glyph="uni2A01" outer="65535" inner="65535"/>
+      <Map glyph="uni2A02" outer="65535" inner="65535"/>
+      <Map glyph="uni2A04" outer="65535" inner="65535"/>
+      <Map glyph="uni2A0C" outer="65535" inner="65535"/>
+      <Map glyph="uni2A0D" outer="65535" inner="65535"/>
+      <Map glyph="uni2A0E" outer="65535" inner="65535"/>
+      <Map glyph="uni2A0F" outer="65535" inner="65535"/>
+      <Map glyph="uni2A7D" outer="1" inner="14"/>
+      <Map glyph="uni2A7E" outer="1" inner="14"/>
+      <Map glyph="uni2A87" outer="1" inner="14"/>
+      <Map glyph="uni2A88" outer="1" inner="14"/>
+      <Map glyph="uni2AAF" outer="1" inner="14"/>
+      <Map glyph="uni2AB0" outer="1" inner="14"/>
+      <Map glyph="uni2C7C" outer="65535" inner="65535"/>
+      <Map glyph="uni2C7C.dotless" outer="65535" inner="65535"/>
+      <Map glyph="v" outer="1" inner="8"/>
+      <Map glyph="w" outer="1" inner="3"/>
+      <Map glyph="x" outer="1" inner="17"/>
+      <Map glyph="y" outer="1" inner="8"/>
+      <Map glyph="z" outer="1" inner="22"/>
+    </AdvWidthMap>
+  </HVAR>
+
+</ttFont>

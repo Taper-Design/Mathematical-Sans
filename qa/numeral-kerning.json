@@ -1,0 +1,13 @@
+{
+  "pairs": {
+    "01": -35,
+    "10": -25,
+    "12": -35,
+    "21": -25,
+    "11": -10
+  },
+  "unit": "design units",
+  "feature": "kern",
+  "scope": "pnum glyphs only",
+  "weight_specific": false
+}

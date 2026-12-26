@@ -1,0 +1,262 @@
+{
+  "uni0030.pnum": {
+    "400": {
+      "advance": 1080,
+      "x_offset": -60
+    },
+    "300": {
+      "advance": 1064,
+      "x_offset": -68
+    },
+    "200": {
+      "advance": 1080,
+      "x_offset": -60
+    },
+    "500": {
+      "advance": 1110,
+      "x_offset": -45
+    },
+    "600": {
+      "advance": 1142,
+      "x_offset": -28.500686624553694
+    },
+    "700": {
+      "advance": 1182,
+      "x_offset": -9
+    }
+  },
+  "uni0031.pnum": {
+    "400": {
+      "advance": 820,
+      "x_offset": -190
+    },
+    "300": {
+      "advance": 836,
+      "x_offset": -182
+    },
+    "200": {
+      "advance": 868,
+      "x_offset": -166
+    },
+    "500": {
+      "advance": 822,
+      "x_offset": -189
+    },
+    "600": {
+      "advance": 788,
+      "x_offset": -228.50004577497026
+    },
+    "700": {
+      "advance": 854,
+      "x_offset": -173
+    }
+  },
+  "uni0032.pnum": {
+    "400": {
+      "advance": 1250,
+      "x_offset": 25
+    },
+    "300": {
+      "advance": 1204,
+      "x_offset": 2
+    },
+    "200": {
+      "advance": 1196,
+      "x_offset": -2
+    },
+    "500": {
+      "advance": 1240,
+      "x_offset": 20
+    },
+    "600": {
+      "advance": 1226,
+      "x_offset": 10.500228874851231
+    },
+    "700": {
+      "advance": 1232,
+      "x_offset": 16
+    }
+  },
+  "uni0033.pnum": {
+    "400": {
+      "advance": 1160,
+      "x_offset": -20
+    },
+    "300": {
+      "advance": 1150,
+      "x_offset": -25
+    },
+    "200": {
+      "advance": 1168,
+      "x_offset": -16
+    },
+    "500": {
+      "advance": 1180,
+      "x_offset": -10
+    },
+    "600": {
+      "advance": 1196,
+      "x_offset": -5.000457749702463
+    },
+    "700": {
+      "advance": 1232,
+      "x_offset": 16
+    }
+  },
+  "uni0034.pnum": {
+    "400": {
+      "advance": 1206,
+      "x_offset": 3
+    },
+    "300": {
+      "advance": 1180,
+      "x_offset": -10
+    },
+    "200": {
+      "advance": 1180,
+      "x_offset": -10
+    },
+    "500": {
+      "advance": 1210,
+      "x_offset": 5
+    },
+    "600": {
+      "advance": 1218,
+      "x_offset": 8.999908450059507
+    },
+    "700": {
+      "advance": 1232,
+      "x_offset": 16
+    }
+  },
+  "uni0035.pnum": {
+    "400": {
+      "advance": 1162,
+      "x_offset": -19
+    },
+    "300": {
+      "advance": 1152,
+      "x_offset": -24
+    },
+    "200": {
+      "advance": 1170,
+      "x_offset": -15
+    },
+    "500": {
+      "advance": 1182,
+      "x_offset": -9
+    },
+    "600": {
+      "advance": 1193,
+      "x_offset": -8.000457749702463
+    },
+    "700": {
+      "advance": 1232,
+      "x_offset": 16
+    }
+  },
+  "uni0036.pnum": {
+    "400": {
+      "advance": 1166,
+      "x_offset": -17
+    },
+    "300": {
+      "advance": 1150,
+      "x_offset": -25
+    },
+    "200": {
+      "advance": 1166,
+      "x_offset": -17
+    },
+    "500": {
+      "advance": 1184,
+      "x_offset": -8
+    },
+    "600": {
+      "advance": 1204,
+      "x_offset": 2.4995880252677836
+    },
+    "700": {
+      "advance": 1232,
+      "x_offset": 16
+    }
+  },
+  "uni0037.pnum": {
+    "400": {
+      "advance": 1136,
+      "x_offset": -32
+    },
+    "300": {
+      "advance": 1110,
+      "x_offset": -45
+    },
+    "200": {
+      "advance": 1120,
+      "x_offset": -40
+    },
+    "500": {
+      "advance": 1164,
+      "x_offset": -18
+    },
+    "600": {
+      "advance": 1190,
+      "x_offset": -3.000640849583448
+    },
+    "700": {
+      "advance": 1232,
+      "x_offset": 16
+    }
+  },
+  "uni0038.pnum": {
+    "400": {
+      "advance": 1130,
+      "x_offset": -35
+    },
+    "300": {
+      "advance": 1115,
+      "x_offset": -43
+    },
+    "200": {
+      "advance": 1130,
+      "x_offset": -35
+    },
+    "500": {
+      "advance": 1160,
+      "x_offset": -20
+    },
+    "600": {
+      "advance": 1190,
+      "x_offset": -4.500686624553694
+    },
+    "700": {
+      "advance": 1232,
+      "x_offset": 16
+    }
+  },
+  "uni0039.pnum": {
+    "400": {
+      "advance": 1166,
+      "x_offset": -17
+    },
+    "300": {
+      "advance": 1150,
+      "x_offset": -25
+    },
+    "200": {
+      "advance": 1166,
+      "x_offset": -17
+    },
+    "500": {
+      "advance": 1184,
+      "x_offset": -8
+    },
+    "600": {
+      "advance": 1204,
+      "x_offset": 2.4995880252677836
+    },
+    "700": {
+      "advance": 1232,
+      "x_offset": 16
+    }
+  }
+}

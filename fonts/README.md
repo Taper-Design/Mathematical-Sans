@@ -1,1 +1,0 @@
-Mathematical Sans TrueType fonts
