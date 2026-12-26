@@ -7,6 +7,8 @@ The upright variable font includes Latin and Greek letters, numerals, fractions,
 currency and mathematical symbols, with proportional and tabular figures.
 AI-assisted design prototyping and font engineering were used.
 
+![Mathematical Sans specimen](documentation/article/specimen.png)
+
 [Typeface samples and tester](https://taper.design/mathematical-sans/)
 
 ## Build from source
@@ -64,7 +66,7 @@ as tested using glyphsets 1.1.0. The 20-codepoint delivery-subset
 warning is documented, not hidden by unrelated script declarations.
 FontBakery/Fontspector proof records are historical, and native Windows
 tests have not been repeated. Vendor ID and Google Fonts onboarding
-remain pending. No adoption or release is claimed. Article image is omitted pending author approval of its license.
+remain pending. No adoption or release is claimed.
 
 The exact source geometry and font are preserved while organizing the
 build structure. Dependencies are pinned to the observed local tool
@@ -80,7 +82,11 @@ performed in this environment.
 
 ## License
 
-SIL Open Font License, version 1.1. See OFL.txt.
+Font software: SIL Open Font License, version 1.1. See [OFL.txt](OFL.txt).
+
+Specimen image: © 2026 Takashi Nagai / TAPER.DESIGN, licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+See [image-license.txt](documentation/image-license.txt).
 
 ## Sync 10 baseline rebuild
 
