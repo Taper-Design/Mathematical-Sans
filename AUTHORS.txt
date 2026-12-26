@@ -1,1 +1,4 @@
-Takashi Nagai
+# Copyright authors of Mathematical Sans.
+# Name <email address>
+
+Takashi Nagai <cast@taper.design>
