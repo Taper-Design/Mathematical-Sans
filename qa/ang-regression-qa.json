@@ -1,0 +1,3615 @@
+{
+  "date_jst": "2026-12-26",
+  "fontbakery_version": "1.1.0",
+  "profile": "googlefonts",
+  "network_checks_skipped": true,
+  "comparison_inputs": "TTF plus explicit METADATA.pb argument; same article and metadata in both directories",
+  "base": {
+    "FAIL": 1,
+    "FATAL": 1,
+    "INFO": 8,
+    "PASS": 176,
+    "SKIP": 49,
+    "WARN": 3
+  },
+  "candidate": {
+    "FAIL": 1,
+    "FATAL": 1,
+    "INFO": 8,
+    "PASS": 176,
+    "SKIP": 49,
+    "WARN": 3
+  },
+  "status_changes": [],
+  "checks": [
+    {
+      "check": "googlefonts/article/images",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/description/broken_links",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/description/eof_linebreak",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/description/eof_linebreak",
+      "scope": [
+        [
+          "metadata_pb",
+          0
+        ]
+      ],
+      "base": "WARN",
+      "candidate": "WARN"
+    },
+    {
+      "check": "googlefonts/description/family_update",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/description/git_url",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/description/has_article",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/description/has_unsupported_elements",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/description/min_length",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/description/min_length",
+      "scope": [
+        [
+          "metadata_pb",
+          0
+        ]
+      ],
+      "base": "FAIL",
+      "candidate": "FAIL"
+    },
+    {
+      "check": "googlefonts/description/urls",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/description/valid_html",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/family/equal_codepoint_coverage",
+      "scope": [],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/family/italics_have_roman_counterparts",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/family/tnum_horizontal_metrics",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/STAT/axis_order",
+      "scope": [],
+      "base": "INFO",
+      "candidate": "INFO"
+    },
+    {
+      "check": "googlefonts/STAT/axisregistry",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/axes_match",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/axisregistry/fvar_axis_defaults",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/canonical_filename",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/cjk_vertical_metrics",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/cjk_vertical_metrics_regressions",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/colorfont_tables",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/font_names",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/fstype",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/fvar_instances",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/gasp",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "INFO",
+      "candidate": "INFO"
+    },
+    {
+      "check": "googlefonts/glyph_coverage",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/has_ttfautohint_params",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/meta/script_lang_tags",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "INFO",
+      "candidate": "INFO"
+    },
+    {
+      "check": "googlefonts/name/description_max_length",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/name/familyname_first_char",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/name/mandatory_entries",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/name/version_format",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/old_ttfautohint",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "INFO",
+      "candidate": "INFO"
+    },
+    {
+      "check": "googlefonts/render_own_name",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/unitsperem",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/use_typo_metrics",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/varfont/generate_static",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/varfont/has_HVAR",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/vendor_id",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "WARN",
+      "candidate": "WARN"
+    },
+    {
+      "check": "googlefonts/vertical_metrics",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/vertical_metrics_regressions",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/weightclass",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/glyphsets/shape_languages",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/family/has_license",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/font_copyright",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/license/OFL_body_text",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/license/OFL_copyright",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/copyright",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/license",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/reserved_font_name",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/name/license",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/name/license_url",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/name/rfn",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/axisregistry_bounds",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/axisregistry_valid_tags",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/broken_links",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/metadata/can_render_samples",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/canonical_style_names",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/canonical_weight_value",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/category",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/category_hints",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/consistent_axis_enumeration",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/consistent_repo_urls",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/date_added",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "FATAL",
+      "candidate": "FATAL"
+    },
+    {
+      "check": "googlefonts/metadata/designer_profiles",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/metadata/designer_values",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/empty_designer",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/escaped_strings",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/family_directory_name",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/familyname",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/filenames",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/has_regular",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/includes_production_subsets",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/metadata/match_filename_postscript",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/metadata/match_fullname_postscript",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/match_name_familyname",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/match_weight_postscript",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/metadata/menu_and_latin",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/minisite_url",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/nameid/family_and_full_names",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/nameid/font_name",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/nameid/post_script_name",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/parses",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/primary_script",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/regular_is_400",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/single_cjk_subset",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/subsets_order",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/undeclared_fonts",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/unique_full_name_values",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/unique_weight_style_pairs",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/unreachable_subsetting",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "WARN",
+      "candidate": "WARN"
+    },
+    {
+      "check": "googlefonts/metadata/unsupported_subsets",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/valid_filename_values",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/valid_full_name_values",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/valid_nameid25",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/valid_post_script_name_values",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/metadata/weightclass",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/family_name_compliance",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/name/line_breaks",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/STAT/ital_axis",
+      "scope": [],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "opentype/caret_slope",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/cff2_call_depth",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "opentype/cff_ascii_strings",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "opentype/cff_call_depth",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "opentype/cff_deprecated_operators",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "opentype/code_pages",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/dsig",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/family/bold_italic_unique_for_nameid1",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/family/consistent_family_name",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/family/equal_font_versions",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/family/max_4_fonts_per_family_name",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/family/panose_familytype",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/family/underline_thickness",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/family_naming_recommendations",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/font_version",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/fsselection",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/fvar/axis_ranges_correct",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/fvar/regular_coords_correct",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/gdef_mark_chars",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/gdef_non_mark_chars",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/gdef_spacing_marks",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/glyf_non_transformed_duplicate_components",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/glyf_unused_data",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/italic_angle",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/kern_table",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/layout_valid_feature_tags",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/layout_valid_language_tags",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/layout_valid_script_tags",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/loca/maxp_num_glyphs",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/mac_style",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/maxadvancewidth",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/monospace",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/name/empty_records",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/name/match_familyname_fullfont",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/name/postscript_name_consistency",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/name/postscript_vs_cff",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "opentype/points_out_of_bounds",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/post_table_version",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/postscript_name",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/slant_direction",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/unitsperem",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/unwanted_aat_tables",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/varfont/STAT_axis_record_for_each_axis",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/varfont/distinct_instance_records",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/varfont/family_axis_ranges",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/varfont/foundry_defined_tag_name",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/varfont/same_size_instance_records",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/varfont/valid_default_instance_nameids",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/varfont/valid_nameids",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/vendor_id",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "opentype/weight_class_fvar",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "opentype/xavgcharwidth",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "INFO",
+      "candidate": "INFO"
+    },
+    {
+      "check": "outline_alignment_miss",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "outline_colinear_vectors",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "outline_direction",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "outline_jaggy_segments",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "outline_semi_vertical",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "outline_short_segments",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/repo/dirname_matches_nameid_1",
+      "scope": [],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/repo/fb_report",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/repo/upstream_yaml_has_required_fields",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "googlefonts/repo/vf_has_static_fonts",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "googlefonts/repo/zip_files",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "dotted_circle",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "shaping/collides",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "shaping/forbidden",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "shaping/regression",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "soft_dotted",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "superfamily/list",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "INFO",
+      "candidate": "INFO"
+    },
+    {
+      "check": "superfamily/vertical_metrics",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "STAT_in_statics",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "STAT_strings",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "alt_caron",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "arabic_high_hamza",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "arabic_spacing_symbols",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "base_has_width",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "caps_vertically_centered",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "case_mapping",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "cjk_chws_feature",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "cjk_not_enough_glyphs",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "color_cpal_brightness",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "contour_count",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "control_chars",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "empty_glyph_on_gid1_for_colrv0",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "family/single_directory",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "family/vertical_metrics",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "family/win_ascent_and_descent",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "file_size",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "fontbakery_version",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "fontdata_namecheck",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "freetype_rasterizer",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "fvar_name_entries",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "gpos7",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "gpos_kerning_info",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "hinting_impact",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "INFO",
+      "candidate": "INFO"
+    },
+    {
+      "check": "integer_ppem_if_hinted",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "interpolation_issues",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "legacy_accents",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "ligature_carets",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "linegaps",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "mandatory_avar_table",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "mandatory_glyphs",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "math_signs_width",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "missing_small_caps_glyphs",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "name/char_restrictions",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "name/family_and_style_max_length",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "name/italic_names",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "name/no_copyright_on_description",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "name/trailing_spaces",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "nested_components",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "os2_metrics_match_hhea",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "ots",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "overlapping_path_segments",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "required_tables",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "INFO",
+      "candidate": "INFO"
+    },
+    {
+      "check": "rupee",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "sfnt_version",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "smallcaps_before_ligatures",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "smart_dropout",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "soft_hyphen",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "stylisticset_description",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "tabular_kerning",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "transformed_components",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "ttx_roundtrip",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "typoascender_exceeds_Agrave",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "unique_glyphnames",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "unreachable_glyphs",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "valid_glyphnames",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "varfont/bold_wght_coord",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "varfont/consistent_axes",
+      "scope": [],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "varfont/duplexed_axis_reflow",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "SKIP",
+      "candidate": "SKIP"
+    },
+    {
+      "check": "varfont/duplicate_instance_names",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "varfont/instances_in_order",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "varfont/unsupported_axes",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "whitespace_glyphs",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "whitespace_ink",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "check": "whitespace_widths",
+      "scope": [
+        [
+          "font",
+          0
+        ]
+      ],
+      "base": "PASS",
+      "candidate": "PASS"
+    }
+  ],
+  "candidate_nonpassing_issues": [
+    {
+      "check": "googlefonts/metadata/date_added",
+      "result": "FATAL",
+      "messages": [
+        {
+          "code": "empty",
+          "message": "The date_added field is missing or is empty"
+        }
+      ]
+    },
+    {
+      "check": "googlefonts/metadata/unreachable_subsetting",
+      "result": "WARN",
+      "messages": [
+        {
+          "code": "unreachable-subsetting",
+          "message": "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: canadian-aboriginal, yi\n * U+02D9 DOT ABOVE: try adding one of: canadian-aboriginal, yi\n * U+02DB OGONEK: try adding one of: canadian-aboriginal, yi\n * U+0306 COMBINING BREVE: try adding one of: old-permic, tifinagh\n * U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: tai-le, cherokee\n * U+0313 COMBINING COMMA ABOVE: try adding one of: old-permic, todhri\n * U+0314 COMBINING REVERSED COMMA ABOVE: not included in any glyphset definition\n * U+0328 COMBINING OGONEK: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `greek`, `greek-ext`, `latin`, `latin-ext`, `math`, `menu`, `symbols`"
+        }
+      ]
+    },
+    {
+      "check": "googlefonts/description/eof_linebreak",
+      "result": "WARN",
+      "messages": [
+        {
+          "code": "missing-eof-linebreak",
+          "message": "The last characther on DESCRIPTION.en_us.html is not a line-break. Please add it."
+        }
+      ]
+    },
+    {
+      "check": "googlefonts/description/min_length",
+      "result": "FAIL",
+      "messages": [
+        {
+          "code": "too-short",
+          "message": "DESCRIPTION.en_us.html must have size larger than 200 bytes."
+        }
+      ]
+    },
+    {
+      "check": "googlefonts/vendor_id",
+      "result": "WARN",
+      "messages": [
+        {
+          "code": "unknown",
+          "message": "OS/2 VendorID value '????' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+        }
+      ]
+    }
+  ],
+  "shaping": {
+    "base_sha256": "d5cfc90d103f8c6bfecb65ffd4746fc95edbd5735f98c4253671f11b15328b71",
+    "candidate_sha256": "09c48c16a3c7443d1bd0a899272bcd75ef4fc9b20eded5f8a45293eee4fab85f",
+    "raw_tables_changed": [
+      "head",
+      "gvar"
+    ],
+    "characters": 1043,
+    "glyphs": 1217,
+    "harfbuzz_comparisons": 162,
+    "weights_tested": [
+      200,
+      225,
+      250,
+      275,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
+    "all_shapes_have_nonzero_glyph_ids": true,
+    "all_positions_and_glyph_ids_equal": true,
+    "tabular_digits_equal_advance": true
+  },
+  "standard_profile": {
+    "invocation": "TTF only, adjacent METADATA.pb and article auto-detected, date_added excluded pending onboarding",
+    "results": {
+      "INFO": 8,
+      "PASS": 176,
+      "SKIP": 49,
+      "WARN": 2
+    },
+    "issues": [
+      {
+        "check": "googlefonts/metadata/unreachable_subsetting",
+        "result": "WARN",
+        "messages": [
+          {
+            "code": "unreachable-subsetting",
+            "message": "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0306 COMBINING BREVE: try adding one of: old-permic, tifinagh\n * U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: cherokee, osage\n * U+030C COMBINING CARON: try adding one of: tai-le, cherokee\n * U+0313 COMBINING COMMA ABOVE: try adding one of: old-permic, todhri\n * U+0314 COMBINING REVERSED COMMA ABOVE: not included in any glyphset definition\n * U+0328 COMBINING OGONEK: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `greek`, `greek-ext`, `latin`, `latin-ext`, `math`, `menu`, `symbols`"
+          }
+        ]
+      },
+      {
+        "check": "googlefonts/vendor_id",
+        "result": "WARN",
+        "messages": [
+          {
+            "code": "unknown",
+            "message": "OS/2 VendorID value '????' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "check": "opentype/caret_slope",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/cff2_call_depth",
+        "status": "SKIP"
+      },
+      {
+        "check": "opentype/cff_call_depth",
+        "status": "SKIP"
+      },
+      {
+        "check": "opentype/cff_ascii_strings",
+        "status": "SKIP"
+      },
+      {
+        "check": "opentype/code_pages",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/dsig",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/cff_deprecated_operators",
+        "status": "SKIP"
+      },
+      {
+        "check": "opentype/family/bold_italic_unique_for_nameid1",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/family/equal_font_versions",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/family/max_4_fonts_per_family_name",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/family_naming_recommendations",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/family/panose_familytype",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/family/underline_thickness",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/font_version",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/fsselection",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/fvar/axis_ranges_correct",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/fvar/regular_coords_correct",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/gdef_mark_chars",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/gdef_non_mark_chars",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/gdef_spacing_marks",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/glyf_non_transformed_duplicate_components",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/glyf_unused_data",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/family/consistent_family_name",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/kern_table",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/layout_valid_feature_tags",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/layout_valid_language_tags",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/layout_valid_script_tags",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/loca/maxp_num_glyphs",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/mac_style",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/maxadvancewidth",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/monospace",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/name/empty_records",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/name/match_familyname_fullfont",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/name/postscript_name_consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/name/postscript_vs_cff",
+        "status": "SKIP"
+      },
+      {
+        "check": "opentype/points_out_of_bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/postscript_name",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/post_table_version",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/slant_direction",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/STAT/ital_axis",
+        "status": "SKIP"
+      },
+      {
+        "check": "opentype/unitsperem",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/unwanted_aat_tables",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/varfont/distinct_instance_records",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/varfont/family_axis_ranges",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/varfont/foundry_defined_tag_name",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/varfont/same_size_instance_records",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/varfont/STAT_axis_record_for_each_axis",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/varfont/valid_default_instance_nameids",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/varfont/valid_nameids",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/vendor_id",
+        "status": "SKIP"
+      },
+      {
+        "check": "opentype/weight_class_fvar",
+        "status": "PASS"
+      },
+      {
+        "check": "opentype/xavgcharwidth",
+        "status": "INFO"
+      },
+      {
+        "check": "opentype/italic_angle",
+        "status": "PASS"
+      },
+      {
+        "check": "superfamily/list",
+        "status": "INFO"
+      },
+      {
+        "check": "superfamily/vertical_metrics",
+        "status": "SKIP"
+      },
+      {
+        "check": "alt_caron",
+        "status": "PASS"
+      },
+      {
+        "check": "arabic_high_hamza",
+        "status": "SKIP"
+      },
+      {
+        "check": "arabic_spacing_symbols",
+        "status": "PASS"
+      },
+      {
+        "check": "base_has_width",
+        "status": "PASS"
+      },
+      {
+        "check": "case_mapping",
+        "status": "PASS"
+      },
+      {
+        "check": "cjk_chws_feature",
+        "status": "SKIP"
+      },
+      {
+        "check": "cjk_not_enough_glyphs",
+        "status": "SKIP"
+      },
+      {
+        "check": "color_cpal_brightness",
+        "status": "PASS"
+      },
+      {
+        "check": "contour_count",
+        "status": "SKIP"
+      },
+      {
+        "check": "control_chars",
+        "status": "PASS"
+      },
+      {
+        "check": "caps_vertically_centered",
+        "status": "PASS"
+      },
+      {
+        "check": "family/single_directory",
+        "status": "PASS"
+      },
+      {
+        "check": "family/vertical_metrics",
+        "status": "PASS"
+      },
+      {
+        "check": "family/win_ascent_and_descent",
+        "status": "PASS"
+      },
+      {
+        "check": "fvar_name_entries",
+        "status": "PASS"
+      },
+      {
+        "check": "file_size",
+        "status": "PASS"
+      },
+      {
+        "check": "fontbakery_version",
+        "status": "SKIP"
+      },
+      {
+        "check": "fontdata_namecheck",
+        "status": "SKIP"
+      },
+      {
+        "check": "freetype_rasterizer",
+        "status": "PASS"
+      },
+      {
+        "check": "empty_glyph_on_gid1_for_colrv0",
+        "status": "PASS"
+      },
+      {
+        "check": "gpos_kerning_info",
+        "status": "PASS"
+      },
+      {
+        "check": "hinting_impact",
+        "status": "INFO"
+      },
+      {
+        "check": "integer_ppem_if_hinted",
+        "status": "SKIP"
+      },
+      {
+        "check": "gpos7",
+        "status": "PASS"
+      },
+      {
+        "check": "legacy_accents",
+        "status": "PASS"
+      },
+      {
+        "check": "ligature_carets",
+        "status": "SKIP"
+      },
+      {
+        "check": "linegaps",
+        "status": "PASS"
+      },
+      {
+        "check": "mandatory_avar_table",
+        "status": "PASS"
+      },
+      {
+        "check": "mandatory_glyphs",
+        "status": "PASS"
+      },
+      {
+        "check": "math_signs_width",
+        "status": "PASS"
+      },
+      {
+        "check": "missing_small_caps_glyphs",
+        "status": "PASS"
+      },
+      {
+        "check": "name/char_restrictions",
+        "status": "PASS"
+      },
+      {
+        "check": "name/family_and_style_max_length",
+        "status": "PASS"
+      },
+      {
+        "check": "name/trailing_spaces",
+        "status": "PASS"
+      },
+      {
+        "check": "name/no_copyright_on_description",
+        "status": "PASS"
+      },
+      {
+        "check": "name/italic_names",
+        "status": "SKIP"
+      },
+      {
+        "check": "nested_components",
+        "status": "PASS"
+      },
+      {
+        "check": "os2_metrics_match_hhea",
+        "status": "PASS"
+      },
+      {
+        "check": "ots",
+        "status": "PASS"
+      },
+      {
+        "check": "overlapping_path_segments",
+        "status": "PASS"
+      },
+      {
+        "check": "required_tables",
+        "status": "INFO"
+      },
+      {
+        "check": "rupee",
+        "status": "SKIP"
+      },
+      {
+        "check": "sfnt_version",
+        "status": "PASS"
+      },
+      {
+        "check": "smallcaps_before_ligatures",
+        "status": "SKIP"
+      },
+      {
+        "check": "smart_dropout",
+        "status": "PASS"
+      },
+      {
+        "check": "soft_hyphen",
+        "status": "PASS"
+      },
+      {
+        "check": "STAT_in_statics",
+        "status": "SKIP"
+      },
+      {
+        "check": "STAT_strings",
+        "status": "PASS"
+      },
+      {
+        "check": "stylisticset_description",
+        "status": "PASS"
+      },
+      {
+        "check": "tabular_kerning",
+        "status": "PASS"
+      },
+      {
+        "check": "transformed_components",
+        "status": "PASS"
+      },
+      {
+        "check": "ttx_roundtrip",
+        "status": "PASS"
+      },
+      {
+        "check": "typoascender_exceeds_Agrave",
+        "status": "PASS"
+      },
+      {
+        "check": "unique_glyphnames",
+        "status": "PASS"
+      },
+      {
+        "check": "unreachable_glyphs",
+        "status": "PASS"
+      },
+      {
+        "check": "valid_glyphnames",
+        "status": "PASS"
+      },
+      {
+        "check": "varfont/bold_wght_coord",
+        "status": "PASS"
+      },
+      {
+        "check": "varfont/consistent_axes",
+        "status": "PASS"
+      },
+      {
+        "check": "varfont/duplexed_axis_reflow",
+        "status": "SKIP"
+      },
+      {
+        "check": "varfont/duplicate_instance_names",
+        "status": "PASS"
+      },
+      {
+        "check": "varfont/instances_in_order",
+        "status": "PASS"
+      },
+      {
+        "check": "varfont/unsupported_axes",
+        "status": "PASS"
+      },
+      {
+        "check": "whitespace_glyphs",
+        "status": "PASS"
+      },
+      {
+        "check": "whitespace_ink",
+        "status": "PASS"
+      },
+      {
+        "check": "whitespace_widths",
+        "status": "PASS"
+      },
+      {
+        "check": "interpolation_issues",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/article/images",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/axisregistry_bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/axisregistry_valid_tags",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/broken_links",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/metadata/canonical_style_names",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/canonical_weight_value",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/can_render_samples",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/category",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/category_hints",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/consistent_axis_enumeration",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/consistent_repo_urls",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/designer_profiles",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/metadata/designer_values",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/empty_designer",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/escaped_strings",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/family_directory_name",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/familyname",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/filenames",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/has_regular",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/includes_production_subsets",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/metadata/match_filename_postscript",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/metadata/match_fullname_postscript",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/match_name_familyname",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/match_weight_postscript",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/metadata/menu_and_latin",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/minisite_url",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/nameid/family_and_full_names",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/nameid/font_name",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/nameid/post_script_name",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/parses",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/primary_script",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/regular_is_400",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/single_cjk_subset",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/subsets_order",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/undeclared_fonts",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/unique_full_name_values",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/unique_weight_style_pairs",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/unreachable_subsetting",
+        "status": "WARN"
+      },
+      {
+        "check": "googlefonts/metadata/unsupported_subsets",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/valid_filename_values",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/valid_full_name_values",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/valid_nameid25",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/valid_post_script_name_values",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/weightclass",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/glyphsets/shape_languages",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/description/broken_links",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/description/eof_linebreak",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/description/family_update",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/description/git_url",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/description/has_article",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/description/has_unsupported_elements",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/description/min_length",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/description/urls",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/description/valid_html",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/family/equal_codepoint_coverage",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/family/italics_have_roman_counterparts",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/family/tnum_horizontal_metrics",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/family_name_compliance",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/name/line_breaks",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/family/has_license",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/font_copyright",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/license/OFL_body_text",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/license/OFL_copyright",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/copyright",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/license",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/metadata/reserved_font_name",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/name/license",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/name/license_url",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/name/rfn",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/repo/dirname_matches_nameid_1",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/repo/fb_report",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/repo/upstream_yaml_has_required_fields",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/repo/vf_has_static_fonts",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/repo/zip_files",
+        "status": "PASS"
+      },
+      {
+        "check": "dotted_circle",
+        "status": "PASS"
+      },
+      {
+        "check": "shaping/collides",
+        "status": "SKIP"
+      },
+      {
+        "check": "shaping/forbidden",
+        "status": "SKIP"
+      },
+      {
+        "check": "shaping/regression",
+        "status": "SKIP"
+      },
+      {
+        "check": "soft_dotted",
+        "status": "SKIP"
+      },
+      {
+        "check": "outline_alignment_miss",
+        "status": "PASS"
+      },
+      {
+        "check": "outline_colinear_vectors",
+        "status": "SKIP"
+      },
+      {
+        "check": "outline_direction",
+        "status": "PASS"
+      },
+      {
+        "check": "outline_jaggy_segments",
+        "status": "SKIP"
+      },
+      {
+        "check": "outline_semi_vertical",
+        "status": "SKIP"
+      },
+      {
+        "check": "outline_short_segments",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/axes_match",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/axisregistry/fvar_axis_defaults",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/canonical_filename",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/cjk_vertical_metrics",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/cjk_vertical_metrics_regressions",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/colorfont_tables",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/font_names",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/fstype",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/fvar_instances",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/gasp",
+        "status": "INFO"
+      },
+      {
+        "check": "googlefonts/glyph_coverage",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/has_ttfautohint_params",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/meta/script_lang_tags",
+        "status": "INFO"
+      },
+      {
+        "check": "googlefonts/name/description_max_length",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/name/familyname_first_char",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/name/mandatory_entries",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/name/version_format",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/old_ttfautohint",
+        "status": "INFO"
+      },
+      {
+        "check": "googlefonts/render_own_name",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/STAT/axis_order",
+        "status": "INFO"
+      },
+      {
+        "check": "googlefonts/STAT/axisregistry",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/unitsperem",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/use_typo_metrics",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/varfont/generate_static",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/varfont/has_HVAR",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/vendor_id",
+        "status": "WARN"
+      },
+      {
+        "check": "googlefonts/vertical_metrics",
+        "status": "PASS"
+      },
+      {
+        "check": "googlefonts/vertical_metrics_regressions",
+        "status": "SKIP"
+      },
+      {
+        "check": "googlefonts/weightclass",
+        "status": "PASS"
+      }
+    ]
+  },
+  "notes": [
+    "The explicit METADATA.pb input additionally executed description min-length and EOF checks on an article-only package; the TTF-only invocation auto-detects metadata and article without those checks. No separate DESCRIPTION was added: the article/description exclusivity check rejects both together.",
+    "date_added is not fabricated; it is excluded only from the standard pre-onboarding run.",
+    "Full live network and fresh native Windows testing were not performed. Fontspector was not rerun.",
+    "The unchanged subset and vendor ID warnings require separate follow-up. The revised binary is a development candidate, not an accepted Google Fonts release."
+  ]
+}

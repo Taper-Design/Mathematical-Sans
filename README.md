@@ -22,8 +22,13 @@ advance widths and numeric features are preserved. Composite glyphs
 referencing the corrected bases inherit the low-weight adjustment.
 The clean rebuild has identical gvar and decompiled GPOS/GSUB data;
 raw layout serialization and head checksums can differ. See
-[ANG correction QA](qa/ang-correction.json). Full FontBakery retesting
-and fresh native Windows testing are pending. This is not a new release
+[ANG correction QA](qa/ang-correction.json). The offline FontBakery 1.1.0 Google Fonts profile rerun (235 checks,
+network skipped, date_added excluded pending onboarding) returned 176 PASS,
+49 SKIP, 8 INFO, 2 WARN and no FAIL, FATAL or ERROR. A separate matched
+comparison of 238 check executions found no changed statuses. The existing
+subset coverage and vendor-ID warnings remain. See
+[ANG regression QA](qa/ang-regression-qa.json). Fresh native Windows and
+Fontspector testing are pending. This is not a new release
 or a Google Fonts acceptance claim. The specimen and Sync 10 baseline
 records below remain historical.
 
@@ -80,8 +85,8 @@ Do not run one-time migration scripts on already migrated sources.
 GF Latin Core 319/319, Latin Plus add-on 110/110, Greek Core 197/197,
 as tested using glyphsets 1.1.0. The 20-codepoint delivery-subset
 warning is documented, not hidden by unrelated script declarations.
-FontBakery/Fontspector proof records are historical, and native Windows
-tests have not been repeated. Vendor ID and Google Fonts onboarding
+Earlier Sync 10 proof records are historical; current ANG offline QA
+is linked above. Native Windows tests have not been repeated. Vendor ID and Google Fonts onboarding
 remain pending. No adoption or release is claimed.
 
 Apart from the ANG low-weight correction described above, the Sync 10
